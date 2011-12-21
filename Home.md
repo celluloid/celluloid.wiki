@@ -9,3 +9,4 @@ Welcome to the Celluloid Wiki. Below is the Celluloid API documentation. Be sure
 * [[Signaling]]: allows you to wait for events. When they happen, you can signal all methods waiting
 * [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
 * [[Celluloid::IO]]: allows methods to block on IO objects inside of actors without blocking the entire actor
+* [[Logging]]: configure Celluloid's logger to log to files or elsewhere
