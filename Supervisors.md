@@ -32,8 +32,8 @@ the supervise_as method:
 
 In this case, the supervisor will ensure that an actor of the Sheen class,
 created using the given arguments, is aways available by calling
-Celluloid::Actor[:charlie]. The first argument to supervise_as is the name
+Celluloid::Actor[:charlie]. The first argument to _supervise_as_ is the name
 you'd like the newly created actor to be registered under. The remaining
 arguments are passed to initialize just like you called _new_.
 
-See the "Registry" section below for more information on the actor registry
+See the "[Registry](wiki/Registry)" section below for more information on the actor registry
