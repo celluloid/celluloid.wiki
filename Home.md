@@ -2,3 +2,4 @@ Welcome to the Celluloid Wiki. Below is the Celluloid API documentation. Be sure
 
 ### API Features
 * [Futures](wiki/Futures): request a method call (or compute a block) and get the result later
+* [Supervisors](wiki/Supervisors): monitor an actor and restart it when it crashes
