@@ -5,3 +5,4 @@ Welcome to the Celluloid Wiki. Below is the Celluloid API documentation. Be sure
 * [Supervisors](wiki/Supervisors): monitor an actor and restart it when it crashes
 * [Linking](wiki/Linking): link actors together so they receive each other's exit messages
 * [Registry](wiki/Registry): give your actors a name so other actors can find them
+* [Applications](wiki/Applications): launch and supervise groups of actors (or other applications)
