@@ -1,0 +1,48 @@
+Celluloid is fundamentally a messaging system which uses thread-safe proxies
+to manage all inter-object communication in the system. While the goal of
+these proxies is to make it simple for you to write concurrent programs by
+applying the uniform access principle to thread-safe inter-object messaging,
+you can't simply forget they're there.
+
+The thread-safety guarantees Celluloid provides around synchronizing access to
+instance variables only work so long as all access to actors go through the
+proxy objects. If the real objects that Celluloid is wrapping in an actor
+manage to leak out of the system, all hell will break loose.
+
+Here are a few rules you can follow to keep this from happening:
+
+1. ***NEVER RETURN SELF*** (or pass self as an argument to other actors): in
+   cases where you want to pass an actor around to other actors or threads,
+   use Celluloid.current_actor, or if you're within an actor itself, you can
+   just call the #current_actor method. If you really need to get ahold of
+   "self" in order to add instance-specific behavior, e.g for metaprogramming
+   purposes or adding stubs during tests, call MyActor#wrapped_object to
+   obtain the actual object an actor is wrapping.
+
+2. Don't mutate the state of objects you've sent in calls to other actors:
+   This means you must think about data in one of two different ways: either
+   you "fire and forget" the data, leaving it for other actors to do with
+   what they will, or you must treat it as immutable if you have any plans
+   of sharing it with other actors. If you're paranoid (and when you're
+   dealing with concurrency, there's nothing wrong with being paranoid),
+   you can freeze objects so you can detect subsequent mutations (or rather,
+   turn attempts at mutation into errors).
+
+3. Don't mix Ruby thread primitives and calls to other actors: if you make
+   a call to another actor with a mutex held, you're doing it wrong. It's
+   perfectly fine and strongly encouraged to call out to thread safe
+   libraries from Celluloid actors. However, if you're using libraries that
+   acquire mutexes and then execute callbacks (e.g. they take a block while
+   they're holding a mutex) the guarantees that Celluloid provides will
+   become weak and you may encounter deadlocks.
+
+4. Use Fibers at your own risk: Celluloid employs Fibers as an intrinsic part
+   of how it implements actors. While it's possible for certain uses of Fibers
+   to cooperatively work alongside how Celluloid behaves, in most cases you'll
+   be writing a check you can't afford. So please ask yourself: why are you
+   using Fibers, and why can't it be solved by a block? If you've got a really
+   good reason and you're feeling lucky, knock yourself out.
+
+5. If you need to mock the behaviour of an Actor, you should mock its subject
+   rather than the proxy itself (#actor_subject). This ensures that any time
+   the subject calls methods on self, they will also be appropriately mocked.
