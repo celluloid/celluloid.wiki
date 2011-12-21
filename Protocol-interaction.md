@@ -1,6 +1,3 @@
-Protocol Interaction
---------------------
-
 The asynchronous message protocol Celluloid uses can be used directly to add
 new behavior to actors.
 
