@@ -7,3 +7,4 @@ Welcome to the Celluloid Wiki. Below is the Celluloid API documentation. Be sure
 * [[Registry]] give your actors a name so other actors can find them
 * [[Applications]]: launch and supervise groups of actors (or other applications)
 * [[Signaling]]: allows you to wait for events. When they happen, you can signal all methods waiting
+* [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
