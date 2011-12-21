@@ -36,4 +36,4 @@ Celluloid::Actor[:charlie]. The first argument to _supervise_as_ is the name
 you'd like the newly created actor to be registered under. The remaining
 arguments are passed to initialize just like you called _new_.
 
-See the "[Registry](wiki/Registry)" section below for more information on the actor registry
+See the [Registry](wiki/Registry) section below for more information on the actor registry
