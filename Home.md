@@ -6,3 +6,4 @@ Welcome to the Celluloid Wiki. Below is the Celluloid API documentation. Be sure
 * [[Linking]]: link actors together so they receive each other's exit messages
 * [[Registry]] give your actors a name so other actors can find them
 * [[Applications]]: launch and supervise groups of actors (or other applications)
+* [[Signaling]]: allows you to wait for events. When they happen, you can signal all methods waiting
