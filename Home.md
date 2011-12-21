@@ -1,4 +1,4 @@
 Welcome to the Celluloid Wiki. Below is the Celluloid API documentation. Be sure to check out the [Celluloid YARD documentation](http://celluloid.github.com) for more specifics on the API.
 
-API Features:  
+## API Features
 * [Futures](Futures): request a method call (or compute a block) and get the result later
