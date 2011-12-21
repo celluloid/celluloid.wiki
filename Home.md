@@ -4,7 +4,7 @@ Welcome to the Celluloid Wiki. Below is documentation on the various features of
 * [[Futures]]: request a method call (or compute a block) and get the result later
 * [[Supervisors]]: monitor an actor and restart it when it crashes
 * [[Linking]]: link actors together so they receive each other's exit messages
-* [[Registry]] give your actors a name so other actors can find them
+* [[Registry]]: give your actors a name so other actors can find them
 * [[Applications]]: launch and supervise groups of actors (or other applications)
 * [[Signaling]]: allows you to wait for events. When they happen, you can signal all methods waiting
 * [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
