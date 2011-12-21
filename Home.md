@@ -10,3 +10,4 @@ Welcome to the Celluloid Wiki. Below is the Celluloid API documentation. Be sure
 * [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
 * [[Celluloid::IO]]: allows methods to block on IO objects inside of actors without blocking the entire actor
 * [[Logging]]: configure Celluloid's logger to log to files or elsewhere
+* [[Gotchas]]: learn to avoid common mistakes when using Celluloid
