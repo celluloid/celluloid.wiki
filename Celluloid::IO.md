@@ -14,9 +14,8 @@ To create an IO actor, include Celluloid::IO:
       end
 
       def read
-        wait_readable(@sock) do
-          @sock.read_nonblock
-        end
+        wait_readable(@sock)
+        @sock.read_nonblock
       end
     end
 
