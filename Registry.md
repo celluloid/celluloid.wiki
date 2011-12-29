@@ -17,3 +17,5 @@ working, freshly-restarted version.
 
 The main use of the registry is for interfacing with actors that are
 automatically restarted by supervisors when they crash.
+
+See Also: [[Linking]]
