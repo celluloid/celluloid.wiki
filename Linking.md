@@ -129,5 +129,5 @@ new_link to other actors which are part of the same system. If any error
 occurs in any of these actors, all of them will be killed off and the entire
 subsystem will be restarted by the supervisor in a clean state.
 
-If, for any reason, you've linked to an actor and want to sever the link,
+If for any reason you've linked to an actor and want to sever the link,
 there's a corresponding _unlink_ method to remove links between actors.
