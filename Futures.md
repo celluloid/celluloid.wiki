@@ -3,12 +3,14 @@ two types of futures supported by Celluloid: method futures and block futures.
 Method futures work by invoking the _future_ method on an actor. This method
 is analogous to the typical _send_ method in that it takes a method name,
 followed by an arbitrary number of arguments, and a block. Let's invoke the
-report method from the charlie object used in the above example using a future:
+report method from the charlie object from the [[basic usage]] example using a future:
 
-	>> future = charlie.future :report
-	 => #<Celluloid::Future:0x000001009759b8>
-	>> future.value
-	 => "Charlie Sheen is winning!"
+```ruby
+>> future = charlie.future :report
+ => #<Celluloid::Future:0x000001009759b8>
+>> future.value
+ => "Charlie Sheen is winning!"
+```
 
 The call to charlie.future immediately returns a Celluloid::Future object,
 regardless of how long it takes to execute the "report" method. To obtain
