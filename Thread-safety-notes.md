@@ -21,11 +21,13 @@ at all.
 How do we share nicely? Let's find out by first looking at a thread-unsafe
 version of a singleton method:
 
-    class Foo
-      def self.current
-        @foo ||= Foo.new
-      end
-    end
+```ruby
+class Foo
+  def self.current
+    @foo ||= Foo.new
+  end
+end
+```
 
 Seems bad. All threads will share access to the same Foo object, and there's
 also a secondary bug here which means when the object is first being allocated
@@ -39,11 +41,13 @@ and we want to keep it around instead of setting it up and tearing it down
 every time. If that's the case, the simplest thing we can do to make this
 code thread safe is to create a thread-specific memo of the object:
 
-    class Foo
-      def self.current
-        Thread.current[:foo] ||= Foo.new
-      end
-    end
+```ruby
+class Foo
+  def self.current
+    Thread.current[:foo] ||= Foo.new
+  end
+end
+```
 
 Keep in mind that this will require N Foo objects for N threads. If each
 object is wrapping a network connection, this might be a concern. That said,
