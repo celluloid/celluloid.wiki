@@ -41,6 +41,7 @@ class ElizabethTaylor
     p "Oh no! #{actor.inspect} has died because of a #{reason.class}"
   end
 end
+```
 
 We've now used the trap_exit method to configure a callback which is invoked
 whenever any linked actors crashed. Now we need to link Elizabeth to James so
