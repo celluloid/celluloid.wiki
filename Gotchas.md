@@ -17,7 +17,10 @@ Here are a few rules you can follow to keep this from happening:
    just call the #current_actor method. If you really need to get ahold of
    "self" in order to add instance-specific behavior, e.g for metaprogramming
    purposes or adding stubs during tests, call MyActor#wrapped_object to
-   obtain the actual object an actor is wrapping.
+   obtain the actual object an actor is wrapping. This isn't thread safe in
+   general but is perfectly fine to do if you've just created an actor, hold
+   the only reference to it, and want to do some metaprogramming before using
+   it as part of a test.
 
 2. Don't mutate the state of objects you've sent in calls to other actors:
    This means you must think about data in one of two different ways: either
