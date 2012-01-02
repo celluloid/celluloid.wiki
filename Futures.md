@@ -22,12 +22,15 @@ same exception.
 
 Futures also allow you to background the computation of any block:
 
-	>> future = Celluloid::Future.new { 2 + 2 }
-	 => #<Celluloid::Future:0x000001008425f0>
-	>> future.value
-	 => 4
+```ruby
+>> future = Celluloid::Future.new { 2 + 2 }
+ => #<Celluloid::Future:0x000001008425f0>
+>> future.value
+ => 4
+```
 
 One thing to be aware of when using futures: always make sure to obtain the
 value of any future you make. Futures create a thread in the background which
 will continue to run until the future's value is obtained. Failing to obtain
-the value of futures you create will leak threads.
+the value of futures you create will leak threads. This is a known issue that
+will hopefully be addressed in a future version of Celluloid.
