@@ -12,3 +12,8 @@ Welcome to the Celluloid Wiki. Below is documentation on the various features of
 * [[Logging]]: configure Celluloid's logger to log to files or elsewhere
 * [[Gotchas]]: learn to avoid common mistakes when using Celluloid
 * [[Thread Safety Notes]]: learn about how to tell if a particular gem is thread-safe
+
+API documentation:
+
+* [[Celluloid (Module)]](http://celluloid.github.com/Celluloid.html): Celluloid main API
+* [[Celluloid::ClassMethods]](http://celluloid.github.com/Celluloid/ClassMethods.html): Class methods added to classes which include Celluloid
