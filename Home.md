@@ -17,3 +17,4 @@ API documentation (YARD):
 
 * [Celluloid (Module)](http://celluloid.github.com/Celluloid.html): Celluloid's primary API
 * [Celluloid::ClassMethods](http://celluloid.github.com/Celluloid/ClassMethods.html): Class methods added to classes which include Celluloid
+* [All Celluloid classes](http://celluloid.github.com/class_list.html)
