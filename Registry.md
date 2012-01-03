@@ -16,4 +16,7 @@ The main use of the registry is for interfacing with actors that are automatical
 
 Also keep in mind: if you're working within a class in which you've included Celluloid, you don't need to use Celluloid::Actor#[], you can simply use Actor#[].
 
-See Also: [[Linking]]
+**See Also:**
+
+* [[Linking]]
+* [Celluloid::Registry](http://celluloid.github.com/Celluloid/Registry.html)
