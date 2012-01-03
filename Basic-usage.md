@@ -66,3 +66,7 @@ crashed object will not raise an error.
 However, you can still handle errors created by asynchronous calls using
 two features of Celluloid called [[supervisors]] and [[linking]]. See the
 corresponding sections below for more information.
+
+**See also:**
+
+* [Celluloid (Module)](http://celluloid.github.com/Celluloid.html)
