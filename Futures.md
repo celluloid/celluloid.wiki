@@ -8,7 +8,7 @@ followed by an arbitrary number of arguments, and a block. Let's invoke the repo
  => "Charlie Sheen is winning!"
 ```
 
-The call to charlie.future immediately returns a [Celluloid::Future](http://celluloid.github.com/Celluloid/Future.html) object, regardless of how long it takes to execute the "report" method. To obtain the result of the call to "report", we call the _value_ method of the future object. This call will block until the value returned from the method call is available (i.e. the method has finished executing). If an exception occured during the method call, the call to future.value will reraise the same exception.
+The call to charlie.future immediately returns a [Celluloid::Future](http://celluloid.github.com/Celluloid/Future.html) object, regardless of how long it takes to execute the "report" method. To obtain the result of the call to "report", we call the [Celluloid::Future#value](http://celluloid.github.com/Celluloid/Future.html#value-instance_method) method of the future object. This call will block until the value returned from the method call is available (i.e. the method has finished executing). If an exception occured during the method call, the call to future.value will reraise the same exception.
 
 Futures also allow you to background the computation of any block:
 
