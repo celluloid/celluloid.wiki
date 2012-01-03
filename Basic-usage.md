@@ -69,4 +69,5 @@ corresponding sections below for more information.
 
 **See also:**
 
+* [[Futures]]: call a method asynchronously, but obtain the return value later
 * [Celluloid (Module)](http://celluloid.github.com/Celluloid.html)
