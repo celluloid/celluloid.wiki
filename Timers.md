@@ -14,4 +14,4 @@ class TimerExample
 end
 ```
 
-In this example, *after* waits 3 seconds then calls the given block. The call to *after* returns a [Celluloid::Timer](http://celluloid.github.com/Celluloid/Timer.html) object that can be used to introspect on or cancel a pending timer object.
+In this example, *after* waits 3 seconds then calls the given block, even though the call to initialize and vicariously TimerExample.new will have already returned. The call to *after* returns a [Celluloid::Timer](http://celluloid.github.com/Celluloid/Timer.html) object that can be used to introspect on or cancel a pending timer object.
