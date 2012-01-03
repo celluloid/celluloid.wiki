@@ -13,7 +13,7 @@ Welcome to the Celluloid Wiki. Below is documentation on the various features of
 * [[Gotchas]]: learn to avoid common mistakes when using Celluloid
 * [[Thread Safety Notes]]: learn about how to tell if a particular gem is thread-safe
 
-API documentation:
+API documentation (YARD):
 
-* [[Celluloid (Module)]](http://celluloid.github.com/Celluloid.html): Celluloid main API
-* [[Celluloid::ClassMethods]](http://celluloid.github.com/Celluloid/ClassMethods.html): Class methods added to classes which include Celluloid
+* [Celluloid (Module)](http://celluloid.github.com/Celluloid.html): Celluloid main API
+* [Celluloid::ClassMethods](http://celluloid.github.com/Celluloid/ClassMethods.html): Class methods added to classes which include Celluloid
