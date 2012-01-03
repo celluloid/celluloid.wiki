@@ -7,7 +7,7 @@ To send a raw asynchronous message to an actor, use:
 actor.mailbox << MyMessage.new
 ```
 
-Methods can wait on incoming MyMessage objects using the #receive method:
+Methods can wait on incoming MyMessage objects using the [Celluloid#receive](http://celluloid.github.com/Celluloid.html#receive-instance_method) method:
 
 ```ruby
 class MyActor
