@@ -18,8 +18,3 @@ Futures also allow you to background the computation of any block:
 >> future.value
  => 4
 ```
-
-### Gotchas
-
-One thing to be aware of when using futures: always make sure to obtain the value of any future you make. Futures create a thread in the background which will continue to run until the future's value is obtained. Failing to obtain the value of futures you create will leak threads. This is a known issue that
-will hopefully be addressed in a future version of Celluloid.
