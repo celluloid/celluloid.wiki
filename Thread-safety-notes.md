@@ -49,7 +49,6 @@ class Foo
 end
 ```
 
-Keep in mind that this will require N Foo objects for N threads. If each
-object is wrapping a network connection, this might be a concern. That said,
-if you see this pattern employed in the singleton methods of a library,
-it's most likely thread safe, provided that Foo doesn't do other wonky things.
+Keep in mind that this will require N Foo objects for N threads. If each object is wrapping a network connection, this might be a concern. That said, if you see this pattern employed in the singleton methods of a library, it's most likely thread safe, provided that Foo doesn't do other wonky things.
+
+A more efficient approach is to use a connection pool. Threads can share a group of connections and return them to the pool when they're not in use, rather than each making their own connections that may or may not stay idle most of the time. Many gems already provide a connection pool (e.g. net-http-persistent), however if you find a library that doesn't and want to create a connection pool with it, check out the [connection_pool gem](https://github.com/mperham/connection_pool).
