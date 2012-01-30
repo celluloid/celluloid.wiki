@@ -5,7 +5,7 @@ Welcome to the Celluloid Wiki. Below is documentation on the various features of
 * [[Supervisors]]: monitor an actor and restart it when it crashes
 * [[Linking]]: link actors together so they receive each other's exit messages
 * [[Registry]]: give your actors a name so other actors can find them
-* [[Applications]]: launch and supervise groups of actors (or other applications)
+* [[Groups]]: launch and supervise groups of actors (or other groups)
 * [[Signaling]]: allows you to wait for events. When they happen, you can signal all methods waiting
 * [[Timers]]: run a method after a given amount of time
 * [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
