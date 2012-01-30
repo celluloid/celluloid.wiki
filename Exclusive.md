@@ -5,44 +5,43 @@
 By default Celluloid actors work in a one message at a time basis. When message processing is blocked by synchronous call to other actor, current task is suspended and other messages waiting in the mailbox are processed by that actor in the meantime.
 
 This is best explained by an example:
-
 ```ruby
-class Worker
-  include Celluloid
+  class Worker
+    include Celluloid
 
-  def initialize(name)
-    @name = name
+    def initialize(name)
+      @name = name
+    end
+
+    def work
+      log "Working really hard."
+    end
+
+    def wait(name, worker)
+      log "Issuing blocking call to #{name}."
+      worker.wait_for(1)
+      log "Blocking call returned."
+    end
+
+    def wait_for(time)
+      log "Waiting for #{time} seconds."
+      Kernel.sleep time
+      log "Done waiting."
+    end
+
+    def log(message)
+      puts ("%s [%s] %s" % [
+        Time.now.strftime("%H:%M:%S"), @name, message
+      ])
+    end
   end
 
-  def work
-    log "Working really hard."
-  end
+  w1 = Worker.new("worker_1")
+  w2 = Worker.new("worker_2")
+  w1.wait!("worker_2", w2)
+  w1.work!
 
-  def wait(name, worker)
-    log "Issuing blocking call to #{name}."
-    worker.wait_for(1)
-    log "Blocking call returned."
-  end
-
-  def wait_for(time)
-    log "Waiting for #{time} seconds."
-    Kernel.sleep time
-    log "Done waiting."
-  end
-
-  def log(message)
-    puts ("%s [%s] %s" % [
-      Time.now.strftime("%H:%M:%S"), @name, message
-    ])
-  end
-end
-
-w1 = Worker.new("worker_1")
-w2 = Worker.new("worker_2")
-w1.wait!("worker_2", w2)
-w1.work!
-
-sleep 3 # Wait until all threads finish.
+  sleep 3 # Wait until all threads finish.
 ```
 
 Running this code gives us:
