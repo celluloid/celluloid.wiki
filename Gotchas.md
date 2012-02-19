@@ -11,7 +11,7 @@ manage to leak out of the system, all hell will break loose.
 
 Here are a few rules you can follow to keep this from happening:
 
-1. ***NEVER RETURN SELF*** (or pass self as an argument to other actors): in
+1. ***NEVER RETURN SELF (or pass self as an argument to other actors)***: in
    cases where you want to pass an actor around to other actors or threads,
    use Celluloid.current_actor, or if you're within an actor itself, you can
    just call the #current_actor method. If you really need to get ahold of
