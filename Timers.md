@@ -15,3 +15,23 @@ end
 ```
 
 In this example, *after* waits 3 seconds then calls the given block, even though the call to initialize and vicariously TimerExample.new will have already returned. The call to *after* returns a [Celluloid::Timer](http://celluloid.github.com/Celluloid/Timer.html) object that can be used to introspect on or cancel a pending timer object.
+
+You can also reset timers, which is helpful in cases where you want to set an inactivity timeout:
+
+```ruby
+class ResetExample
+  include Celluloid
+  INACTIVITY_TIMEOUT = 900 # wait 15 minutes for inactivity
+
+  def initialize
+    @timer = after(INACTIVITY_TIMEOUT) { terminate }
+  end
+
+  # Any method that does something and suspends the inactivity timeout
+  def activity
+    @timer.reset
+  end
+end
+```
+
+Resetting the timer turns it back to where it was originally, meaning it has to wait the full duration of its original timeout value from the time you reset it.
