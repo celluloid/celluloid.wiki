@@ -12,6 +12,7 @@ Welcome to the Celluloid Wiki. Below is documentation on the various features of
 * [[Timers]]: run a method after a given amount of time
 * [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
 * [[Logging]]: configure Celluloid's logger to log to files or elsewhere
+* [[Blocks]]: notes on how Celluloid handles blocks
 * [[Gotchas]]: learn to avoid common mistakes when using Celluloid
 * [[Thread Safety Notes]]: learn about how to tell if a particular gem is thread-safe
 
