@@ -11,6 +11,8 @@ manage to leak out of the system, all hell will break loose.
 
 Here are a few rules you can follow to keep this from happening:
 
+## Basic rules
+
 1. ***NEVER RETURN SELF (or pass self as an argument to other actors)***: in
    cases where you want to pass an actor around to other actors or threads,
    use Celluloid.current_actor, or if you're within an actor itself, you can
@@ -45,3 +47,7 @@ Here are a few rules you can follow to keep this from happening:
    be writing a check you can't afford. So please ask yourself: why are you
    using Fibers, and why can't it be solved by a block? If you've got a really
    good reason and you're feeling lucky, knock yourself out.
+
+## Blocks
+
+The semantics of blocks in Celluloid can be confusing. Please see the section on [[blocks]] for more information.
