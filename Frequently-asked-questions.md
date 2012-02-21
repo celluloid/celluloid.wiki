@@ -1,5 +1,5 @@
 ## Q: How do I silence the logger?  
-A: ```Celluloid.logger = nil```, although you should probably at least consider logging to a file
+A: ```Celluloid.logger = nil``` (although you should probably at least consider logging to a file)
 
 ## Q: How do I define a finalizer for an actor?
 A: Celluloid will call the ```#finalize``` on your actor during shutdown if it's defined
