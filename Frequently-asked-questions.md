@@ -1,6 +1,9 @@
 ## Q: How do I silence the logger?  
 A: ```Celluloid.logger = nil```
 
+## Q: How do I define a finalizer for an actor?
+A: Celluloid will call the ```#finalize``` on your actor during shutdown if it's defined
+
 ## Q: How can I use a custom exception notifier like Airbrake?
 A: ```Celluloid.exception_handler { |ex| MyNotifier.notify(ex) }```
 
