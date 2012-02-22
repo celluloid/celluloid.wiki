@@ -8,7 +8,7 @@ Welcome to the Celluloid Wiki. Below is documentation on the various features of
 * [[Registry]]: give your actors a name so other actors can find them
 * [[Groups]]: launch and supervise groups of actors (or other groups)
 * [[Signaling]]: allows you to wait for events. When they happen, you can signal all methods waiting
-* [[Exclusive]]: making your actors block on sync calls to other actors (and behave more Erlang-ey).
+* [[Exclusive]]: avoid deferring to the scheduler when waiting on other actors or system events
 * [[Timers]]: run a method after a given amount of time
 * [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
 * [[Logging]]: configure Celluloid's logger to log to files or elsewhere
