@@ -1,5 +1,5 @@
-Using blocks safely in Celluloid can be confusing. In order to do so you must understand how Celluloid implements the handling of blocks.
-
-The most important thing to understand is that Celluloid executes blocks in the _receiver's_ context. This means that all state which the block closes over is being shared across threads, which leads to the potential for concurrent mutation errors.
+Celluloid executes blocks in the _receiver's_ context. This means that all state which the block closes over is being shared across threads, which leads to the potential for concurrent mutation errors.
 
 The safest way to avoid these errors is to not reference anything from the outer scope inside your block. While in some ways this defeats the purpose of closures, making Celluloid and blocks play nicely is quite difficult and being able to have blocks at all is a luxury. If you do insist upon using state from the outer scope (i.e. another actor) in your block, please make sure no mutation of this state is happening after the actor is created.
+
+Blocks are presently not supported by [DCell](https://github.com/tarcieri/dcell), the distributed version of Celluloid. This is because DCell depends on Ruby Marshal as its wire protocol, and Ruby presently has no standard format for marshaling Procs, which would be the only way DCell could send blocks over the wire. Future versions will hopefully be able to support blocks by running them in the _caller's_ context (i.e. it will need to round trip via Marshal/0MQ over the wire each time a block is called)
