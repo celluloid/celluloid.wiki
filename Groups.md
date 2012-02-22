@@ -22,3 +22,9 @@ This launches your group in the foreground. To launch in in the background, do:
 ```ruby
 MyGroup.run!
 ```
+
+**See Also:**
+
+* [[Supervisors]]: supervise individual actors
+* [[Registry]]: name actors
+* [Celluloid::Group](http://celluloid.github.com/yard/Celluloid/Group.html): YARD documentation
