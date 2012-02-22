@@ -1,6 +1,6 @@
-Groups let you describe groups of actors you want to be supervised. This lets you start a group of actors in one fell swoop and also provides an additional level of supervision: groups supervise the supervisors of all the actors in your system, an approach knownas supervision trees.
+Groups provide a declarative way to supervise many actors at once. You can start or stop a group of actors in one fell swoop, and ensure that if any of them crash they'll be restarted automatically. Groups can also supervise other groups.
 
-Define Celluloid::Groups with the following syntax:
+To define a group, subclass Celluloid::Group:
 
 ```ruby
 class MyGroup < Celluloid::Group
@@ -9,7 +9,7 @@ class MyGroup < Celluloid::Group
 end
 ```
 
-This will start the MyActor and AnotherActor actors under a supervisor and automatically register them as Celluloid::Actor[:my_actor] and Celluloid::Actor[:another_actor].
+This group, when started, will launch MyActor and AnotherActor and automatically register them as Celluloid::Actor[:my_actor] and Celluloid::Actor[:another_actor].
 
 To launch your group, do:
 
