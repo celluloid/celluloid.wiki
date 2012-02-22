@@ -70,4 +70,4 @@ corresponding sections below for more information.
 **See also:**
 
 * [[Futures]]: call a method asynchronously, but obtain the return value later
-* [Celluloid (Module)](http://celluloid.github.com/Celluloid.html): YARD documentation for the Celluloid module
+* [Celluloid (Module)](http://celluloid.github.com/yard/Celluloid.html): YARD documentation for the Celluloid module, the primary API for all things Celluloid
