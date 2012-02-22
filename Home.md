@@ -18,6 +18,6 @@ Welcome to the Celluloid Wiki. Below is documentation on the various features of
 
 API documentation (YARD):
 
-* [Celluloid (Module)](http://celluloid.github.com/Celluloid.html): Celluloid's primary API
-* [Celluloid::ClassMethods](http://celluloid.github.com/Celluloid/ClassMethods.html): Class methods added to classes which include Celluloid
-* [All Celluloid classes](http://celluloid.github.com/class_list.html)
+* [Celluloid (Module)](http://celluloid.github.com/yard/Celluloid.html): Celluloid's primary API
+* [Celluloid::ClassMethods](http://celluloid.github.com/yard/Celluloid/ClassMethods.html): Class methods added to classes which include Celluloid
+* [All Celluloid classes](http://celluloid.github.com/yard/class_list.html)
