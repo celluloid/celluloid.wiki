@@ -1,13 +1,13 @@
 The asynchronous message protocol Celluloid uses can be used directly to add
 new behavior to actors.
 
-To send a raw asynchronous message to an actor, use [Celluloid::Mailbox#<<](http://celluloid.github.com/Celluloid/Mailbox.html#%3C%3C-instance_method):
+To send a raw asynchronous message to an actor, use [Celluloid::Mailbox#<<](http://celluloid.github.com/yard/Celluloid/Mailbox.html#%3C%3C-instance_method):
 
 ```ruby
 actor.mailbox << MyMessage.new
 ```
 
-Methods can wait on incoming MyMessage objects using the [Celluloid#receive](http://celluloid.github.com/Celluloid.html#receive-instance_method) method:
+Methods can wait on incoming MyMessage objects using the [Celluloid#receive](http://celluloid.github.com/yard/Celluloid.html#receive-instance_method) method:
 
 ```ruby
 class MyActor
