@@ -5,11 +5,14 @@ To define a group, subclass Celluloid::Group:
 ```ruby
 class MyGroup < Celluloid::Group
   supervise MyActor, :as => :my_actor
-  supervise AnotherActor, :as => :another_actor
+  supervise AnotherActor, :as => :another_actor, :args => [{:start_working_right_now => true}]
 end
 ```
 
-This group, when started, will launch MyActor and AnotherActor and automatically register them as Celluloid::Actor[:my_actor] and Celluloid::Actor[:another_actor].
+This group, when started, will launch MyActor and AnotherActor and automatically register them as Celluloid::Actor[:my_actor] and Celluloid::Actor[:another_actor].  
+
+Use :args to pass arguments to the actor's initialize method, it's value should always be an array.  
+In the example above, it will result in call something like AnotherActor.new(:start_working_right_now => true).
 
 To launch your group, do:
 
@@ -22,6 +25,7 @@ This launches your group in the foreground. To launch in in the background, do:
 ```ruby
 MyGroup.run!
 ```
+
 
 **See Also:**
 
