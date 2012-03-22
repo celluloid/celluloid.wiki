@@ -8,4 +8,4 @@ A: Celluloid will call the ```#finalize``` instance method on your actor during 
 A: ```Celluloid.exception_handler { |ex| MyNotifier.notify(ex) }```
 
 ## Q: How can I raise an exception in the caller without crashing the receiver?
-A: [```abort MyException.new("you f'd up, not me!")```](http://celluloid.github.com/wiki/Celluloid.html#abort-instance_method)
+A: ```abort MyException.new("you f'd up, not me!")```
