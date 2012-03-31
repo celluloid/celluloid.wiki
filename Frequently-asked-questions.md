@@ -3,7 +3,9 @@ A: If you build a program entirely with Celluloid actors that are running in the
 
 The simplest thing to do is to simply sleep the main thread, which allows all of the Celluloid actors to continue to run:
 
-```sleep```
+```
+sleep
+```
 
 However, a better solution is to leverage Celluloid's supervision tree feature, and build a [Celluloid::Group](Groups) whose watchdog you can run in the foreground. Instead of just sleeping the main thread, you can define the toplevel group of a supervision tree as a class, then do:
 
