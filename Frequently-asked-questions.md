@@ -3,7 +3,7 @@ A: If you build a program entirely with Celluloid actors that are running in the
 
 The simplest thing to do is to simply sleep the main thread, which allows all of the Celluloid actors to continue to run:
 
-```
+```ruby
 sleep
 ```
 
