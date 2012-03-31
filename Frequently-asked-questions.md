@@ -13,7 +13,7 @@ However, a better solution is to leverage Celluloid's supervision tree feature, 
 MyGroup.run
 ```
 
-Which will run the toplevel supervisor for your application in the main thread.
+which will run the toplevel supervisor for your application in the main thread.
 
 ## Q: How do I silence the logger?  
 A: ```Celluloid.logger = nil``` (although you should probably at least consider logging to a file)
