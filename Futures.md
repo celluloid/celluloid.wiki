@@ -18,3 +18,5 @@ Futures also allow you to background the computation of any block:
 >> future.value
  => 4
 ```
+
+However, using Celluloid::Future.new enqueues the future for execution on the internal threadpool. This threadpool does not limit the number of concurrently executing futures. If resource contention limits the acceptable number of concurrent futures then use the Actor _future_ method.
