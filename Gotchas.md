@@ -15,10 +15,10 @@ Here are a few rules you can follow to keep this from happening:
 
 1. ***NEVER RETURN SELF (or pass self as an argument to other actors)***: in
    cases where you want to pass an actor around to other actors or threads,
-   use Celluloid.current_actor, or if you're within an actor itself, you can
-   just call the #current_actor method. If you really need to get ahold of
-   "self" in order to add instance-specific behavior, e.g for metaprogramming
-   purposes or adding stubs during tests, call MyActor#wrapped_object to
+   use ```Celluloid::Actor.current```, or if you're within an actor itself, you can
+   just call Actor.current as you've included the Celluloid module. If you really
+   need to get ahold of "self" in order to add instance-specific behavior, e.g for
+   metaprogramming purposes or adding stubs during tests, call MyActor#wrapped_object to
    obtain the actual object an actor is wrapping. This isn't thread safe in
    general but is perfectly fine to do if you've just created an actor, hold
    the only reference to it, and want to do some metaprogramming before using
