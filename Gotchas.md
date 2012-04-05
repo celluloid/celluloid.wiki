@@ -16,7 +16,7 @@ Here are a few rules you can follow to keep this from happening:
 1. ***NEVER RETURN SELF (or pass self as an argument to other actors)***: in
    cases where you want to pass an actor around to other actors or threads,
    use ```Celluloid::Actor.current```, or if you're within an actor itself, you can
-   just call Actor.current as you've included the Celluloid module. If you really
+   just call ```Actor.current``` as you've included the ```Celluloid``` module. If you really
    need to get ahold of "self" in order to add instance-specific behavior, e.g for
    metaprogramming purposes or adding stubs during tests, call MyActor#wrapped_object to
    obtain the actual object an actor is wrapping. This isn't thread safe in
