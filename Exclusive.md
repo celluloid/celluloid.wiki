@@ -1,6 +1,7 @@
 By default Celluloid actors work in a one message at a time basis. When message processing is blocked by synchronous call to other actor, current task is suspended and other messages waiting in the mailbox are processed by that actor in the meantime.
 
 This is best explained by an example:
+
 ```ruby
   class Worker
     include Celluloid
@@ -41,6 +42,7 @@ This is best explained by an example:
 ```
 
 Running this code gives us:
+
 ```plain
 14:44:53 [worker_1] Issuing blocking call to worker_2.
 14:44:53 [worker_1] Working really hard.
@@ -54,6 +56,7 @@ As you can see, **worker_1** starts working immediately after first message issu
 To make actor block until that synchronous request is done, we need to use an **#exclusive** block. All synchronous requests within **#exclusive** block actor totally until that sync call returns.
 
 Lets modify part of our code:
+
 ```ruby
   def wait(name, worker)
     exclusive do
@@ -65,6 +68,7 @@ Lets modify part of our code:
 ```
 
 And run it again:
+
 ```plain
 14:47:58 [worker_1] Issuing blocking call to worker_2.
 14:47:58 [worker_2] Waiting for 1 seconds.
