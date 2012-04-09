@@ -8,7 +8,7 @@ To declare a worker, include `Celluloid::Worker` into your class. Please be awar
 class MyWorker
   include Celluloid::Worker
 
-  def process(number)
+  def add_one(number)
     # roflscale computation goes here
     number + 1
   end
@@ -35,7 +35,7 @@ The available options are:
 To execute a method within the pool, use:
 
 ```ruby
-i_am_three = pool.process(2)
+i_am_three = pool.add_one(2)
 ```
 
 The pool will automatically check out and delegate the requested method to a worker.
@@ -47,13 +47,13 @@ To load the pool up with jobs to do, we must use futures of async calls.
 Futures can be used to retrieve the value of a given method after it's been executed:
 
 ```ruby
-(0..10).to_a.map { |n| pool.future(:process, n) }
+(0..10).to_a.map { |n| pool.future(:add_one, n) }
 ```
 
 Async calls can be used for "fire and forget" work processing:
 
 ```ruby
-(0..10).to_a.each { |n| pool.process!(n) }
+(0..10).to_a.each { |n| pool.add_one!(n) }
 ```
 
 ### Fault tolerance
