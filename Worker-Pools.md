@@ -29,7 +29,7 @@ pool = MyWorker.pool(size: 9000, args: [:foo, :bar, :baz])
 
 The available options are:
 
-- ***size***: number of workers in the pool. Defaults to `Celluloid.cores` (number of CPU cores in the system)
+- ***size***: number of workers in the pool (minimum 2). Defaults to `Celluloid.cores` (number of CPU cores in the system) or 2 on single-core systems
 - ***args***: arguments to pass along to MyWorker.new when creating a worker
 
 To execute a method within the pool, use:
