@@ -1,0 +1,41 @@
+### NOTE: This feature is available in HEAD only!
+
+Celluloid provides a generalized worker pool via the `Celluloid::Worker` module. All workers run in their own thread, so Celluloid::Worker is a great way to manage a thread pool with a fixed level of parallelism (e.g. one thread per CPU)
+
+To declare a worker, include `Celluloid::Worker` into your class. Please be aware that by doing so, you will also be including Celluloid and promoting your actor to a concurrent Celluloid object running in its own thread (but that's the point, of course)
+
+```ruby
+class MyWorker
+  include Celluloid::Worker
+
+  def process(number)
+    # roflscale computation goes here
+    number + 1
+  end
+end
+```
+
+To create a pool of workers, call the `pool` class method on your worker class:
+
+```ruby
+pool = MyWorker.pool
+```
+
+The pool method also accepts options:
+
+```ruby
+pool = MyWorker.pool(size: 9000, args: [:foo, :bar, :baz])
+```
+
+The available options are:
+
+- ***size***: number of workers in the pool. Defaults to `Celluloid.cores` (number of CPU cores in the system)
+- ***args***: arguments to pass along to MyWorker.new when creating a worker
+
+To execute a method within the pool, use:
+
+```
+result = pool.process(2)
+```
+
+The pool will automatically check out and delegate the requested method to a worker.
