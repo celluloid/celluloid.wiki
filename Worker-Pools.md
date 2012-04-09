@@ -42,7 +42,7 @@ The pool will automatically check out and delegate the requested method to a wor
 
 Using a synchronous method call is fine if you have many actors accessing the pool concurrently. However, if you would like to use the worker pool to execute work in parallel, you can't use synchronous calls, as by design they block until they complete.
 
-To load the pool up with jobs to do, we must use futures of async calls.
+To load the pool up with jobs to do, we must use futures or async calls.
 
 Futures can be used to retrieve the value of a given method after it's been executed:
 
