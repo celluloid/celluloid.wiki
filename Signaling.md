@@ -1,3 +1,5 @@
+### NOTE: Signaling is a power user feature that can potentially lead to deadlocks if used improperly. Use at your own risk!
+
 Signaling is an advanced technique similar to condition variables in typical
 multithreaded programming. One method within a concurrent object can suspend
 itself waiting for a particular event, allowing other methods to run. Another
