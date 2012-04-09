@@ -56,6 +56,12 @@ Async calls can be used for "fire and forget" work processing:
 (0..10).to_a.each { |n| pool.add_one!(n) }
 ```
 
+### Got GIL?
+
+If you are using JRuby or Rubinius, Celluloid::Worker will distribute work being done in Ruby code across multiple CPU cores.
+
+However, if you are using MRI/YARV, this isn't the case, because this interpreter has a global interpreter lock which prevents parallel execution of Ruby threads. This is fine if you are doing parallel I/O, but it is not the case if you are trying to do parallel computation.
+
 ### Fault tolerance
 
 Unhandled exceptions within a worker will crash a worker, and the exception will also be raised in the caller. However, you don't need to worry about the worker crashing. The pool will automatically start new workers to replace ones that crash. This means that things like stale persistent network connections can be tolerated when they cause crashes in workers, because new workers will make new connections when they are spawned to replace crashed workers.
