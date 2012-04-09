@@ -6,7 +6,7 @@
 * [[Registry]]: give your actors a name so other actors can find them
 * [[Worker Pools]]: create fixed-sized pools of actors for background job processing
 * [[Groups]]: launch and supervise groups of actors (or other groups)
-* [[Signaling]]: internal communication between concurrent methods inside an actor
+* [[Signaling]]: ConditionVariable-like signaling between concurrent methods inside an actor
 * [[Exclusive]]: avoid deferring to the scheduler when waiting on other actors or system events
 * [[Timers]]: run a method after a given amount of time
 * [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
