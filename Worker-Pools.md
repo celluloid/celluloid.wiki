@@ -35,10 +35,26 @@ The available options are:
 To execute a method within the pool, use:
 
 ```
-result = pool.process(2)
+i_am_three = pool.process(2)
 ```
 
 The pool will automatically check out and delegate the requested method to a worker.
+
+Using a synchronous method call is fine if you have many actors accessing the pool concurrently. However, if you would like to use the worker pool to execute work in parallel, you can't use synchronous calls, as by design they block until they complete.
+
+To load the pool up with jobs to do, we must use futures of async calls.
+
+Futures can be used to retrieve the value of a given method after it's been executed:
+
+```
+(0..10).to_a.map { |n| pool.future(:process, n) }
+```
+
+Async calls can be used for "fire and forget" work processing:
+
+```
+(0..10).to_a.each { |n| pool.process!(n) }
+```
 
 ### Fault tolerance
 
