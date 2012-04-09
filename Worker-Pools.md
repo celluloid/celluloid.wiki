@@ -34,7 +34,7 @@ The available options are:
 
 To execute a method within the pool, use:
 
-```
+```ruby
 i_am_three = pool.process(2)
 ```
 
@@ -46,13 +46,13 @@ To load the pool up with jobs to do, we must use futures of async calls.
 
 Futures can be used to retrieve the value of a given method after it's been executed:
 
-```
+```ruby
 (0..10).to_a.map { |n| pool.future(:process, n) }
 ```
 
 Async calls can be used for "fire and forget" work processing:
 
-```
+```ruby
 (0..10).to_a.each { |n| pool.process!(n) }
 ```
 
