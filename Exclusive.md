@@ -1,3 +1,5 @@
+### NOTE: Exclusive mode is a power user feature that can potentially lead to deadlocks if used improperly. Use at your own risk!
+
 By default Celluloid actors work in a one message at a time basis. When message processing is blocked by synchronous call to other actor, current task is suspended and other messages waiting in the mailbox are processed by that actor in the meantime.
 
 This is best explained by an example:
