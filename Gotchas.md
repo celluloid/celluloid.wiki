@@ -31,7 +31,9 @@ Here are a few rules you can follow to keep this from happening:
    of sharing it with other actors. If you're paranoid (and when you're
    dealing with concurrency, there's nothing wrong with being paranoid),
    you can freeze objects so you can detect subsequent mutations (or rather,
-   turn attempts at mutation into errors).
+   turn attempts at mutation into errors). If you want to use freeze, be aware
+   that freeze is shallow and will not freeze all objects referenced by the
+   object you're freezing.
 
 3. Don't mix Ruby thread primitives and calls to other actors: if you make
    a call to another actor with a mutex held, you're doing it wrong. It's
