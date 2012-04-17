@@ -24,7 +24,7 @@ Here are a few rules you can follow to keep this from happening:
    the only reference to it, and want to do some metaprogramming before using
    it as part of a test.
 
-2. Don't mutate the state of objects you've sent in calls to other actors:
+2. Don't mutate the state of objects you've passed as arguments in calls to other actors.
    This means you must think about data in one of two different ways: either
    you "fire and forget" the data, leaving it for other actors to do with
    what they will, or you must treat it as immutable if you have any plans
