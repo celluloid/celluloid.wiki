@@ -26,3 +26,6 @@ A: ```Celluloid.exception_handler { |ex| MyNotifier.notify(ex) }```
 
 ## Q: How can I raise an exception in the caller without crashing the receiver?
 A: ```abort MyException.new("you f'd up, not me!")```
+
+## Q: Can I do blocking I/O inside an actor? (or do I have to use [Celluloid::IO](https://github.com/celluloid/celluloid-io))
+A: YES, you can do blocking I/O (or any other type of blocking operation) inside an actor. All actors run inside their own thread, so making blocking calls will only block *that* actor, not every actor in the system. However, you should still avoid making *indefinite* blocking calls, e.g. accepting from a listener socket, without using Celluloid::IO. Celluloid::IO is also useful if you want to service many sockets with a single actor.
