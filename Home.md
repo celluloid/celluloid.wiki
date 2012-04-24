@@ -16,10 +16,6 @@
 * [[Thread Safety Notes]]: learn about how to tell if a particular gem is thread-safe
 * [[Projects Using Celluloid]]: using Celluloid? Tell people here
 
-Tutorials and use cases:
-
-* [[Celluloid and EventMachine]]: why, when and how
-
 API documentation (YARD):
 
 * [Celluloid (Module)](http://celluloid.github.com/yard/Celluloid.html): Celluloid's primary API
