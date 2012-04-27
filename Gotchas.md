@@ -81,10 +81,12 @@ However due to how Fibers are implemented in JRuby, each Fiber actually spawns n
 
 This poses funny problems for libs which use it to store thread-local data. In example: ```ActiveRecord``` stores connection id in there. That means each Task will check out new connection from connection pool, never checking it in if you don't handle it properly.
 
-Best way to handle it is either ensure that each method runs in ```exclusive``` block, or checkout database connection for each Task separately.
+Best way to handle it is to understand, that each method call to celluloid actor will have its own Task, Fiber and new ```Thread.current```.
 
 ### You're actually running threaded IO instead of evented IO with celluloid-io.
 
 Each connected client gets new Task, each Task gets new Fiber, each Fiber has its own thread. This is currently unsolvable with JRuby. [GSOC 2012 has a student working](http://www.google-melange.com/gsoc/project/google/gsoc2012/milos/20003) on [Kilim-based fibers for JRuby](http://jira.codehaus.org/browse/JRUBY-6408), which should solve this problem, but until then you're basically using threaded IO.
+
+And besides, ```#write_nonblock``` is broken on JRuby 1.6.6 (actually uses blocking IO, hangs and consumes huge amounts of RAM randomly), and 1.6.7 [see this bug](https://github.com/celluloid/celluloid-io/issues/15).
 
 This is solvable by using Netty or EventMachine on JRuby for IO handling.
