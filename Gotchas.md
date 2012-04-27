@@ -53,3 +53,38 @@ Here are a few rules you can follow to keep this from happening:
 ## Blocks
 
 The semantics of blocks in Celluloid can be confusing. Please see the section on [[blocks]] for more information.
+
+## Tasks & JRuby
+
+Each method call running concurrently on an actor creates a new Task with associated Fiber. E.g.:
+
+```ruby
+class Foo
+  def initialize(bar)
+    @bar = bar
+  end
+
+  def work
+     bar.work # Actor that blocks for 5 seconds.
+  end
+end
+
+f = Foo.new(some_bar)
+5.times { f.work! } # Now you have 5 tasks.
+```
+
+Celluloid uses this to avoid deadlocks and to run concurrent tasks more effectively (you can disable it with ```Celluloid.exclusive(&block)```). For example celluloid-io uses this concept to manage multiple connected clients in a non-blocking evented fashion.
+
+However due to how Fibers are implemented in JRuby, each Fiber actually spawns new kernel-level thread. Which means:
+
+### You have separate ```Thread.current``` for each Task.
+
+This poses funny problems for libs which use it to store thread-local data. In example: ```ActiveRecord``` stores connection id in there. That means each Task will check out new connection from connection pool, never checking it in if you don't handle it properly.
+
+Best way to handle it is either ensure that each method runs in ```exclusive``` block, or checkout database connection for each Task separately.
+
+### You're actually running threaded IO instead of evented IO with celluloid-io.
+
+Each connected client gets new Task, each Task gets new Fiber, each Fiber has its own thread. This is currently unsolvable with JRuby. [GSOC 2012 has a student working](http://www.google-melange.com/gsoc/project/google/gsoc2012/milos/20003) on [Kilim-based fibers for JRuby](http://jira.codehaus.org/browse/JRUBY-6408), which should solve this problem, but until then you're basically using threaded IO.
+
+This is solvable by using Netty or EventMachine on JRuby for IO handling.
