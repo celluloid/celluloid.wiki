@@ -1,4 +1,4 @@
-### NOTE: This feature is available in version 0.11.x only!
+### NOTE: This feature is available in version 0.11.x and above only!
 
 Celluloid provides a generalized worker pool to all classes that include `Celluloid` via the `.pool` method. Workers run in their own thread, so it's a great way to manage a thread pool with a fixed level of parallelism (e.g. one thread per CPU)
 
