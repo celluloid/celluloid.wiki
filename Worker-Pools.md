@@ -1,12 +1,12 @@
-### NOTE: This feature is available in HEAD only!
+### NOTE: This feature is available in version 0.11.x only!
 
-Celluloid provides a generalized worker pool via the `Celluloid::Worker` module. All workers run in their own thread, so Celluloid::Worker is a great way to manage a thread pool with a fixed level of parallelism (e.g. one thread per CPU)
+Celluloid provides a generalized worker pool to all classes that include `Celluloid` via the `.pool` method. Workers run in their own thread, so it's a great way to manage a thread pool with a fixed level of parallelism (e.g. one thread per CPU)
 
-To declare a worker, include `Celluloid::Worker` into your class. Please be aware that by doing so, you will also be including Celluloid and promoting your actor to a concurrent Celluloid object running in its own thread (but that's the point, of course)
+Previously, you had to include `Celluloid::Worker`, but since [this commit](https://github.com/celluloid/celluloid/commit/d63fb4141915d6a0e68fbe58390b0f2395e890df) that is no longer the case.
 
 ```ruby
 class MyWorker
-  include Celluloid::Worker
+  include Celluloid
 
   def add_one(number)
     # roflscale computation goes here
@@ -58,7 +58,7 @@ Async calls can be used for "fire and forget" work processing:
 
 ### Got GIL?
 
-If you are using JRuby or Rubinius, Celluloid::Worker will distribute work being done in Ruby code across multiple CPU cores.
+If you are using JRuby or Rubinius, Celluloid will distribute work being done in Ruby code across multiple CPU cores.
 
 However, if you are using MRI/YARV, this isn't the case, because this interpreter has a global interpreter lock which prevents parallel execution of Ruby threads. This is fine if you are doing parallel I/O, but it is not the case if you are trying to do parallel computation.
 
