@@ -13,7 +13,7 @@ You can also run one of your actors in the foreground by calling the `run` metho
 MyClass.run
 ```
 
-However, a better solution is to leverage Celluloid's supervision tree feature, and build a [Celluloid::SupervisionGroup](supervision group) whose watchdog you can run in the foreground. Instead of just sleeping the main thread, you can define the toplevel group of a supervision tree as a class, then do:
+However, a better solution is to leverage Celluloid's supervision tree feature, and build a [Celluloid::SupervisionGroup](Supervision Groups) whose watchdog you can run in the foreground. Instead of just sleeping the main thread, you can define the toplevel group of a supervision tree as a class, then do:
 
 ```ruby
 MyGroup.run
