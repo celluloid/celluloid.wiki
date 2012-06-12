@@ -7,7 +7,13 @@ The simplest thing to do is to simply sleep the main thread, which allows all of
 sleep
 ```
 
-However, a better solution is to leverage Celluloid's supervision tree feature, and build a [Celluloid::Group](Groups) whose watchdog you can run in the foreground. Instead of just sleeping the main thread, you can define the toplevel group of a supervision tree as a class, then do:
+You can also run one of your actors in the foreground by calling the `run` method on its class, passing it all the arguments you'd ordinarily pass to `new`:
+
+```ruby
+MyClass.run
+```
+
+However, a better solution is to leverage Celluloid's supervision tree feature, and build a [Celluloid::SupervisionGroup](supervision group) whose watchdog you can run in the foreground. Instead of just sleeping the main thread, you can define the toplevel group of a supervision tree as a class, then do:
 
 ```ruby
 MyGroup.run
