@@ -44,6 +44,6 @@ arguments are passed to initialize just like you called _new_.
 
 **See Also:**
 
-* [[Groups]]: supervise multiple actors (or other groups)
+* [[Supervision-Groups]]: supervise multiple actors (or other groups)
 * [[Registry]]: name actors
 * [Celluloid::Supervisor](http://celluloid.github.com/yard/Celluloid/Supervisor.html): YARD documentation
