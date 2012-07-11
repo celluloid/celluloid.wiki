@@ -17,7 +17,8 @@ Here are a few rules you can follow to keep this from happening:
    cases where you want to pass an actor around to other actors or threads,
    use `Celluloid::Actor.current`, or if you're within an actor itself, you can
    just call `Actor.current` as you've included the `Celluloid` module. (NOTE:
-   This is a problem that Celluloid [shares with Akka](http://doc.akka.io/docs/akka/snapshot/scala/typed-actors.html))
+   This is a problem that Celluloid [shares with Akka](http://doc.akka.io/docs/akka/snapshot/scala/typed-actors.html),
+   see the Warning about 'this' part way down the page)
    If you really need to get a hold of `self` in order to add instance-specific behavior, e.g for
    metaprogramming purposes or adding stubs during tests, call `MyActor#wrapped_object` to
    obtain the actual object an actor is wrapping. This isn't thread safe in
