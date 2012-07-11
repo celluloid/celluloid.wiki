@@ -7,7 +7,7 @@ you can't simply forget they're there.
 The thread-safety guarantees Celluloid provides around synchronizing access to
 instance variables only work so long as all access to actors go through the
 proxy objects. If the real objects that Celluloid is wrapping in an actor
-manage to leak out of the system, all hell will break loose.
+manage to leak out of the system, all [hell will break loose](https://gist.github.com/131439c744bfe4dedc6b).
 
 Here are a few rules you can follow to keep this from happening:
 
