@@ -22,7 +22,7 @@ end
 ```
 
 Now when you create new instances of this class, they're actually concurrent
-objects, each running in their own thread:
+objects, each running in their own thread, called "cells" (or actors):
 
 ```ruby
 >> charlie = Sheen.new "Charlie Sheen"
@@ -69,5 +69,6 @@ corresponding sections below for more information.
 
 **See also:**
 
+* [[Lifecycle]]: cells aren't automatically garbage collected like objects!
 * [[Futures]]: call a method asynchronously, but obtain the return value later
 * [Celluloid (Module)](http://celluloid.github.com/yard/Celluloid.html): YARD documentation for the Celluloid module, the primary API for all things Celluloid
