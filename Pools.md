@@ -56,6 +56,26 @@ Async calls can be used for "fire and forget" work processing:
 (0..10).to_a.each { |n| pool.add_one!(n) }
 ```
 
+### Gotcha: Don't make pools inside workers!
+
+Never ever do anything like this:
+
+```ruby
+class MyWorker
+  include Celluloid
+
+  def add_one(number)
+    # Making a pool inside a pool!
+    pool = MyWorker.pool
+
+    # roflscale computation goes here
+    number + 1
+  end
+end
+```
+
+Using MyWorker.pool within MyWorker will result in an unbounded explosion of worker threads.
+
 ### Got GIL?
 
 If you are using JRuby or Rubinius, Celluloid will distribute work being done in Ruby code across multiple CPU cores.
