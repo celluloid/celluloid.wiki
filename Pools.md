@@ -64,14 +64,15 @@ Never ever do anything like this:
 class MyWorker
   include Celluloid
 
-  def add_one(number)
+  def do_something
     # Making a pool inside a pool!
     pool = MyWorker.pool
-
-    # roflscale computation goes here
-    number + 1
+    pool.do_something
   end
 end
+
+pool = MyWorker.pool
+pool.do_something
 ```
 
 Using MyWorker.pool within MyWorker will result in an unbounded explosion of worker threads.
