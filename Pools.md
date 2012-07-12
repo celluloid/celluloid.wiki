@@ -1,8 +1,6 @@
 ### NOTE: This feature is available in version 0.11.x and above only!
 
-Celluloid provides a generalized worker pool to all classes that include `Celluloid` via the `.pool` method. Workers run in their own thread, so it's a great way to manage a thread pool with a fixed level of parallelism (e.g. one thread per CPU)
-
-Previously, you had to include `Celluloid::Worker`, but since [this commit](https://github.com/celluloid/celluloid/commit/d63fb4141915d6a0e68fbe58390b0f2395e890df) that is no longer the case.
+Celluloid provides a generalized pool mechanism to all classes that include `Celluloid` via the `.pool` class method. Let's say we have the following class that includes Celluloid:
 
 ```ruby
 class MyWorker
@@ -15,11 +13,13 @@ class MyWorker
 end
 ```
 
-To create a pool of workers, call the `pool` class method on your worker class:
+To create a pool of workers, call the `pool` class method on your worker class where you would otherwise call the `new` method:
 
 ```ruby
 pool = MyWorker.pool
 ```
+
+The `pool` variable now holds a proxy object which will delegate incoming method calls, async calls, and futures to a pool of MyWorker cells. By default, the pool method will make one MyWorker cell for each CPU core available in the system. This means you can fire whatever work you want at the pool and it will automatically parallelize across all available CPU cores (see notes on GIL below)
 
 The pool method also accepts options:
 
