@@ -8,3 +8,6 @@ A globally federated distributed encrypted datastore
 
 ### [Adhearsion](https://github.com/adhearsion/adhearsion)
 An open-source telephony development framework
+
+### [ActiveMessaging](https://github.com/kookster/activemessaging)
+An attempt to bring the simplicity and elegance of Rails development to the world of messaging
