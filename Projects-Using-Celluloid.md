@@ -14,3 +14,6 @@ An attempt to bring the simplicity and elegance of Rails development to the worl
 
 ### [RingLeader](https://github.com/aniero/ringleader)
 Pow-like application proxy
+
+### [Brighter Planet API client](https://github.com/brighterplanet/carbon)
+Multi-threaded API client
