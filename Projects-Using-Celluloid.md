@@ -13,7 +13,7 @@ An open-source telephony development framework
 An attempt to bring the simplicity and elegance of Rails development to the world of messaging
 
 ### [Ringleader](https://github.com/aniero/ringleader)
-Pow-like application proxy
+A proxy server for on-demand socket applications
 
 ### [Brighter Planet API client](https://github.com/brighterplanet/carbon)
 Multi-threaded API client
