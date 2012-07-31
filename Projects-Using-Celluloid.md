@@ -12,7 +12,7 @@ An open-source telephony development framework
 ### [ActiveMessaging](https://github.com/kookster/activemessaging)
 An attempt to bring the simplicity and elegance of Rails development to the world of messaging
 
-### [RingLeader](https://github.com/aniero/ringleader)
+### [Ringleader](https://github.com/aniero/ringleader)
 Pow-like application proxy
 
 ### [Brighter Planet API client](https://github.com/brighterplanet/carbon)
