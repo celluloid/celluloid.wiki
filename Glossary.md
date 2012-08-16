@@ -5,3 +5,7 @@ Actors are a concurrency primitive which combine computation, state, and message
 ### Cell
 
 Cell refers to a concurrent object within Celluloid. For all intents and purposes within Celluloid, cells are synonymous with **actors**.
+
+### [[Linking]]
+
+A system Celluloid uses to propagate errors between actors. Linking can either be unidirectional (using **monitor**) or bidirectional (using **link**)
