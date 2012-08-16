@@ -11,3 +11,19 @@ Celluloid.logger = Rails.logger
 The logger class you specify must be thread-safe, although with a logging
 API about the worst you have to worry about with thread safety bugs is
 out-of-order messages in the log.
+
+Logging Within Actors
+---------------------
+
+Want to log stuff within actors? You can include `Celluloid::Logging` in your Celluloid-based classes:
+
+```ruby
+class MyActor
+  include Celluloid
+  include Celluloid::Logger
+
+  def initialize
+    # This is the same as caling Celluloid::Logger.info
+    info "Starting up..."
+  end
+end
