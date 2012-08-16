@@ -16,6 +16,7 @@
 * [[Gotchas]]: learn to avoid common mistakes when using Celluloid
 * [[Thread Safety Notes]]: learn about how to tell if a particular gem is thread-safe
 * [[Projects Using Celluloid]]: using Celluloid? Tell people here
+* [[Glossary]]: A guide to Celluloid terminology
 
 API documentation (YARD):
 
