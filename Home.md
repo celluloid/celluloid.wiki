@@ -1,6 +1,7 @@
 * [[Basic Usage]]: learn the basics of Celluloid
 * [[Frequently Asked Questions]]: a hopefully up-to-date list of common questions
 * [[Actor Lifecycle]]: unlike regular objects, actors aren't garbage collected! Learn how to manage them
+* [[Gotchas]]: learn to avoid common mistakes when using Celluloid
 * [[Futures]]: request a method call (or compute a block) and get the result later
 * [[Linking]]: link actors together so they receive each other's exit messages
 * [[Registry]]: give your actors a name so other actors can find them
@@ -13,7 +14,6 @@
 * [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
 * [[Logging]]: configure Celluloid's logger to log to files or elsewhere
 * [[Blocks]]: notes on how Celluloid handles blocks
-* [[Gotchas]]: learn to avoid common mistakes when using Celluloid
 * [[Thread Safety Notes]]: learn about how to tell if a particular gem is thread-safe
 * [[Projects Using Celluloid]]: using Celluloid? Tell people here
 * [[Glossary]]: A guide to Celluloid terminology
