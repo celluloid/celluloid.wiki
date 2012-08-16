@@ -19,6 +19,7 @@
 
 API documentation (YARD):
 
-* [Celluloid (Module)](http://celluloid.github.com/yard/Celluloid.html): Celluloid's primary API
-* [Celluloid::ClassMethods](http://celluloid.github.com/yard/Celluloid/ClassMethods.html): Class methods added to classes which include Celluloid
-* [All Celluloid classes](http://celluloid.github.com/yard/class_list.html)
+* [YARD Documentation](http://rubydoc.info/gems/celluloid/frames): Main documentation site
+* [Celluloid (Module)](http://rubydoc.info/gems/celluloid/Celluloid): Celluloid's primary API
+* [Celluloid::ClassMethods](http://rubydoc.info/gems/celluloid/Celluloid/ClassMethods): Class methods added to classes which include Celluloid
+* [All Celluloid classes](http://rubydoc.info/gems/celluloid/index)
