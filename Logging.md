@@ -12,7 +12,7 @@ The logger class you specify must be thread-safe, although with a logging
 API about the worst you have to worry about with thread safety bugs is
 out-of-order messages in the log.
 
-Logging Within Actors
+Logging within actors
 ---------------------
 
 Want to log stuff within actors? You can include `Celluloid::Logging` in your Celluloid-based classes:
