@@ -40,3 +40,13 @@ w1.work!
 
 sleep 3 # Wait until all threads finish.
 ```
+
+Running this code gives us:
+
+```plain
+14:44:53 [worker_1] Issuing blocking call to worker_2.
+14:44:53 [worker_1] Working really hard.
+14:44:53 [worker_2] Waiting for 1 seconds.
+14:44:54 [worker_2] Done waiting.
+14:44:54 [worker_1] Blocking call returned.
+```
