@@ -8,42 +8,37 @@ Example
 -------
 
 ```ruby
-  class Worker
-    include Celluloid
+class Worker
+  include Celluloid
+  include Celluloid::Logger
 
-    def initialize(name)
-      @name = name
-    end
-
-    def work
-      log "Working really hard."
-    end
-
-    def wait(name, worker)
-      log "Issuing blocking call to #{name}."
-      worker.wait_for(1)
-      log "Blocking call returned."
-    end
-
-    def wait_for(time)
-      log "Waiting for #{time} seconds."
-      Kernel.sleep time
-      log "Done waiting."
-    end
-
-    def log(message)
-      puts ("%s [%s] %s" % [
-        Time.now.strftime("%H:%M:%S"), @name, message
-      ])
-    end
+  def initialize(name)
+    @name = name
   end
 
-  w1 = Worker.new("worker_1")
-  w2 = Worker.new("worker_2")
-  w1.wait!("worker_2", w2)
-  w1.work!
+  def work
+    info "Working really hard."
+  end
 
-  sleep 3 # Wait until all threads finish.
+  def wait(name, worker)
+    info "Issuing blocking call to #{name}."
+    worker.wait_for(1)
+    info "Blocking call returned."
+  end
+
+  def wait_for(time)
+    info "Waiting for #{time} seconds."
+    sleep time
+    info "Done waiting."
+  end
+end
+
+w1 = Worker.new("worker_1")
+w2 = Worker.new("worker_2")
+w1.wait!("worker_2", w2)
+w1.work!
+
+sleep 3 # Wait until all threads finish.
 ```
 
 Running this code gives us:
