@@ -22,8 +22,8 @@ Celluloid::Supervisor#actor method:
 ```ruby
 >> supervisor = Sheen.supervise "Charlie Sheen"
  => #<Celluloid::Supervisor(Sheen) "Charlie Sheen">
->> charlie = supervisor.actors
- => [#<Celluloid::Actor(Sheen:0x00000100a312d0)>]
+>> charlie = supervisor.actors.first
+ => #<Celluloid::Actor(Sheen:0x00000100a312d0)>
 ```
 
 Supervisors can also automatically put actors into the actor _registry_ using
