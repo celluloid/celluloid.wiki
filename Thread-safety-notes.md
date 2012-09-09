@@ -13,7 +13,7 @@ their APIs behave.
 
 The #1 thread safety issue to look out for in a Ruby library is if it provides
 some sort of singleton access to a particular object through a class method,
-e.g MyClass.zomgobject, as opposed to asking you do do MyClass.new. If you
+e.g MyClass.zomgobject, as opposed to asking you to do MyClass.new. If you
 aren't allocating the object, it isn't yours, it's somebody else's, and you
 better damn well make sure you can share nice, or you shouldn't play with it
 at all.
