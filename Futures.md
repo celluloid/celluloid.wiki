@@ -1,5 +1,5 @@
 Futures allow you to request a computation and get the result later. There are two types of futures supported by Celluloid: method futures and block futures. Method futures work by invoking the _future_ method on an actor. This method is analogous to the typical _send_ method in that it takes a method name,
-followed by an arbitrary number of arguments, and a block. Let's invoke the report method from the charlie object from the [[basic usage]] example using a future:
+followed by an arbitrary number of arguments, and a block. Let's invoke the report method from the `charlie` object from the [[basic usage]] example using a future:
 
 ```ruby
 >> future = charlie.future.report
