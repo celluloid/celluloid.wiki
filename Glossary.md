@@ -14,7 +14,11 @@ Cell refers to a concurrent object within Celluloid. For all intents and purpose
 
 ### Erlang Mode
 
-An alternative name for [[Exclusive]] mode, where **actors** (a.k.a. **cells**) only process one message at a time. The opposite of Erlang Mode is **ATOM Mode** where actors pipeline work and are potentially processing many methods simultaneously, albeit all but one is blocked on an outstanding message (thus there is no parallelism to the message processing)
+An alternative name for exclusive mode
+
+### [[Exclusive]] Mode
+
+An [execution mode](Execution Modes) where **actors** (a.k.a. **cells**) only process one message at a time. The opposite of Erlang Mode is **ATOM Mode** where actors pipeline work and are potentially processing many methods simultaneously, albeit all but one is blocked on an outstanding message (thus there is no parallelism to the message processing)
 
 ### [[Linking]]
 
