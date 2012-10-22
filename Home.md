@@ -1,6 +1,7 @@
 * [[Basic Usage]]: learn the basics of Celluloid
 * [[Frequently Asked Questions]]: a hopefully up-to-date list of common questions
 * [[Actor Lifecycle]]: unlike regular objects, actors aren't garbage collected! Learn how to manage them
+* [[Execution Modes]]: Celluloid guarantees only one method runs at a time but can reorder work. Learn how!
 * [[Gotchas]]: learn to avoid common mistakes when using Celluloid
 * [[Futures]]: request a method call (or compute a block) and get the result later
 * [[Linking]]: link actors together so they receive each other's exit messages
