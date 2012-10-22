@@ -1,0 +1,1 @@
+By default Celluloid uses ATOM Mode
