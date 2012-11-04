@@ -15,7 +15,7 @@ out-of-order messages in the log.
 Logging within actors
 ---------------------
 
-Want to log stuff within actors? You can include `Celluloid::Logging` in your Celluloid-based classes:
+Want to log stuff within actors? You can include `Celluloid::Logger` in your Celluloid-based classes:
 
 ```ruby
 class MyActor
