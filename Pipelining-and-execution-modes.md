@@ -1,0 +1,9 @@
+By default Celluloid uses "ATOM Mode" (see [[Glossary]]). In ATOM mode, Celluloid actors will "pipeline" work, meaning that in cases where they might execute a "blocking" call, they will continue processing incoming requests as opposed to waiting for the call to complete. This approach prevents the type of deadlocks you might ordinarily encounter in actor RPC systems such as Erlang or Akka.
+
+Celluloid creates a new "task" for each incoming message which, by default, creates a new Fiber for that message to be dispatched inside of. This allows Celluloid to provide synchronous-looking APIs with nonblocking behavior underneath. The following things will suspend the current "task" and allow other tasks to run:
+
+* Making a call from one actor to another
+* Waiting for a [Signals](signal)
+* Receiving a raw asynchronous message using the [Protocol interaction](receive method)
+* Sleeping using `Celluloid#sleep` (the default `sleep` if you include Actors)
+* Any I/O operations when using [Celluloid::IO]
