@@ -9,4 +9,4 @@ Celluloid creates a new "task" for each incoming message which, by default, crea
 * Sleeping using `Celluloid#sleep` (the default `sleep` for all Celluloid actors)
 * Any I/O operations when using [Celluloid::IO](https://github.com/celluloid/celluloid-io) or [Celluloid::ZMQ](https://github.com/celluloid/celluloid-zmq)
 
-The pipelined execution mode can be confusing and counterproductive in certain cases. Perhaps you really do want to block all incoming requests to an actor while it's waiting on one of the things above because you need to preserve the ordering of incoming messages. If so, you can use [[exclusive mode]] which guarantees that an actor will block on any of the above things until it is completed.
+The pipelined execution mode can be confusing and counterproductive in certain cases. Perhaps you really do want to block all incoming requests to an actor while it's waiting on one of the things above because you need to preserve the ordering of incoming messages. If so, you can use [[exclusive]] mode which guarantees that an actor will block on any of the above things until it is completed.
