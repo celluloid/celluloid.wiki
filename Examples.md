@@ -1,1 +1,0 @@
-* A "Hello, world" example constructed step by step can be found on Daniel Szmulewicz's blog: ['Hello, world' in style (concurrently)](http://danielsz.posterous.com/167870244)
