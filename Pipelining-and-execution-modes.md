@@ -2,8 +2,9 @@ By default Celluloid uses "ATOM Mode" (see [[Glossary]]). In ATOM mode, Celluloi
 
 Celluloid creates a new "task" for each incoming message which, by default, creates a new Fiber for that message to be dispatched inside of. This allows Celluloid to provide synchronous-looking APIs with nonblocking behavior underneath. The following things will suspend the current "task" and allow other tasks to run:
 
-* Making a call from one actor to another
+* Making a synchronous call from one actor to another
 * Waiting for a [signal](Signals)
-* Receiving a raw asynchronous message using the [`receive` method](Protocol interaction)
+* Waiting for the result of a [future](Futures)
+* Receiving a raw asynchronous message using the [`receive`](Protocol interaction) method
 * Sleeping using `Celluloid#sleep` (the default `sleep` if you include Actors)
 * Any I/O operations when using [Celluloid::IO]
