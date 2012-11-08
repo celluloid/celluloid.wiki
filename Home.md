@@ -17,6 +17,7 @@
 * [[Blocks]]: notes on how Celluloid handles blocks
 * [[Thread Safety Notes]]: learn about how to tell if a particular gem is thread-safe
 * [[Projects Using Celluloid]]: using Celluloid? Tell people here
+* [[Tutorials]]: list of tutorials touching on Celluloid
 * [[Glossary]]: A guide to Celluloid terminology
 
 API documentation (YARD):
