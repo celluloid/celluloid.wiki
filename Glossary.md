@@ -4,7 +4,7 @@ Actors are a concurrency primitive which combine computation, state, and message
 
 ### ATOM Mode
 
-ATOM Mode is Celluloid's default [execution mode](Execution Modes) and refers to the [ATOM concurrent object system for Python](http://python.org/workshops/1997-10/proceedings/atom/). In the ATOM model, concurrent objects pipeline work by allowing concurrently executing methods to be suspended and resumed based on incoming messages, albeit all but one is blocked on an outstanding message (thus there is no parallelism to the message processing)
+ATOM Mode is Celluloid's default [execution mode](Pipelining and Execution Modes) and refers to the [ATOM concurrent object system for Python](http://python.org/workshops/1997-10/proceedings/atom/). In the ATOM model, concurrent objects pipeline work by allowing concurrently executing methods to be suspended and resumed based on incoming messages, albeit all but one is blocked on an outstanding message (thus there is no parallelism to the message processing)
 
 The opposite of ATOM Mode is [Exclusive Mode](Exclusive)
  or **Erlang Mode** where **actors** (a.k.a. **cells**) only process one message at a time.
