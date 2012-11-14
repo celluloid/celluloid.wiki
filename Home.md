@@ -19,6 +19,7 @@
 * [[Projects Using Celluloid]]: using Celluloid? Tell people here
 * [[Tutorials]]: list of tutorials touching on Celluloid
 * [[Glossary]]: A guide to Celluloid terminology
+* [[Roadmap]]: Release milestones and upcoming features
 
 API documentation (YARD):
 
