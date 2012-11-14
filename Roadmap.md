@@ -10,6 +10,9 @@
 
 ## 1.0: First stable release
 
+### API FREEZE!
+* Begin following semantic versioning
+
 ### Remove:
 * Bang asynchronous syntax (with an option to pull it back in)
 * current_actor
