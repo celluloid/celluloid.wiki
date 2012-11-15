@@ -23,7 +23,7 @@ class MyActor
   include Celluloid::Logger
 
   def initialize
-    # This is the same as caling Celluloid::Logger.info
+    # This is the same as calling Celluloid::Logger.info
     info "Starting up..."
   end
 end
