@@ -14,7 +14,7 @@ class MyActor
   include Celluloid
 
   def initialize
-    wait_for_my_messages!
+    async.wait_for_my_messages
   end
 
   def wait_for_my_messages
