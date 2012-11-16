@@ -36,5 +36,9 @@ A: ```abort MyException.new("you f'd up, not me!")```
 ### Q: I'm trying to create 2000+ actors on OS X and I'm getting a "Cannot allocate memory" error. What do I do?
 A: Install Linux, problem solved? ;) Seriously though, [OS X has some built-in limitations on how many threads you can create](http://support.apple.com/kb/HT3854) and there's no workaround available at present, sorry.
 
-## Q: Can I do blocking I/O inside an actor? (or do I have to use [Celluloid::IO](https://github.com/celluloid/celluloid-io))
+### Q: Can I do blocking I/O inside an actor? (or do I have to use [Celluloid::IO](https://github.com/celluloid/celluloid-io))
 A: YES, you can do blocking I/O (or any other type of blocking operation) inside an actor, even if it requires native extensions (e.g. DB drivers). All actors run inside their own thread, so making blocking calls will only block *that* actor, not every actor in the system. Once the blocking I/O operation completes, the actor will resume processing its mailbox, and respond to any pending requests. However, you should still avoid making *indefinite* blocking calls, e.g. accepting from a listener socket, without using Celluloid::IO, as this can potentially lead to deadlocks. Celluloid::IO is also useful if you want to service many sockets with a single actor.
+
+### Q: What does a FiberStackError or SystemStackError mean?
+
+A: Please see the notes on [FiberStackErrors](https://github.com/celluloid/celluloid/wiki/Fiber-stack-errors)
