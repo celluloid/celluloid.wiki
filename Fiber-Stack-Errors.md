@@ -7,6 +7,18 @@ Celluloid::FiberStackError: stack level too deep (please see https://github.com/
 /Users/tony/src/celluloid/lib/celluloid/tasks/task_fiber.rb:46:in `resume'
 ```
 
-There are a few things that could be causing this error. Settle in and I will attempt to explain:
+There are a few things that could be causing this error. There are several possible explanations depending on what Ruby VM you are using:
 
-*Explanation coming soon!*
+### MRI: You are exceeding the stack depth available inside a Fiber
+
+Celluloid uses Fibers to implement its [pipelined execution model](Pipelining and execution modes). Unfortunately, as of Ruby 1.9.3, each Fiber is only afforded 4kB of stack space, which is extremely small. This will be remedied in Ruby 2.0 where the Fiber stack size will be configurable at runtime.
+
+Until then, there are a few workarounds:
+
+* **Use TaskThreads instead of TaskFibers**: To do this, add `task_class TaskThread` to your Celluloid-based classes. This will use a true thread with a full-size stack for each task instead of a fiber. This has more overhead but avoids the 4kB stack limit.
+* **Use `defer` to run code in a background thread**: For stack-heavy code, the `defer` keyword can be used to summon a background thread from Celluloid's thread pool to execute something that can't fit inside a fiber
+* **Use the `exclusive` class method to mark a method exclusive**: When you use the [exclusive](Exclusives) class method, Celluloid will run that method inside the parent thread instead of wrapping it in a Fiber. This sidesteps the Fiber stack size issues.
+
+### MRI: You are experiencing a compile-time misconfiguration
+
+If your code seems to work on your local development machine but blows up with a FiberStackError elsewhere, you may be experiencing a bug with the way your Ruby was compiled.
