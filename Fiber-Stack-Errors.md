@@ -8,3 +8,5 @@ Celluloid::FiberStackError: stack level too deep (please see https://github.com/
 ```
 
 There are a few things that could be causing this error. Settle in and I will attempt to explain:
+
+*Explanation coming soon!*
