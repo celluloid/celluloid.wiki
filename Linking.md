@@ -84,7 +84,7 @@ class JamesDean
     @little_bastard = PorscheSpider.new_link
   end
 
-  def drive_little_bastard
+  def drive_little_bastard!
     @little_bastard.drive_on_route_466
   end
 end
