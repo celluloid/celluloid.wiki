@@ -6,7 +6,7 @@ class JamesDean
   include Celluloid
   class CarInMyLaneError < StandardError; end
 
-  def drive_little_bastard
+  def drive_little_bastard!
     raise CarInMyLaneError, "that guy's gotta stop. he'll see us"
   end
 end
