@@ -13,7 +13,7 @@ end
 This group, when started, will launch MyActor and AnotherActor and automatically register them as Celluloid::Actor[:my_actor] and Celluloid::Actor[:another_actor]. It will also start a pool of 5 MyWorkers and register them as Celluloid::Actor[:my_worker_pool]. See [[Pools]] for more information about working with actor pools.
 
 Use :args to pass arguments to the actor's initialize method, it's value should always be an array.  
-In the example above, it will result in call something like AnotherActor.new(:start_working_right_now => true).
+The example above will result in calling something like AnotherActor.new(:start_working_right_now => true).
 
 To launch your group, do:
 
