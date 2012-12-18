@@ -24,7 +24,7 @@ The `pool` variable now holds a proxy object which will delegate incoming method
 The pool method also accepts options:
 
 ```ruby
-pool = MyWorker.pool(size: 9000, args: [:foo, :bar, :baz])
+pool = MyWorker.pool(size: 100, args: [:foo, :bar, :baz])
 ```
 
 The available options are:
