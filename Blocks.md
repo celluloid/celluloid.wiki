@@ -8,6 +8,8 @@ Blocks are presently not supported by [DCell](https://github.com/celluloid/dcell
 
 There is a WIP branch which is aiming to fix this problem and bring the safety guarantees of Celluloid to blocks. 
 
+See [#55](https://github.com/celluloid/celluloid/pull/55) and [#104](https://github.com/celluloid/celluloid/pull/104)
+
 ### Strategy
 
 By intermediating the blocks passed between Actors, this branch eliminates the leakage of lexical and object scopes between Actors. 
