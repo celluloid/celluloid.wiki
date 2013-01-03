@@ -25,7 +25,7 @@ A pool also works with the Registry. It can be registered just like a normal act
 
 ```ruby
 Celluloid::Actor[:a_pool] = MyWorker.pool
-Celluloid::Actor[:a_pool].add_one(3)
+i_am_two = Celluloid::Actor[:a_pool].add_one(1)
 ```
 
 The pool method also accepts options:
