@@ -21,6 +21,13 @@ pool = MyWorker.pool
 
 The `pool` variable now holds a proxy object which will delegate incoming method calls, async calls, and futures to a pool of MyWorker cells. By default, the pool method will make one MyWorker cell for each CPU core available in the system. This means you can fire whatever work you want at the pool and it will automatically parallelize across all available CPU cores (see notes on GIL below).
 
+A pool also works with the Registry. It can be registered just like a normal actor.
+
+```ruby
+Celluloid::Actor[:a_pool] = MyWorker.pool
+Celluloid::Actor[:a_pool].add_one(3)
+```
+
 The pool method also accepts options:
 
 ```ruby
