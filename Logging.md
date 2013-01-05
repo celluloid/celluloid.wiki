@@ -28,3 +28,5 @@ class MyActor
   end
 end
 ```
+
+It is duck-typed to the Rails logger and can respond to `info`, `debug`, `warn`, and `error`.
