@@ -13,44 +13,55 @@ Here are a few rules you can follow to keep this from happening:
 
 ## Basic rules
 
-1. ***NEVER RETURN `self` (or pass self as an argument to other actors)***: in
-   cases where you want to pass an actor around to other actors or threads,
-   use `Celluloid::Actor.current`, or if you're within an actor itself, you can
-   just call `Actor.current` as you've included the `Celluloid` module. (NOTE:
-   This is a problem that Celluloid [shares with Akka](http://doc.akka.io/docs/akka/snapshot/scala/typed-actors.html),
-   see the Warning about 'this' part way down the page)
-   If you really need to get a hold of `self` in order to add instance-specific behavior, e.g for
-   metaprogramming purposes or adding stubs during tests, call `MyActor#wrapped_object` to
-   obtain the actual object an actor is wrapping. This isn't thread safe in
-   general but is perfectly fine to do if you've just created an actor, hold
-   the only reference to it, and want to do some metaprogramming before using
-   it as part of a test.
+### NEVER RETURN `self` (or pass self as an argument to other actors)
 
-2. Don't mutate the state of objects you've passed as arguments in calls to other actors.
-   This means you must think about data in one of two different ways: either
-   you "fire and forget" the data, leaving it for other actors to do with
-   what they will, or you must treat it as immutable if you have any plans
-   of sharing it with other actors. If you're paranoid (and when you're
-   dealing with concurrency, there's nothing wrong with being paranoid),
-   you can freeze objects so you can detect subsequent mutations (or rather,
-   turn attempts at mutation into errors). If you want to use freeze, be aware
-   that freeze is shallow and will not freeze all objects referenced by the
-   object you're freezing.
+in cases where you want to pass an actor around to other actors or threads,
+use `Celluloid::Actor.current`, or if you're within an actor itself, you can
+just call `Actor.current` as you've included the `Celluloid` module.
 
-3. Don't mix Ruby thread primitives and calls to other actors: if you make
-   a call to another actor with a mutex held, you're doing it wrong. It's
-   perfectly fine and strongly encouraged to call out to thread safe
-   libraries from Celluloid actors. However, if you're using libraries that
-   acquire mutexes and then execute callbacks (e.g. they take a block while
-   they're holding a mutex) the guarantees that Celluloid provides will
-   become weak and you may encounter deadlocks.
+This is a problem that Celluloid [shares with Akka][akka] (see the warning
+about 'this' part way down the page) and [Go][go].
+   
+If you really need to get a hold of `self` in order to add instance-specific behavior, e.g for
+metaprogramming purposes or adding stubs during tests, call `MyActor#wrapped_object` to
+obtain the actual object an actor is wrapping. This isn't thread safe in
+general but is perfectly fine to do if you've just created an actor, hold
+the only reference to it, and want to do some metaprogramming before using
+it as part of a test.
 
-4. Use Fibers at your own risk: Celluloid employs Fibers as an intrinsic part
-   of how it implements actors. While it's possible for certain uses of Fibers
-   to cooperatively work alongside how Celluloid behaves, in most cases you'll
-   be writing a check you can't afford. So please ask yourself: why are you
-   using Fibers, and why can't it be solved by a block? If you've got a really
-   good reason and you're feeling lucky, knock yourself out.
+[akka]: http://doc.akka.io/docs/akka/snapshot/scala/typed-actors.html
+[go]: http://blog.golang.org/2010/07/share-memory-by-communicating.html
+
+### Don't mutate the state of objects you've passed as arguments in calls to other actors.
+
+This means you must think about data in one of two different ways: either
+you "fire and forget" the data, leaving it for other actors to do with
+what they will, or you must treat it as immutable if you have any plans
+of sharing it with other actors. If you're paranoid (and when you're
+dealing with concurrency, there's nothing wrong with being paranoid),
+you can freeze objects so you can detect subsequent mutations (or rather,
+turn attempts at mutation into errors). If you want to use freeze, be aware
+that freeze is shallow and will not freeze all objects referenced by the
+object you're freezing.
+
+### Don't mix Ruby thread primitives and calls to other actors
+
+If you make a call to another actor with a mutex held, you're doing it wrong. 
+
+While it's perfectly fine and strongly encouraged to call out to thread safe
+libraries from Celluloid actors, if you're using libraries that acquire
+mutexes and then execute callbacks (e.g. they take a block while they're
+holding a mutex) the guarantees that Celluloid provides will become weak
+and you may encounter deadlocks.
+
+### Use Fibers at your own risk
+
+Celluloid employs Fibers as an intrinsic part of how it implements actors.
+While it's possible for certain uses of Fibers to cooperatively work
+alongside how Celluloid behaves, in most cases you'll be writing a check
+you can't afford. So please ask yourself: why are you using Fibers, and
+why can't it be solved by a block? If you've got a really good reason and
+you're feeling lucky, knock yourself out.
 
 ## Blocks
 
@@ -79,8 +90,8 @@ Celluloid uses this to avoid deadlocks and to run concurrent tasks more effectiv
 
 However due to how Fibers are implemented in JRuby, each Fiber actually spawns new kernel-level thread. Which means:
 
-### You have separate ```Thread.current``` for each Task.
+***You have separate ```Thread.current``` for each Task.***
+
+This is a bit of strange JRuby errata and most likely should be considered a JRuby bug.
 
 This poses funny problems for libs which use it to store thread-local data. In example: ```ActiveRecord``` stores connection id in there. That means each Task will check out new connection from connection pool, never checking it in if you don't handle it properly.
-
-Best way to handle it is to understand, that each method call to celluloid actor will have its own Task, Fiber and new ```Thread.current```.
