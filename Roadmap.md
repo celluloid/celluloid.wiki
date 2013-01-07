@@ -20,4 +20,4 @@
 
 ### Showstoppers
 * Recursion detection [[#22](https://github.com/celluloid/celluloid/issues/22)]
-* Stale links [[#102](https://github.com/celluloid/celluloid/issues/102)]
+* ~~Stale links [[#102](https://github.com/celluloid/celluloid/issues/102)]~~
