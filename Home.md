@@ -18,7 +18,7 @@
 * [[Timers]]: run a method after a given amount of time
 * [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
 
-## Other misc info
+## Resources
 
 * [[Logging]]: configure Celluloid's logger to log to files or elsewhere
 * [[Blocks]]: notes on how Celluloid handles blocks
@@ -28,7 +28,7 @@
 * [[Glossary]]: A guide to Celluloid terminology
 * [[Roadmap]]: Release milestones and upcoming features
 
-## API documentation
+## API Documentation
 
 * [YARD Documentation](http://rubydoc.info/gems/celluloid/frames): Main documentation site
 * [Celluloid (Module)](http://rubydoc.info/gems/celluloid/Celluloid): Celluloid's primary API
