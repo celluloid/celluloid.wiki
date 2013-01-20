@@ -1,9 +1,12 @@
 ## 0.13: Last Pre-1.x Release
 
 ### Deprecation warnings:
-* Bang asynchronous syntax
-* current_actor
-* has_mailbox
+* ~~Bang asynchronous syntax~~
+* ~~current_actor~~ (not deprecating)
+* ~~has_mailbox~~ (gone)
+
+### Bugs
+* Fix thread local access inside actors
 
 ### Major semantic changes:
 * Run blocks in caller by default [[#104](https://github.com/celluloid/celluloid/pull/104)]
