@@ -1,4 +1,4 @@
-# Celluloid::FSM
+# built-in FSM module
 
 
 # pluginaweek/state_machine gem
