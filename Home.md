@@ -1,8 +1,12 @@
+## Getting Started
+
 * [[Basic Usage]]: learn the basics of Celluloid
 * [[Frequently Asked Questions]]: a hopefully up-to-date list of common questions
 * [[Actor Lifecycle]]: unlike regular objects, actors aren't garbage collected! Learn how to manage them
 * [[Pipelining and Execution Modes]]: Celluloid guarantees only one method runs at a time but can reorder work. Learn how!
 * [[Gotchas]]: learn to avoid common mistakes when using Celluloid
+
+## Features
 * [[Futures]]: request a method call (or compute a block) and get the result later
 * [[Linking]]: link actors together so they receive each other's exit messages
 * [[Registry]]: give your actors a name so other actors can find them
@@ -13,6 +17,9 @@
 * [[Exclusive]]: avoid deferring to the scheduler when waiting on other actors or system events
 * [[Timers]]: run a method after a given amount of time
 * [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
+
+## Other misc info
+
 * [[Logging]]: configure Celluloid's logger to log to files or elsewhere
 * [[Blocks]]: notes on how Celluloid handles blocks
 * [[Thread Safety Notes]]: learn about how to tell if a particular gem is thread-safe
@@ -21,7 +28,7 @@
 * [[Glossary]]: A guide to Celluloid terminology
 * [[Roadmap]]: Release milestones and upcoming features
 
-API documentation (YARD):
+## API documentation:
 
 * [YARD Documentation](http://rubydoc.info/gems/celluloid/frames): Main documentation site
 * [Celluloid (Module)](http://rubydoc.info/gems/celluloid/Celluloid): Celluloid's primary API
