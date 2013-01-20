@@ -28,7 +28,7 @@
 * [[Glossary]]: A guide to Celluloid terminology
 * [[Roadmap]]: Release milestones and upcoming features
 
-## API documentation:
+## API documentation
 
 * [YARD Documentation](http://rubydoc.info/gems/celluloid/frames): Main documentation site
 * [Celluloid (Module)](http://rubydoc.info/gems/celluloid/Celluloid): Celluloid's primary API
