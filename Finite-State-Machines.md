@@ -2,6 +2,9 @@
 
 Description of the built-in Celluloid::FSM module here...
 
+# rtwomey/stately gem
+
+
 # pluginaweek/state_machine gem
 
 
