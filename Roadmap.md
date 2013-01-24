@@ -7,6 +7,7 @@
 * ~~Bang asynchronous syntax~~
 * ~~current_actor~~ (not deprecating)
 * ~~has_mailbox~~ (gone)
+* signals (to be replaced with `Conditions`)
 
 ### Bugs
 * Recursion detection (for #inspect)
