@@ -1,11 +1,15 @@
 ## 0.13: Last Pre-1.x Release
 
+### Features:
+* Generic timeouts with `timeout`
+
 ### Deprecation warnings:
 * ~~Bang asynchronous syntax~~
 * ~~current_actor~~ (not deprecating)
 * ~~has_mailbox~~ (gone)
 
 ### Bugs
+* Recursion detection (for #inspect)
 * Fix thread local access inside actors
 
 ### Major semantic changes:
