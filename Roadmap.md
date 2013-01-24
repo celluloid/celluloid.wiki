@@ -10,7 +10,7 @@
 * signals (to be replaced with `Conditions`)
 
 ### Bugs
-* Recursion detection (for #inspect)
+* Recursion detection (for `#inspect`)
 * Fix thread local access inside actors
 
 ### Major semantic changes:
