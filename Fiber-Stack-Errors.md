@@ -21,4 +21,4 @@ Until then, there are a few workarounds:
 
 ### MRI: You are experiencing a compile-time misconfiguration
 
-If your code seems to work on your local development machine but blows up with a FiberStackError elsewhere, you may be experiencing a bug with the way your Ruby was compiled.
+If your code seems to work on your local development machine but blows up with a FiberStackError elsewhere, you may be experiencing a bug with the way your Ruby was compiled. If you are using RVM, update to the latest release and reinstall Ruby. Updating to the latest Ruby patch release is also recommended.
