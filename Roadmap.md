@@ -24,8 +24,8 @@
 
 ### Remove:
 * Bang asynchronous syntax (with an option to pull it back in)
-* current_actor
-* has_mailbox
+* ~~current_actor~~ (wontfix)
+* ~~has_mailbox~~ (gone in 0.13)
 
 ### Showstoppers
 * Recursion detection [[#22](https://github.com/celluloid/celluloid/issues/22)]
