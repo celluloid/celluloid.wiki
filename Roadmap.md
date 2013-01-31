@@ -1,20 +1,21 @@
 ## 0.13: Last Pre-1.x Release
 
+### Major semantic changes:
+* Run blocks in caller by default [[#104](https://github.com/celluloid/celluloid/pull/104)]
+
 ### Features:
 * Generic timeouts with `timeout`
+* Thread local emulation via `Celluloid::Thread`
+
+### Bugs
+* Recursion detection (for `#inspect`)
+* Fix thread local access inside actors
 
 ### Deprecation warnings:
 * ~~Bang asynchronous syntax~~
 * ~~current_actor~~ (not deprecating)
 * ~~has_mailbox~~ (gone)
 * signals (to be replaced with `Conditions`)
-
-### Bugs
-* Recursion detection (for `#inspect`)
-* Fix thread local access inside actors
-
-### Major semantic changes:
-* Run blocks in caller by default [[#104](https://github.com/celluloid/celluloid/pull/104)]
 
 ## 1.0: First stable release
 
