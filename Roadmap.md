@@ -4,6 +4,7 @@
 * Run blocks in caller by default [[#104](https://github.com/celluloid/celluloid/pull/104)]
 
 ### Features:
+* Improved Supervisor system (more closely copied from Erlang/Akka)
 * Generic timeouts with `timeout`
 * Thread local emulation via `Celluloid::Thread`
 
