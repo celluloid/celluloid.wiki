@@ -261,13 +261,9 @@ We do this by inverting the relationship between state machine and context that 
 
 1. Remove instantiation of the context from the machine creation.
 
-2. Add an `initialize` method to the VendingMachineContext class. Give it the responsibility for instantiating the state machine.
+2. Add an `initialize` method to the VendingMachineContext class. Give it the responsibility for instantiating the state machine. The change in #2 causes a small problem. When calling `Machine.build` the machine wants to go into the default state of `:waiting`. It makes this transition before any context is set, so it blows up when trying to execute the on_entry action of `sales_mode`. To resolve this, we need to add a new initial state to the machine.
 
-The change in #2 causes a small problem. When calling `Machine.build` the machine wants to go into the default state of `:waiting`. It makes this transition before any context is set, so it blows up when trying to execute the on_entry action of `sales_mode`. To resolve this, we need to add a new initial state to the machine.
-
-3. Add an `:initializing` state. Send the machine the `:initialized` event in VendingMachineContext#initialize after the context has been assigned.
-
-Also, note that the context is assigned the `wrapped_object` instead of `Actor.current`. As mentioned above, we want the state machine to be able to transition between states and execute any actions without getting suspended. Therefore, it needs to work on the bare object and not the actor.
+3. Add an `:initializing` state. Send the machine the `:initialized` event in VendingMachineContext#initialize after the context has been assigned. Also, note that the context is assigned the `wrapped_object` instead of `Actor.current`. As mentioned above, we want the state machine to be able to transition between states and execute any actions without getting suspended. Therefore, it needs to work on the bare object and not the actor.
 
 4. Add the `on_dollar` method as a way to send the `dollar` event to the machine. As a method on the Actor, these messages will come through the actor's mailbox.
 
