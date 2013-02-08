@@ -84,16 +84,79 @@ vending_machine.selection "Peanuts"
 
 ```
 
-In this particular case you can create your own named Statemachine class (VendorStateMachine in this case). Issuing several asynchronous events to the machine results in very peculiar behavior.
+As shown, the statemachine transitions through its states properly and executes the appropriate entry, exit and guard actions for each state.
+
+### How it misbehaves when the state machine is an actor
+
+Issuing several asynchronous events to the machine results in very peculiar behavior.
 
 ```
-going into sales mode
-going into operation mode
-going into operation mode
-activating
-activating
-D, [2013-02-08T14:42:57.518209 #87850] DEBUG -- : Terminating 5 actors...
-D, [2013-02-08T14:42:57.526823 #87850] DEBUG -- : Shutdown completed cleanly
+require 'statemachine'
+require 'celluloid'
+
+class VendingMachineContext
+
+  def activate
+    puts "activating"
+  end
+
+  def release(product)
+    puts "releasing product: #{product}"
+  end
+
+  def refund
+    puts "refunding dollar"
+  end
+
+  def sales_mode
+    puts "going into sales mode"
+  end
+
+  def operation_mode
+    puts "going into operation mode"
+  end
+
+  def on_dollar
+    @statemachine.dollar
+  end
+
+  def on_selection(*args)
+    @statemachine.selection(*args)
+  end
+end
+
+class Machine
+  class VendingStateMachine < Statemachine::Statemachine
+    include Celluloid
+  end
+
+  def self.build
+    Statemachine.build(VendingStateMachine.new) do
+      state :waiting do
+        event :dollar, :paid, :activate
+        event :selection, :waiting
+        on_entry :sales_mode
+        on_exit :operation_mode
+      end
+      trans :paid, :selection, :waiting, :release
+      trans :paid, :dollar, :paid, :refund
+      context VendingMachineContext.new
+    end
+  end
+end
+
+vending_machine = Machine.build
+
+vending_machine.async.dollar
+vending_machine.async.dollar
+vending_machine.async.selection "Peanuts"
+
+
+# going into sales mode
+# going into operation mode
+# going into operation mode
+# activating
+# activating
 ```
 
 By default, Celluloid actors run in ATOM mode. As a result, a single actor can process multiple messages in parallel. In the example above, the #dollar event is sent to the machine which in turn calls the action :activate. Since the machine itself is an actor, the call to :activate results in the machine being suspended (it's a message to an actor) so the second #dollar event begins processing. Since the machine contains mutable state (that is, the State that the machine is in can change depending upon the events it has received) then ATOM mode is unsafe.
