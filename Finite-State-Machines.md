@@ -159,7 +159,7 @@ vending_machine.async.selection "Peanuts"
 # activating
 ```
 
-By default, Celluloid actors run in ATOM mode. As a result, a single actor can process multiple messages in parallel. In the example above, the #dollar event is sent to the machine which in turn calls the action :activate. Since the machine itself is an actor, the call to :activate results in the machine being suspended (it's a message to an actor) so the second #dollar event begins processing. Since the machine contains mutable state (that is, the State that the machine is in can change depending upon the events it has received) then ATOM mode is unsafe.
+By default, Celluloid actors run in ATOM mode (see [[Pipelining and execution modes]] and [[Glossary]] for more information). As a result, a single actor can process multiple messages in parallel. In the example above, the #dollar event is sent to the machine which in turn calls the action :activate. Since the machine itself is an actor, the call to :activate results in the machine being suspended (it's a message to an actor) so the second #dollar event begins processing. Since the machine contains mutable state (that is, the State that the machine is in can change depending upon the events it has received) then ATOM mode is unsafe.
 
 It's tempting to include the #exclusive method in the class definition. This indicates that the entire object should process messages one at a time; it will not process any further messages until the current message has completed. Unfortunately, the statemachine must call into itself to transition between various states, execute actions, etc. As a result, it hangs almost immediately.
 
