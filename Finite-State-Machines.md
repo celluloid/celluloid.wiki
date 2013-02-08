@@ -14,17 +14,10 @@ The statemachine gem has been around for several years and is quite mature. It's
 
 There is no out-of-the-box support for Celluloid in the statemachine gem and thankfully none is necessary. The statemachine itself should not be an actor. To prove that, let's run a simple example.
 
-### Subclass Statemachine::Statemachine
+### How it works without an actor
 
 ```ruby
-
 require 'statemachine'
-require 'celluloid'
-
-class VendingStateMachine < Statemachine::Statemachine
-  include Celluloid
-end
-
 
 class VendingMachineContext
 
@@ -48,23 +41,47 @@ class VendingMachineContext
     puts "going into operation mode"
   end
 
-end
-
-vending_machine = Statemachine.build(VendingStateMachine.new) do
-  state :waiting do
-    event :dollar, :paid, :activate
-    event :selection, :waiting
-    on_entry :sales_mode
-    on_exit :operation_mode
+  def on_dollar
+    @statemachine.dollar
   end
-  trans :paid, :selection, :waiting, :release
-  trans :paid, :dollar, :paid, :refund
-  context VendingMachineContext.new
+
+  def on_selection(*args)
+    @statemachine.selection(*args)
+  end
 end
 
-vending_machine.async.dollar
-vending_machine.async.dollar
-vending_machine.async.selection "Peanuts"
+class Machine
+  class VendingStateMachine < Statemachine::Statemachine
+  end
+
+  def self.build
+    Statemachine.build(VendingStateMachine.new) do
+      state :waiting do
+        event :dollar, :paid, :activate
+        event :selection, :waiting
+        on_entry :sales_mode
+        on_exit :operation_mode
+      end
+      trans :paid, :selection, :waiting, :release
+      trans :paid, :dollar, :paid, :refund
+      context VendingMachineContext.new
+    end
+  end
+end
+
+vending_machine = Machine.build
+
+vending_machine.dollar
+vending_machine.dollar
+vending_machine.selection "Peanuts"
+
+# going into sales mode
+# going into operation mode
+# activating
+# refunding dollar
+# releasing product: Peanuts
+# going into sales mode
+
 ```
 
 In this particular case you can create your own named Statemachine class (VendorStateMachine in this case). Issuing several asynchronous events to the machine results in very peculiar behavior.
@@ -84,4 +101,3 @@ By default, Celluloid actors run in ATOM mode. As a result, a single actor can p
 It's tempting to include the #exclusive method in the class definition. This indicates that the entire object should process messages one at a time; it will not process any further messages until the current message has completed. Unfortunately, the statemachine must call into itself to transition between various states, execute actions, etc. As a result, it hangs almost immediately.
 
 The solution is to invert the delivery of events to the state machine. 
-
