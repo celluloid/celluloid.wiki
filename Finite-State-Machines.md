@@ -175,6 +175,8 @@ require 'celluloid'
 
 class VendingMachineContext
   include Celluloid
+  #6
+  exclusive
 
   # 2
   def initialize
@@ -269,3 +271,4 @@ We do this by inverting the relationship between state machine and context that 
 
 5. Add the `on_selection` method. Reasoning is the same as for #4.
 
+6. As a consequence of exposing the `wrapped_object` in step 3, we need to make access to the actor exclusive. This is also known as Erlang-mode.
