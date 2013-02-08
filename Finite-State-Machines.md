@@ -170,7 +170,6 @@ The solution is to invert the delivery of events to the state machine.
 ### How it works with actors
 
 ```ruby
-
 require 'statemachine'
 require 'celluloid'
 
@@ -178,6 +177,7 @@ class VendingMachineContext
   include Celluloid
   exclusive
 
+  # 2
   def initialize
     @statemachine = Machine.build
     @statemachine.context = wrapped_object
@@ -204,10 +204,12 @@ class VendingMachineContext
     puts "going into operation mode"
   end
 
+  # 4
   def on_dollar
     @statemachine.dollar
   end
 
+  # 5
   def on_selection(*args)
     @statemachine.selection(*args)
   end
@@ -219,6 +221,7 @@ class Machine
 
   def self.build
     Statemachine.build(VendingStateMachine.new) do
+      # 3
       trans :initializing, :initialized, :waiting
 
       state :waiting do
@@ -229,6 +232,7 @@ class Machine
       end
       trans :paid, :selection, :waiting, :release
       trans :paid, :dollar, :paid, :refund
+      #1
     end
   end
 end
@@ -238,6 +242,7 @@ vending_machine = VendingMachineContext.new
 vending_machine.async.on_dollar
 vending_machine.async.on_dollar
 vending_machine.async.on_selection "Peanuts"
+
 
 # going into sales mode
 # going into operation mode
