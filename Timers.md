@@ -14,7 +14,7 @@ class TimerExample
 end
 ```
 
-In this example, `after` waits 3 seconds then calls the given block, even though the call to initialize and vicariously TimerExample.new will have already returned. The call to *after* returns a [Celluloid::Timer](http://celluloid.github.com/yard/Celluloid/Timer.html) object that can be used to introspect on or cancel a pending timer object.
+In this example, `after` waits 3 seconds then calls the given block, even though the call to initialize and vicariously TimerExample.new will have already returned. The call to *after* returns a [Timers::Timer](http://rubydoc.info/gems/timers/Timers/Timer) object that can be used to introspect on or cancel a pending timer object.
 
 You can also reset timers, which is helpful in cases where you want to set an inactivity timeout:
 
