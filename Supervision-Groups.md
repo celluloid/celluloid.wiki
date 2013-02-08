@@ -32,4 +32,4 @@ MyGroup.run!
 
 * [[Supervisors]]: supervise individual actors
 * [[Registry]]: name actors
-* [Celluloid::Group](http://celluloid.github.com/yard/Celluloid/Group.html): YARD documentation
+* [Celluloid::SupervisionGroup](http://rubydoc.info/gems/celluloid/Celluloid/SupervisionGroup): YARD documentation
