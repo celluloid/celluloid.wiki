@@ -17,7 +17,7 @@
 * [[Exclusive]]: avoid deferring to the scheduler when waiting on other actors or system events
 * [[Timers]]: run a method after a given amount of time
 * [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
-* [[Finit State Machines]]: use finite state machines to control logic
+* [[Finite State Machines]]: use finite state machines to control logic
 
 ## Resources
 
