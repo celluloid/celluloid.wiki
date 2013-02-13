@@ -7,6 +7,7 @@
 * Improved Supervisor system (more closely copied from Erlang/Akka)
 * Generic timeouts with `timeout`
 * Thread local emulation via `Celluloid::Thread`
+* Multiplexing futures
 
 ### Bugs
 * Recursion detection (for `#inspect`)
