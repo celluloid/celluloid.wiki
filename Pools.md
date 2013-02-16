@@ -54,13 +54,13 @@ To load the pool up with jobs to do, we must use futures or async calls.
 Futures can be used to retrieve the value of a given method after it's been executed:
 
 ```ruby
-(0..10).to_a.map { |n| pool.future(:add_one, n) }
+(0..10).to_a.map { |n| pool.future.add_one(n) }
 ```
 
 Async calls can be used for "fire and forget" work processing:
 
 ```ruby
-(0..10).to_a.each { |n| pool.add_one!(n) }
+(0..10).to_a.each { |n| pool.async.add_one(n) }
 ```
 
 ### Gotcha: Don't make pools inside workers!
