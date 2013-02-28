@@ -1,4 +1,4 @@
-## 0.13: Last Pre-1.x Release
+## 0.14: Last Pre-1.x Release
 
 ### Major semantic changes:
 * Run blocks in caller by default [[#104](https://github.com/celluloid/celluloid/pull/104)]
@@ -10,6 +10,7 @@
 * Multiplexing futures
 
 ### Bugs
+* Shutdown is broken. Fix it!
 * Recursion detection (for `#inspect`)
 * Fix thread local access inside actors
 
