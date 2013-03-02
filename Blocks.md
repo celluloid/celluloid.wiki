@@ -22,7 +22,7 @@ One thought is to first unify `Task.suspend` into `Actor.suspend` (or perhaps `C
 A new set of messages are introduced to facilitate calling blocks and returning block responses. 
 * `BlockCall`: this message is sent to an Actor whenever a block is being invoked. 
   It contains an ID or reference to the block on the receiving Actor. 
-  This may fail if the block is no longer allow to be called. See below for restrictions. 
+  This may fail if the block is no longer allowed to be called. See below for restrictions. 
 * `BlockResponse`: this message is sent from an Actor whenever a block has completed execution. 
   It contains a reference to the BlockCall and the return value. 
 
