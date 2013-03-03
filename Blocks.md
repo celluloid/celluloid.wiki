@@ -25,6 +25,7 @@ A new set of messages are introduced to facilitate calling blocks and returning 
   This may fail if the block is no longer allowed to be called. See below for restrictions. 
 * `BlockResponse`: this message is sent from an Actor whenever a block has completed execution. 
   It contains a reference to the BlockCall and the return value. 
+* `BlockProxy`: this object wraps the original block and sending Actor and emits a proxy Proc upon calling `#to_proc`. This Proc will call back to the sending Actor. 
 
 It is possible that unification of SyncCall with BlockCall can be achieved. 
 
