@@ -17,3 +17,6 @@ A proxy server for on-demand socket applications
 
 ### [Brighter Planet API client](https://github.com/brighterplanet/carbon)
 Multi-threaded API client
+
+### [Sucker Punch](https://github.com/brandonhilkert/sucker_punch)
+In-process multithreaded background job queue, similar to girl_friday
