@@ -35,8 +35,8 @@ end
 
 w1 = Worker.new("worker_1")
 w2 = Worker.new("worker_2")
-w1.wait!("worker_2", w2)
-w1.work!
+w1.async.wait("worker_2", w2)
+w1.async.work
 
 sleep 3 # Wait until all threads finish.
 ```
