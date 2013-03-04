@@ -78,3 +78,76 @@ And run it again:
 ```
 
 As we can see **worker_1** started working only after blocking call has returned.
+
+Different Styles
+----------------
+
+The `exclusive` functionality can be used several ways.
+
+1. At the class level for all methods.
+2. At the class level for specifically named methods.
+3. Within a method as a block.
+
+All Methods
+-----------
+
+Some classes require that all methods are run in exclusive mode. 
+
+```ruby
+class Helper
+  include Celluloid
+
+  exclusive
+
+  def initialize
+    @array = []
+  end
+
+  def add(obj)
+    @array << obj
+  end
+
+  def delete(obj)
+    @array.delete(obj)
+  end
+end
+
+Named Methods
+-------------
+
+Sometimes a class wants to present an "exclusive" public interface to the world but it wants to retain the flexibility of calling *itself* without blocking or causing a deadlock.
+
+```ruby
+class Container
+  exclusive :select, :add, :delete
+
+  def initialize
+    @array = []
+  end
+
+  def select(opts, predicate)
+    internal_select(opts, predicate)
+  end
+
+  def add(obj)
+    @array << obj
+  end
+
+  def delete(obj)
+    predicate = Proc.new { |s| s == obj }
+    @array = @array - internal_select({}, predicate)
+  end
+
+  private
+
+  def internal_select(options, predicate)
+    name = options[:name] || :any
+    size = options[:size] || :any
+
+    @array.select do |obj|
+      (name == obj.name || :any == name) &&
+      (size == obj.size || :any == size) &&
+      predicate.call(obj)
+    end
+  end
+end
