@@ -111,7 +111,7 @@ class Helper
     @array.delete(obj)
   end
 end
-
+```
 Named Methods
 -------------
 
@@ -151,3 +151,4 @@ class Container
     end
   end
 end
+```
