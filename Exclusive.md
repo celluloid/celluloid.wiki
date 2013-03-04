@@ -152,3 +152,4 @@ class Container
   end
 end
 ```
+Using a list of specific method names seems like a reasonable technique to achieve some functional programming goals (flesh out this idea).
