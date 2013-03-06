@@ -20,3 +20,6 @@ Multi-threaded API client
 
 ### [Sucker Punch](https://github.com/brandonhilkert/sucker_punch)
 In-process multithreaded background job queue, similar to girl_friday
+
+### [Eye](https://github.com/kostya/eye)
+Process monitoring tool. Alternative for God and Bluepill.
