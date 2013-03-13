@@ -12,4 +12,4 @@ The `terminate` method sends a system message to an actor requesting that it gra
 
 ## Can I automate this?
 
-Yes! [[Linking]] automates much of the headache involved in managing the lifecycle of groups of actors, allowing you to start up and shut down actors in large groups instead of micromanaging each one.
+Yes! [[Linking]] automates much of the headache involved in managing the lifecycle of groups of actors, allowing you to start up and shut down actors in large groups instead of micromanaging each one. Linking is also the basis of the [[Supervisors]] feature.
