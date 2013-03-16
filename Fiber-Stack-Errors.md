@@ -11,7 +11,7 @@ There are a few things that could be causing this error. There are several possi
 
 ### MRI: You are exceeding the stack depth available inside a Fiber
 
-Celluloid uses Fibers to implement its [pipelined execution model](Pipelining and execution modes). Unfortunately, as of Ruby 1.9.3, each Fiber is only afforded 4kB of stack space, which is extremely small. This will be remedied in Ruby 2.0 where the Fiber stack size will be configurable at runtime.
+Celluloid uses Fibers to implement its [pipelined execution model](Pipelining and execution modes). Unfortunately, as of Ruby 1.9.3, each Fiber is only afforded 4kB of stack space, which is extremely small. ~~This will be remedied in Ruby 2.0 where the Fiber stack size will be configurable at runtime.~~ [Didn't happen :(]
 
 Until then, there are a few workarounds:
 
