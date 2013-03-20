@@ -20,4 +20,4 @@ An implementation of the [circuit breaker pattern](http://en.wikipedia.org/wiki/
 
 ### Lattice sprint
 
-Core implementation of the [Lattice](https://github.com/celluloid/lattice) framework, and example apps. This could form the basis of, or be extracted from, the Celluloid console implementation.
+Design and spike out [Lattice](https://github.com/celluloid/lattice), a Celluloid-based web framework, and example apps. Ideas should be taken from other actor-based web frameworks, including the Nitrogen framework on Erlang, and the Play/Spray frameworks on Scala. This could form the basis of, or be extracted from, the Celluloid console implementation.
