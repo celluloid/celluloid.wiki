@@ -14,3 +14,10 @@ We tried this before, but it didn't work out. I would love for someone to pick i
 
 A dashboard of your entire Celluloid system, ala http://typesafe.com/products/console
 
+### Circuit Breaker implementation
+
+An implementation of the [circuit breaker pattern](http://en.wikipedia.org/wiki/Circuit_breaker_design_pattern) for Celluloid and DCell, inspired by Netflix's [Hystrix](https://github.com/Netflix/Hystrix) library. This could potentially integrate with a Typesafe-style console.
+
+### Lattice sprint
+
+Core implementation of the [Lattice](https://github.com/celluloid/lattice) framework, and example apps.
