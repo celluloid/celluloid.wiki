@@ -20,4 +20,4 @@ An implementation of the [circuit breaker pattern](http://en.wikipedia.org/wiki/
 
 ### Lattice sprint
 
-Core implementation of the [Lattice](https://github.com/celluloid/lattice) framework, and example apps.
+Core implementation of the [Lattice](https://github.com/celluloid/lattice) framework, and example apps. This could form the basis of, or be extracted from, the Celluloid console implementation.
