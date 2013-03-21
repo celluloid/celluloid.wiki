@@ -27,3 +27,7 @@ Design and spike out [Lattice](https://github.com/celluloid/lattice), a Celluloi
 Take the combined ideas of Erlang and Akka towards a supervision model for Celluloid. 
 Several large issues have been raised with the flexibility of supervision and pooling. 
 The goal would be to have a solid solution for system and user level actors within Celluloid. 
+
+### Executing actors in a thread pool
+
+One thread per actor often results in a *lot* of threads. If your actors aren't very busy, you've got a *lot* of threads not doing anything. If those actors were to be assigned to a dynamically sized thread pool, they could perhaps be more efficient about their thread usage if they're not so busy. This would hopefully reduce the amount of time the kernel spends juggling those threads across cores.
