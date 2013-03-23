@@ -17,7 +17,7 @@ Now, let's have James drive Little Bastard and see what happens:
 ```ruby
 >> james = JamesDean.new
  => #<Celluloid::Actor(JamesDean:0x1068)>
->> james.drive_little_bastard!
+>> james.async.drive_little_bastard
  => nil
 >> james
  => #<Celluloid::Actor(JamesDean:0x1068) dead>
@@ -54,7 +54,7 @@ James' crash notifications get sent to her:
  => #<Celluloid::Actor(ElizabethTaylor:0x11f0)>
 >> elizabeth.link james
  => #<Celluloid::Actor(JamesDean:0x11b8)>
->> james.drive_little_bastard!
+>> james.async.drive_little_bastard
  => nil
 "Oh no! #<Celluloid::Actor(JamesDean:0x11b8) dead> has died because of a JamesDean::CarInMyLaneError"
 ```
@@ -106,7 +106,7 @@ for James Dean's crash?
  => #<Celluloid::Actor(ElizabethTaylor:0x1144)>
 >> elizabeth.link james
  => #<Celluloid::Actor(JamesDean:0x1108) @little_bastard=#<Celluloid::Actor(PorscheSpider:0x10ec)>>
->> james.drive_little_bastard!
+>> james.async.drive_little_bastard
  => nil
 "Oh no! #<Celluloid::Actor(JamesDean:0x1108) dead> has died because of a PorscheSpider::CarInMyLaneError"
 ```
