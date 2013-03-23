@@ -83,7 +83,7 @@ class Foo
 end
 
 f = Foo.new(some_bar)
-5.times { f.work! } # Now you have 5 tasks.
+5.times { f.async.work } # Now you have 5 tasks.
 ```
 
 Celluloid uses this to avoid deadlocks and to run concurrent tasks more effectively (you can disable it with ```Celluloid.exclusive(&block)```). For example celluloid-io uses this concept to manage multiple connected clients in a non-blocking evented fashion.
