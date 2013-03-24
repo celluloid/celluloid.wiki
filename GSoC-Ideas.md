@@ -35,3 +35,8 @@ One thread per actor often results in a *lot* of threads. If your actors aren't 
 ### Deadlock detection
 
 In systems with complex interaction between Actors, it is possible for deadlocks to occur. This is particularly true when using the `exclusive` feature to force in-order processing of messages. Finding and debugging these deadlocks is very difficult. Creating a "deadlock detector" thread or providing more robust logging would be very useful for solving these issues when they arise.
+
+### Asynchronous integration testkit
+
+Current state of the art is to send messages, loop to check and timeout or sleep and then check stuff. Would be great to provide asynchronous expectations kit, ala `expectMsg` in Akka:
+http://doc.akka.io/docs/akka/2.1.0/scala/testing.html
