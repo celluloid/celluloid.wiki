@@ -21,7 +21,7 @@ To launch your group, do:
 MyGroup.run
 ```
 
-This launches your group in the foreground. To launch in in the background, do:
+This launches your group in the foreground. To launch it in the background, do:
 
 ```ruby
 MyGroup.run!
