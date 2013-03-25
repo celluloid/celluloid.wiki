@@ -22,7 +22,7 @@ An implementation of the [circuit breaker pattern](http://en.wikipedia.org/wiki/
 
 Design and spike out [Lattice](https://github.com/celluloid/lattice), a Celluloid-based web framework, and example apps. Ideas should be taken from other actor-based web frameworks, including the Nitrogen framework on Erlang, and the Play/Spray frameworks on Scala. This could form the basis of, or be extracted from, the Celluloid console implementation.
 
-### Actor Supervision
+### Actor Supervision ([@halorgium](https://github.com/halorgium))
 
 Take the combined ideas of Erlang and Akka towards a supervision model for Celluloid. 
 Several large issues have been raised with the flexibility of supervision and pooling. 
