@@ -1,6 +1,6 @@
 All Celluloid actors contain a timer subsystem which can be used to schedule timed events. This can be extremely useful for adding timeouts or other time-dependent features to your actors.
 
-The simplest way to do this is with the [Celluloid#after](http://celluloid.github.com/yard/Celluloid.html#after-instance_method) method:
+The simplest way to do this is with the [Celluloid#after](http://rubydoc.info/gems/celluloid/Celluloid/Actor:after) method:
 
 ```ruby
 class TimerExample
@@ -35,3 +35,4 @@ end
 ```
 
 Resetting the timer turns it back to where it was originally, meaning it has to wait the full duration of its original timeout value from the time you reset it.
+
