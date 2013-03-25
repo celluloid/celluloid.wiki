@@ -27,6 +27,31 @@ This launches your group in the foreground. To launch it in the background, do:
 MyGroup.run!
 ```
 
+# Customized supervision
+
+```ruby
+class Person
+  include Celluloid
+
+  def initialize(age, height, weight)
+    p(age: age, height: height, weight: weight)
+  end
+
+  def bar
+    rand(20)
+  end
+end
+
+supervisor = Celluloid::SupervisionGroup.run!
+
+supervisor.pool(Person, as: :people, args: [1,2,3], size: 3)
+
+p Celluloid::Actor.all.size
+
+10.times do
+  p Celluloid::Actor[:people].bar
+end
+```
 
 **See Also:**
 
