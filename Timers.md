@@ -36,3 +36,4 @@ end
 
 Resetting the timer turns it back to where it was originally, meaning it has to wait the full duration of its original timeout value from the time you reset it.
 
+You may also create repeating (periodic) timers, using the [Celluloid#every](http://rubydoc.info/gems/celluloid/Celluloid/Actor:every) method.
