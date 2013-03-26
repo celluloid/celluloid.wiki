@@ -18,7 +18,7 @@
 * [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
 * [[Finite State Machines]]: use finite state machines to control logic
 * [[Notifications]]: publish/subscribe notifications between actors
-* [[Signaling]]: ConditionVariable-like signaling between concurrent methods inside an actor
+* [[Conditions]]: ConditionVariable-like event signaling inside of or between actors
 
 ## Resources
 
