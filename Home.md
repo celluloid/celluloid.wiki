@@ -13,11 +13,12 @@
 * [[Supervisors]]: monitor an actor and restart it when it crashes
 * [[Supervision Groups]]: launch and supervise groups of actors (or other groups)
 * [[Pools]]: create fixed-sized pools of actors for background job processing
-* [[Signaling]]: ConditionVariable-like signaling between concurrent methods inside an actor
 * [[Exclusive]]: avoid deferring to the scheduler when waiting on other actors or system events
 * [[Timers]]: run a method after a given amount of time
 * [[Protocol Interaction]]: send and receive raw asynchronous messages between actors
 * [[Finite State Machines]]: use finite state machines to control logic
+* [[Notifications]]: publish/subscribe notifications between actors
+* [[Signaling]]: ConditionVariable-like signaling between concurrent methods inside an actor
 
 ## Resources
 
