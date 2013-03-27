@@ -9,3 +9,5 @@ Actors need to include Celluloid::Notifications to participate. They can `subscr
 The default notifier sends notifications to all subscribers, but can be swapped out for another implementation by setting `Celluloid::Notifications.notifier`. Notifiers should probably be actors since other implementations may rely on that (dcell for example may need an actor notifier for distributed pubsub).
 
 The default notifier also links to subscribers so their subscriptions can be pruned when they die.
+
+Add `require 'celluloid/autoload'` to start default notifier.
