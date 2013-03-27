@@ -10,4 +10,4 @@ The default notifier sends notifications to all subscribers, but can be swapped 
 
 The default notifier also links to subscribers so their subscriptions can be pruned when they die.
 
-Add `require 'celluloid/autoload'` to start default notifier.
+Add `require 'celluloid/autostart'` to start default notifier.
