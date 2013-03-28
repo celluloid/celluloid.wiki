@@ -10,6 +10,12 @@ The zk gem implements a (semi-)robust leader election protocol that works on top
 
 We tried this before, but it didn't work out. I would love for someone to pick it up again! This would be an in-process replacement for Zookeeper in the above context like we had before, that could be used as an alternative in environments where Zookeeper is seen as an onerous dependency
 
+### JRuby "Turbo Mode"
+
+JRuby runs on the excellent JVM platform which provides a number of high performance lock-free/wait-free data structures that could be used to significantly improve Celluloid's performance on these platforms. Celluloid also makes it quite easy to swap out things like mailboxes which are presently Celluloid's main bottleneck.
+
+Celluloid could support some JRuby-specific optimizations and utilize better data structures for communicating between actors (e.g. ArrayBlockingQueue, LinkedTransferQueue, Disruptor)
+
 ### Typesafe Console Clone
 
 A dashboard of your entire Celluloid system, ala http://typesafe.com/products/console
