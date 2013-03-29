@@ -19,6 +19,7 @@
 * [[Finite State Machines]]: use finite state machines to control logic
 * [[Notifications]]: publish/subscribe notifications between actors
 * [[Conditions]]: ConditionVariable-like event signaling inside of or between actors
+* [[Finalizers]]: Run methods when actors terminate to handle shutdown
 
 ## Resources
 
