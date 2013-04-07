@@ -49,8 +49,8 @@ caller proceeds without waiting for a response. The concurrent object
 receiving the message will then process the method call in the background.
 
 Asynchronous calls will never raise an exception, even if an exception occurs
-when the receiver is processing it. Worse, unhandled exceptions will crash the
-receiver, and making an asynchronous call to a crashed object will not raise an error.
+when the receiver is processing it. Worse, *unhandled exceptions will crash the
+receiver, and making an asynchronous call to a crashed object will not raise an error*.
 
 However, you can still handle errors created by asynchronous calls using
 two features of Celluloid called [[supervisors]] and [[linking]]. See the
