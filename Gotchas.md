@@ -1,3 +1,10 @@
+## Known Issues
+
+* [Celluloid does not work on JRuby 1.7.3 due to a bug in JRuby](https://github.com/celluloid/celluloid/issues/169)
+* [Celluloid pools have several bugs](https://github.com/celluloid/celluloid/issues/193)
+
+## General Considerations
+
 Celluloid is fundamentally a messaging system which uses thread-safe proxies
 to manage all inter-object communication in the system. While the goal of
 these proxies is to make it simple for you to write concurrent programs by
@@ -95,7 +102,3 @@ However due to how Fibers are implemented in JRuby, each Fiber actually spawns n
 This is a bit of strange JRuby errata and most likely should be considered a JRuby bug.
 
 This poses funny problems for libs which use it to store thread-local data. In example: ```ActiveRecord``` stores connection id in there. That means each Task will check out new connection from connection pool, never checking it in if you don't handle it properly.
-
-## Known Issues
-
-* [Celluloid does not work on JRuby 1.7.3 due to a bug in JRuby](https://github.com/celluloid/celluloid/issues/169)
