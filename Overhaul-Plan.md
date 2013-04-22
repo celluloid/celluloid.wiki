@@ -20,7 +20,7 @@ The goal of this effort is to solve some systemic problems identified by many pe
 1. Introduce an ActorSystem which encapsulates all of the currently global structures
   * Map all global methods to this instance
   * How do libraries know which ActorSystem to insert themselves into? re: Rails plugins
-  * Should shutdown of an Actor pool confirm all of it's Threads are dead?
+  * Should shutdown of an Actor pool confirm all of its Threads are dead?
 1. Add sender to messages to allow for redirection of replies
   * This is primarily useful for dumb Routers
 1. Unify Supervisor into Actor
