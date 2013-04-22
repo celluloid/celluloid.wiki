@@ -20,7 +20,8 @@ We want to maintain the simplicity of Celluloid, while gaining some of the stabi
 1. Enable autostart by default
 1. Extract an ActorRef from ActorProxy to enable easier reasoning about addressing Actors
   * This might require extracting ActiveObject subclass from Actor
-1. Complete dead-letter system across all Mailbox implementation to prevent crash caused by this
+1. Complete dead-letter system across all Mailbox implementation
+  * Currently, when a mailbox is dead, we raise an error. No exceptions should be raised (?)
 1. Introduce an ActorSystem which encapsulates all of the currently global structures
   * Map all global methods to this instance
   * How do libraries know which ActorSystem to insert themselves into? re: Rails plugins
