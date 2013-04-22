@@ -1,7 +1,9 @@
 ## 0.14: Last Pre-1.x Release
 
+[[Overhaul Plan]]: a proposal for how to get to 1.0. 
+
 ### Major semantic changes:
-* Run blocks in caller by default [[#104](https://github.com/celluloid/celluloid/pull/104)]
+* Run blocks in caller by default [[#55](https://github.com/celluloid/celluloid/pull/55)]
 
 ### Features:
 * Improved Supervisor system (more closely copied from Erlang/Akka)
