@@ -5,6 +5,9 @@ There is an effort to bring better Actor composition and improve the situation s
 
 The goal of this effort is to solve some systemic problems identified by many people over the course of using and developing Celluloid and it's companion libraries. 
 
+A lot of these ideas are already present in Erlang and Akka. 
+We want to maintain the simplicity of Celluloid, while gaining some of the stability and flexibility of Erlang and Akka respectively. 
+
 ## Issues
 
 * Supervision: the current mechanism is often misunderstood and can be unwieldy to use
