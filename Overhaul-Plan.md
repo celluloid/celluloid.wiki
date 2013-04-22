@@ -19,6 +19,7 @@ We want to maintain the simplicity of Celluloid, while gaining some of the stabi
 
 1. Enable autostart by default
 1. Extract an ActorRef from ActorProxy to enable easier reasoning about addressing Actors
+  * This might require extracting ActiveObject subclass from Actor
 1. Complete dead-letter system across all Mailbox implementation to prevent crash caused by this
 1. Introduce an ActorSystem which encapsulates all of the currently global structures
   * Map all global methods to this instance
@@ -35,3 +36,4 @@ We want to maintain the simplicity of Celluloid, while gaining some of the stabi
   * Separate supervision trees for system- and user-space
   * Should this add the concept of global addresses and names? re: DCell
 1. Automatic linking such that a crash signals the Actor which created it
+1. Replace Pool with an Actor which uses a Router to dispatch transparently
