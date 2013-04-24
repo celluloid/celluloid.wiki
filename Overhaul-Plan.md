@@ -26,6 +26,7 @@ We want to maintain the simplicity of Celluloid, while gaining some of the stabi
   * Map all global methods to this instance
   * How do libraries know which ActorSystem to insert themselves into? re: Rails plugins
   * Should shutdown of an Actor pool confirm all of its Threads are dead?
+  * A new ThreadGroup for each ActorSystem
 1. Add sender to messages to allow for redirection of replies
   * This is primarily useful for dumb Routers
 1. Unify Supervisor into Actor
