@@ -14,7 +14,7 @@
 ### Bugs
 * Shutdown is broken. Fix it!
 * Recursion detection (for `#inspect`)
-* Fix thread local access inside actors
+* ~~Fix thread local access inside actors~~
 
 ### Deprecation warnings:
 * ~~Bang asynchronous syntax~~
