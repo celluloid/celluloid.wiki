@@ -3,9 +3,8 @@ There is an effort to bring better Actor composition and improve the situation s
 * A discussion is being had at: https://groups.google.com/d/msg/celluloid-ruby/Rd2AurcPNpo/xejk2OT3zwEJ
 * A related discussion is at: https://groups.google.com/d/msg/celluloid-ruby/CorZvgSL3OM/8L4Q0fFYpJ0J
 
-The goal of this effort is to solve some systemic problems identified by many people over the course of using and developing Celluloid and it's companion libraries. 
+The goal of this effort is to solve some systemic problems identified by many people over the course of using and developing Celluloid and its companion libraries. A lot of these ideas are already present in Erlang and Akka.
 
-A lot of these ideas are already present in Erlang and Akka. 
 We want to maintain the simplicity of Celluloid, while gaining some of the stability and flexibility of Erlang and Akka respectively. 
 
 ## Issues
@@ -19,13 +18,13 @@ We want to maintain the simplicity of Celluloid, while gaining some of the stabi
 
 1. Enable autostart by default
 1. Extract an ActorRef from ActorProxy to enable easier reasoning about addressing Actors
-  * This might require extracting ActiveObject subclass from Actor
+  * This might require extracting an ActiveObject subclass from Actor
 1. Complete dead-letter system across all Mailbox implementation
-  * Currently, when a mailbox is dead, we raise an error. No exceptions should be raised (?)
+  * Currently, when a mailbox is dead we raise an error. No exceptions should be raised (?)
 1. Introduce an ActorSystem which encapsulates all of the currently global structures
   * Map all global methods to this instance
   * How do libraries know which ActorSystem to insert themselves into? re: Rails plugins
-  * Should shutdown of an Actor pool confirm all of its Threads are dead?
+  * Should shutdown of an Actor pool confirm that all of its Threads are dead?
   * A new ThreadGroup for each ActorSystem
 1. Add sender to messages to allow for redirection of replies
   * This is primarily useful for dumb Routers
@@ -34,7 +33,7 @@ We want to maintain the simplicity of Celluloid, while gaining some of the stabi
 1. Introduce supervision strategy for each Actor
   * What is the default?
   * Is restart a valid strategy?
-1. Create a Actor registry hierarchy
+1. Create an Actor registry hierarchy
   * Separate supervision trees for system- and user-space
   * Should this add the concept of global addresses and names? re: DCell
 1. Automatic linking such that a crash signals the Actor which created it
