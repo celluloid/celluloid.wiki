@@ -2,6 +2,7 @@ There is an effort to bring better Actor composition and improve the situation s
 
 * A discussion is being had at: https://groups.google.com/d/msg/celluloid-ruby/Rd2AurcPNpo/xejk2OT3zwEJ
 * A related discussion is at: https://groups.google.com/d/msg/celluloid-ruby/CorZvgSL3OM/8L4Q0fFYpJ0J
+* We had a discussion which was recorded on YouTube: https://www.youtube.com/watch?v=-n-67dXegNI
 
 The goal of this effort is to solve some systemic problems identified by many people over the course of using and developing Celluloid and its companion libraries. A lot of these ideas are already present in Erlang and Akka.
 
