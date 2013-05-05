@@ -2,7 +2,7 @@
 
 Description of the built-in Celluloid::FSM module here...
 
-# [rtwomey/stately gem](https://github.com/rtwomey/stately) 
+# [stately gem](https://github.com/rtwomey/stately) 
 
 
 # [state_machine gem](https://github.com/pluginaweek/state_machine) 
