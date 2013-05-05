@@ -8,7 +8,7 @@ Description of the built-in Celluloid::FSM module here...
 # pluginaweek/state_machine gem
 
 
-# slagyr/statemachine gem
+# [slagyr/statemachine](https://github.com/slagyr/statemachine) gem
 
 The statemachine gem has been around for several years and is quite mature. It's primary difference from the state_machine gem is the ability to swap "context" references so that you can have different behavior for the same events depending upon the current state.
 
