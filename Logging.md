@@ -34,5 +34,10 @@ class MyActor
   end
 end
 ```
+To a file:
+```ruby
+Celluloid.logger = ::Logger.new(File.open("whale.log", "w"))
+```
 
 It is duck-typed to the Rails logger and can respond to `info`, `debug`, `warn`, and `error`.
+
