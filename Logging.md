@@ -21,7 +21,7 @@ Celluloid.logger = nil
 Or log to a file:
 
 ```ruby
-Celluloid.logger = ::Logger.new(File.open("mylog.log", "a"))
+Celluloid.logger = ::Logger.new("mylog.log")
 ```
 
 Logging within actors
