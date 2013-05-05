@@ -36,7 +36,7 @@ end
 ```
 To a file:
 ```ruby
-Celluloid.logger = ::Logger.new(File.open("mylog.log", "w"))
+Celluloid.logger = ::Logger.new(File.open("mylog.log", "a"))
 ```
 
 It is duck-typed to the Rails logger and can respond to `info`, `debug`, `warn`, and `error`.
