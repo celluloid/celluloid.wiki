@@ -23,3 +23,6 @@ In-process multithreaded background job queue, similar to girl_friday
 
 ### [Eye](https://github.com/kostya/eye)
 Process monitoring tool. Alternative for God and Bluepill.
+
+### [Artoo](https://github.com/hybridgroup/artoo)
+Ruby on Robots. 'Nuff said!
