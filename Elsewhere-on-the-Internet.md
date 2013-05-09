@@ -20,6 +20,7 @@
 * [Workload management](https://github.com/halorgium/celluloid-coordinator)
 * [Method call chaining](https://github.com/halorgium/celluloid-chain/blob/master/celluloid-chain.rb)
 * [Scatter/Gather](https://github.com/halorgium/celluloid-scatter-gather)
+* [Reel Talk chat server](https://github.com/tarcieri/reeltalk)
 
 # Reading and Listening
 
