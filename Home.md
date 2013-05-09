@@ -32,7 +32,7 @@
 * [[Glossary]]: A guide to Celluloid terminology
 * [[Roadmap]]: Release milestones and upcoming features
 * [[GSoC Ideas]]: Ideas for Google Summer of Code 2013
-* [[Elsewhere on the internet]]: Useful links about Celluloid
+* [[Elsewhere on the Internet]]: Useful links about Celluloid
 
 ## API Documentation
 
