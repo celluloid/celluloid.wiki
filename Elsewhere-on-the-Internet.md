@@ -21,6 +21,8 @@
 * [Method call chaining](https://github.com/halorgium/celluloid-chain/blob/master/celluloid-chain.rb)
 * [Scatter/Gather](https://github.com/halorgium/celluloid-scatter-gather)
 * [Reel Talk chat server](https://github.com/tarcieri/reeltalk)
+* [Sidekiq](https://github.com/mperham/sidekiq): simple message processing
+* [Sucker Punch](https://github.com/brandonhilkert/sucker_punch): async job processing
 
 # Reading and Listening
 
