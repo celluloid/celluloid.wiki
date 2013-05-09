@@ -11,6 +11,7 @@
 * [Multiplexing objects inside a single actor](https://github.com/halorgium/celluloid-multiplex)
 * [redis](https://github.com/celluloid/celluloid-redis)
 * [dns](https://github.com/celluloid/celluloid-dns)
+* [HTTP Client](https://github.com/NOX73/celluloid-http)
 * [parallel view rendering](https://github.com/halorgium/celluloid-erb)
 * [web apps on reel](https://github.com/penultimatix/reaf)
 * [System process monitoring](https://github.com/kostya/eye)
@@ -18,6 +19,7 @@
 * [Websocket client](https://github.com/jeremyd/celluloid-websocket-client)
 * [Workload management](https://github.com/halorgium/celluloid-coordinator)
 * [Method call chaining](https://github.com/halorgium/celluloid-chain/blob/master/celluloid-chain.rb)
+* [Scatter/Gather](https://github.com/halorgium/celluloid-scatter-gather)
 
 # Reading and Listening
 
