@@ -17,7 +17,7 @@ actor, giving its initialize method the argument "Charlie Sheen". The
 _supervise_ method has the same method signature as _new_. However, rather
 than returning the newly created actor, _supervise_ returns the supervisor.
 To retrieve the actor that the supervisor is currently using, use the
-Celluloid::Supervisor#actor method:
+Celluloid::Supervisor#actors method:
 
 ```ruby
 >> supervisor = Sheen.supervise "Charlie Sheen"
