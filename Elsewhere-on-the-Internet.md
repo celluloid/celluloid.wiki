@@ -24,6 +24,7 @@
 * [Sidekiq](https://github.com/mperham/sidekiq): simple message processing
 * [Sucker Punch](https://github.com/brandonhilkert/sucker_punch): async job processing
 * [Vetinari](https://github.com/tbuehlmann/vetinari): DSL for writing IRC Bots
+* [Distributed leader election](https://github.com/jhosteny/eklektos)
 
 # Reading and Listening
 
