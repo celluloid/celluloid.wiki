@@ -23,6 +23,7 @@
 * [Reel Talk chat server](https://github.com/tarcieri/reeltalk)
 * [Sidekiq](https://github.com/mperham/sidekiq): simple message processing
 * [Sucker Punch](https://github.com/brandonhilkert/sucker_punch): async job processing
+* [Vetinari](https://github.com/tbuehlmann/vetinari): IRC Bot Framework
 
 # Reading and Listening
 
