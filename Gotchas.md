@@ -103,6 +103,7 @@ This is a bit of strange JRuby errata and most likely should be considered a JRu
 
 This poses funny problems for libs which use it to store thread-local data. In example: ```ActiveRecord``` stores connection id in there. That means each Task will check out new connection from connection pool, never checking it in if you don't handle it properly.
 
-### include Celluloid::IO if you intend to use evented IO in an actor
+## I/O Operations you expect not to block are blocking
+### Include Celluloid::IO if you intend to use evented IO in an actor
 
-By default, a Celluloid::IO actor will fall back to `Kernel#select` unless the hosting actor has included Celluloid::IO.  If you find that you have an IO operation blocking that you don't expect to, make sure that the calling actor is including Celluloid::IO or else it's completely normal that your otherwise-normally-blocking IO operation will block.  Just having a handle on a Celluloid::IO socket isn't sufficient for the nio non-blocking operations to operate.
+By default, a Celluloid::IO actor will fall back to `Kernel#select` unless the hosting actor has included Celluloid::IO.  If you find that you have an IO operation blocking that you don't expect to, make sure that the calling actor is including Celluloid::IO or else it's completely normal that your otherwise-normally-blocking IO operation will block.  Just having a handle on a Celluloid::IO socket isn't sufficient for the nio4r non-blocking operations to operate.
