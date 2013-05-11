@@ -109,3 +109,12 @@ This poses funny problems for libs which use it to store thread-local data. In e
 By default, a `Celluloid::IO` socket will fall back to `Kernel#select` unless the hosting actor has included `Celluloid::IO`.  If you find that you have an IO operation blocking that you don't expect to, make sure that the calling actor is including `Celluloid::IO` or else it's completely normal that your otherwise-normally-blocking IO operation will block.  Just having a handle on a `Celluloid::IO` socket isn't sufficient for the nio4r non-blocking operations to operate.
 
 You can tell that this is happening if the Task reports itself as `:running` instead of `:iowait`.  A nio4r-based IO task should appear as `:iowait` when it's awaiting I/O.  If you see the task `:running`, then it's most likely you forgot to `include Celluloid::IO`
+
+## Testing
+### RSpec Magic
+RSpec caches things created in `:let` blocks and the `subject` variable it automatically provides. This can cause some serious confusion as it helps state to leak between tests, or as something can be cached with a reference to an Actor which gets terminated.
+
+The best ways to avoid these issues are:
+  - Always create/retrieve the Actor under test at the start of the test; don't rely on `subject` or even an actor reference created in a `Before` block.
+  - Before each test, call
+```Celluloid.shutdown; Celluloid.boot```
