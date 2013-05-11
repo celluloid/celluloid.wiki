@@ -112,7 +112,7 @@ You can tell that this is happening if the Task reports itself as `:running` ins
 
 ## Testing
 ### RSpec Magic
-RSpec caches things created in `:let` blocks and the `subject` variable it automatically provides. This can cause some serious confusion as it helps state to leak between tests, or as something can be cached with a reference to an Actor which gets terminated.
+RSpec caches things created in `:let` blocks and the `subject` variable it automatically provides. This can cause some serious confusion as it helps state to leak between tests. It also means that something can be cached with a reference to an Actor which gets terminated, leading to a wide variety of errors.
 
 The best ways to avoid these issues are:
   - Always create/retrieve the Actor under test at the start of the test; don't rely on `subject` or even an actor reference created in a `Before` block.
