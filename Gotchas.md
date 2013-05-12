@@ -118,3 +118,4 @@ The best ways to avoid these issues are:
   - Always create/retrieve the Actor under test at the start of the test; don't rely on `subject` or even an actor reference created in a `Before` block.
   - Before each test, call
 ```Celluloid.shutdown; Celluloid.boot```
+  - Look at the notes elsewhere on the wiki about using `#wrapped_object` to get a reference to actors and not their proxy objects.
