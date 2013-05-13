@@ -26,3 +26,6 @@ Process monitoring tool. Alternative for God and Bluepill.
 
 ### [Artoo](https://github.com/hybridgroup/artoo)
 Ruby on Robots. 'Nuff said!
+
+### [Finch](https://github.com/chatgris/finch)
+Finch is a barebone monitoring dashboard
