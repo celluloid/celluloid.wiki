@@ -19,7 +19,7 @@ end
 ## Warnings
 
 If you declare the block to execute on the receiver, you need to be aware of potential issues. 
-All state which the block closes over will being shared across threads and can lead to the potential for concurrent mutation errors.
+All state which the block closes over will be shared across threads and can lead to the potential for concurrent mutation errors.
 
 The safest way to avoid these errors is to not reference anything from the outer scope inside your block. If you do insist upon using state from the outer scope (i.e. another actor) in your block, please make sure no mutation of this state is happening after the actor is created.
 
