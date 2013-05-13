@@ -1,20 +1,27 @@
 Celluloid executes blocks in the sender's context. This means that each block invocation is doing a round-trip from receiver to sender and back again. 
 
-There is a class method for declaring to Celluloid that you would like the block to be executed on the receiver instead of the sender. 
-This should be used with caution as described below. 
-The most common case for requiring this is when using blocks as code. 
+There is a class method for declaring to Celluloid that you would like the block to be executed on the receiver instead of the sender. Here is an example where you may want the block to execute on the receiver instead of the sender.
 
 ``` ruby
-class DangerMouse
+class SpecialMutex
   include Celluloid
 
-  execute_block_on_receiver :break_the_world
+  execute_block_on_receiver :synchronize
 
-  def break_the_world
+  def synchronize
     yield
+  rescue => ex
+    # do something with exception
   end
 end
+
+mutex = SpecialMutex.new
+mutex.synchronize do
+  raise RuntimeError, "I want the synchronize method to handle me!"
+end
 ```
+
+This should be used with caution!
 
 ## Warnings
 
