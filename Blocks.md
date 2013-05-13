@@ -2,6 +2,18 @@ Celluloid executes blocks in the sender's context. This means that each block in
 
 There is a class method for declaring to Celluloid that you would like the block to be executed on the receiver instead of the sender. This should be used with caution!
 
+```ruby
+class DangerMouse
+  include Celluloid
+
+  execute_block_on_receiver :break_the_world
+
+  def break_the_world
+    yield
+  end
+end
+```
+
 ## Warnings
 
 If you declare the block to execute on the receiver, you need to be aware of potential issues. 
