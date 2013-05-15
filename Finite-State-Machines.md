@@ -1,14 +1,16 @@
-# built-in FSM module
+There are many options for describing Finite State Machines (FSM) with Celluloid. 
+
+### built-in FSM module
 
 Description of the built-in Celluloid::FSM module here...
 
-# [stately gem](https://github.com/rtwomey/stately) 
+### [stately gem](https://github.com/rtwomey/stately) 
 
 
-# [state_machine gem](https://github.com/pluginaweek/state_machine) 
+### [state_machine gem](https://github.com/pluginaweek/state_machine) 
 
 
-# [statemachine gem](https://github.com/slagyr/statemachine)
+### [statemachine gem](https://github.com/slagyr/statemachine)
 
 The statemachine gem has been around for several years and is quite mature. It's primary difference from the state_machine gem is the ability to swap "context" references so that you can have different behavior for the same events depending upon the current state.
 
@@ -16,7 +18,7 @@ There is no out-of-the-box support for Celluloid in the statemachine gem and tha
 
 ### How it works without an actor
 
-```ruby
+``` ruby
 require 'statemachine'
 
 class VendingMachineContext
@@ -90,7 +92,7 @@ As shown, the statemachine transitions through its states properly and executes 
 
 Issuing several asynchronous events to the machine results in very peculiar behavior.
 
-```
+``` ruby
 require 'statemachine'
 require 'celluloid'
 
@@ -169,7 +171,7 @@ The solution is to invert the delivery of events to the state machine.
 
 ### How it works with actors
 
-```ruby
+``` ruby
 require 'statemachine'
 require 'celluloid'
 
