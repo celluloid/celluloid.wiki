@@ -11,9 +11,11 @@ There are a few things that could be causing this error. There are several possi
 
 ### MRI: You are exceeding the stack depth available inside a Fiber
 
-Celluloid uses Fibers to implement its [pipelined execution model](Pipelining and execution modes). Unfortunately, as of Ruby 1.9.3, each Fiber is only afforded 4kB of stack space, which is extremely small. ~~This will be remedied in Ruby 2.0 where the Fiber stack size will be configurable at runtime.~~ [Didn't happen :(]
+Celluloid uses Fibers to implement its [pipelined execution model](Pipelining and execution modes). Unfortunately, as of Ruby 1.9.3, each Fiber is only afforded 4kB of stack space, which is extremely small.
 
-Until then, there are a few workarounds:
+This has been remedied in Ruby 2.0 where the Fiber stack size is now 128KB on 64bit, or 64KB on 32bit machines. The stack size is also configurable at VM boot time, using the [RUBY_FIBER_VM_STACK_SIZE and RUBY_FIBER_MACHINE_STACK_SIZE environment variables](http://globaldev.co.uk/2013/03/ruby-2-0-0-in-detail/).
+
+On Ruby 1.9, there are a few workarounds:
 
 * **Use TaskThreads instead of TaskFibers**: To do this, add `task_class TaskThread` to your Celluloid-based classes. This will use a true thread with a full-size stack for each task instead of a fiber. This has more overhead but avoids the 4kB stack limit.
 * **Use `defer` to run code in a background thread**: For stack-heavy code, the `defer` keyword can be used to summon a background thread from Celluloid's thread pool to execute something that can't fit inside a fiber
