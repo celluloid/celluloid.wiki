@@ -4,6 +4,8 @@ By default, Celluloid will pipeline method execution, i.e. Celluloid will contin
 
 This pipelining prevents most deadlocks at the cost of a loss of guarantees around ordering. If you absolutely must enforce a particular ordering of events, you can use the `exclusive` method within Celluloid to enable [Erlang Mode](Glossary) receive, where events that may block the current actor indefinitely suspend all execution of other methods until they complete.
 
+Exclusive methods or blocks currently do not run within a `Task`, thus `celluloid-io` or `celluloid-zmq` probably won't work in this context.
+
 Example
 -------
 
