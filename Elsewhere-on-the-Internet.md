@@ -25,6 +25,7 @@
 * [Sucker Punch](https://github.com/brandonhilkert/sucker_punch): async job processing
 * [Vetinari](https://github.com/tbuehlmann/vetinari): DSL for writing IRC Bots
 * [Distributed leader election](https://github.com/jhosteny/eklektos)
+* [Distributed lock](https://gist.github.com/halorgium/b7689c261ec91c462f80)
 
 # Reading and Listening
 
