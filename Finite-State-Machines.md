@@ -4,6 +4,8 @@ There are many options for describing Finite State Machines (FSM) with Celluloid
 
 Celluloid provides its own `Celluloid::FSM` module which is loosely modeled after Erlang's [gen_fsm](http://www.erlang.org/doc/man/gen_fsm.html). While relatively sparse on features (which some might consider a good thing), this module is directly integrated with Celluloid's features like timers, making it easy to describe FSMs which automatically transition to another state after a timeout.
 
+* [Celluloid::FSM documentation](http://rubydoc.info/gems/celluloid/Celluloid/FSM)
+
 ## 3rd Party RubyGems
 
 ### [stately gem](https://github.com/rtwomey/stately) 
