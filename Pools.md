@@ -93,3 +93,7 @@ However, if you are using MRI/YARV, this isn't the case, because this interprete
 ### Fault tolerance
 
 Unhandled exceptions within a worker will crash a worker, and the exception will also be raised in the caller. However, you don't need to worry about the worker crashing. The pool will automatically start new workers to replace ones that crash. This means that things like stale persistent network connections can be tolerated when they cause crashes in workers, because new workers will make new connections when they are spawned to replace crashed workers.
+
+### Shutdown
+
+Pools are automatically terminated when they are garbage collected.  You don't need to explicitly cleanup.
