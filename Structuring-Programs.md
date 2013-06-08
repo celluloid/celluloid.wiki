@@ -8,7 +8,7 @@ Firstly, we perform an analysis which is a three-step process:
 
 1. We identify all the truly concurrent activities in our real world activity.
 2. We identify all message channels between the concurrent activities.
-3. We write down all the messages which can flow on the dicerent message channels.
+3. We write down all the messages which can flow on the different message channels.
 
 Now we write the program. The structure of the program should exactly follow the structure of the problem. Each real world concurrent activity should be mapped onto exactly one concurrent process in our programming language. If there is a 1:1 mapping of the problem onto the program we say that the program is isomorphic to the problem.
 
