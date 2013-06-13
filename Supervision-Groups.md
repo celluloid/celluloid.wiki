@@ -4,16 +4,16 @@ To define a group, subclass `Celluloid::SupervisionGroup`:
 
 ```ruby
 class MyGroup < Celluloid::SupervisionGroup
-  supervise MyActor, :as => :my_actor
-  supervise AnotherActor, :as => :another_actor, :args => [{:start_working_right_now => true}]
-  pool MyWorker, :as => :my_worker_pool, :size => 5
+  supervise MyActor, as: :my_actor
+  supervise AnotherActor, as: :another_actor, args: [{start_working_right_now: true}]
+  pool MyWorker, as: :my_worker_pool, size: 5
 end
 ```
 
 This group, when started, will launch `MyActor` and `AnotherActor` and automatically register them as `Celluloid::Actor[:my_actor]` and `Celluloid::Actor[:another_actor]`. It will also start a pool of 5 `MyWorkers` and register them as `Celluloid::Actor[:my_worker_pool]`. See [[Pools]] for more information about working with actor pools.
 
 Use :args to pass arguments to the actor's initialize method, its value should always be an array.  
-The example above will result in calling something like `AnotherActor.new(:start_working_right_now => true)`.
+The example above will result in calling something like `AnotherActor.new(start_working_right_now: true)`.
 
 To launch your group, do:
 
