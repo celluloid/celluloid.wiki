@@ -17,25 +17,4 @@ We want to maintain the simplicity of Celluloid, while gaining some of the stabi
 
 ## Proposal
 
-1. Enable autostart by default
-1. Extract an ActorRef from ActorProxy to enable easier reasoning about addressing Actors
-  * This might require extracting an ActiveObject subclass from Actor
-1. Complete dead-letter system across all Mailbox implementation
-  * Currently, when a mailbox is dead we raise an error. No exceptions should be raised (?)
-1. Introduce an ActorSystem which encapsulates all of the currently global structures
-  * Map all global methods to this instance
-  * How do libraries know which ActorSystem to insert themselves into? re: Rails plugins
-  * Should shutdown of an Actor pool confirm that all of its Threads are dead?
-  * A new ThreadGroup for each ActorSystem
-1. Add sender to messages to allow for redirection of replies
-  * This is primarily useful for dumb Routers
-1. Unify Supervisor into Actor
-  * This does not require changing the registry hierarchy at this state
-1. Introduce supervision strategy for each Actor
-  * What is the default?
-  * Is restart a valid strategy?
-1. Create an Actor registry hierarchy
-  * Separate supervision trees for system- and user-space
-  * Should this add the concept of global addresses and names? re: DCell
-1. Automatic linking such that a crash signals the Actor which created it
-1. Replace Pool with an Actor which uses a Router to dispatch transparently
+The progress is being tracked in [Trello](https://trello.com/board/core-ideas/51bf73c13e90eb241f000bc8). 
