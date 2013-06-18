@@ -1,6 +1,3 @@
-Basic Usage
------------
-
 To use Celluloid, define a normal Ruby class that includes Celluloid:
 
 ```ruby
