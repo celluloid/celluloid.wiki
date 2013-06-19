@@ -1,31 +1,31 @@
 Are you using Celluloid in an open source project? Add it to this list!
 
-### [Sidekiq](http://mperham.github.com/sidekiq/)
-Resque-like multithreaded background job queue
+## [Sidekiq](http://mperham.github.com/sidekiq/)
+> Resque-like multithreaded background job queue
 
-### [Cryptosphere](https://github.com/cryptosphere/cryptosphere)
-Openly federated encrypted cloud storage system
+## [Cryptosphere](https://github.com/cryptosphere/cryptosphere)
+> Openly federated encrypted cloud storage system
 
-### [Adhearsion](https://github.com/adhearsion/adhearsion)
-An open-source telephony development framework
+## [Adhearsion](https://github.com/adhearsion/adhearsion)
+> An open-source telephony development framework
 
-### [ActiveMessaging](https://github.com/kookster/activemessaging)
-An attempt to bring the simplicity and elegance of Rails development to the world of messaging
+## [ActiveMessaging](https://github.com/kookster/activemessaging)
+> An attempt to bring the simplicity and elegance of Rails development to the world of messaging
 
-### [Ringleader](https://github.com/aniero/ringleader)
-A proxy server for on-demand socket applications
+## [Ringleader](https://github.com/aniero/ringleader)
+> A proxy server for on-demand socket applications
 
-### [Brighter Planet API client](https://github.com/brighterplanet/carbon)
-Multi-threaded API client
+## [Brighter Planet API client](https://github.com/brighterplanet/carbon)
+> Multi-threaded API client
 
-### [Sucker Punch](https://github.com/brandonhilkert/sucker_punch)
-In-process multithreaded background job queue, similar to girl_friday
+## [Sucker Punch](https://github.com/brandonhilkert/sucker_punch)
+> In-process multithreaded background job queue, similar to girl_friday
 
-### [Eye](https://github.com/kostya/eye)
-Process monitoring tool. Alternative for God and Bluepill.
+## [Eye](https://github.com/kostya/eye)
+> Process monitoring tool. Alternative for God and Bluepill.
 
-### [Artoo](https://github.com/hybridgroup/artoo)
-Ruby on Robots. 'Nuff said!
+## [Artoo](https://github.com/hybridgroup/artoo)
+> Ruby on Robots. 'Nuff said!
 
-### [Finch](https://github.com/chatgris/finch)
-Finch is a barebone monitoring dashboard
+## [Finch](https://github.com/chatgris/finch)
+> Finch is a barebone monitoring dashboard
