@@ -40,3 +40,4 @@
 * [Multicore dev](https://www.youtube.com/watch?v=eHPp-tpCAZ0)
 * [Overhaul discussion](https://www.youtube.com/watch?v=-n-67dXegNI)
 * [Working with Threads](http://www.jstorimer.com/products/working-with-ruby-threads)
+* [Scaling with Celluloid](https://speakerdeck.com/benlovell/achieving-zomgscale-with-celluloid-and-jruby)
