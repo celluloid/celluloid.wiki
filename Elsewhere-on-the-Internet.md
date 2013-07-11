@@ -42,3 +42,4 @@
 * [Working with Threads](http://www.jstorimer.com/products/working-with-ruby-threads)
 * [Scaling with Celluloid](https://speakerdeck.com/benlovell/achieving-zomgscale-with-celluloid-and-jruby)
 * [Background Jobs](http://jacobo.github.io/background_jobs_kaigi/)
+* [The Actor Model](http://channel9.msdn.com/Shows/Going+Deep/Hewitt-Meijer-and-Szyperski-The-Actor-Model-everything-you-wanted-to-know-but-were-afraid-to-ask)
