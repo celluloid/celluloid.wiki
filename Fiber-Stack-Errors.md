@@ -19,7 +19,7 @@ On Ruby 1.9, there are a few workarounds:
 
 * **Use TaskThreads instead of TaskFibers**: To do this, add `task_class TaskThread` to your Celluloid-based classes. This will use a true thread with a full-size stack for each task instead of a fiber. This has more overhead but avoids the 4kB stack limit.
 * **Use `defer` to run code in a background thread**: For stack-heavy code, the `defer` keyword can be used to summon a background thread from Celluloid's thread pool to execute something that can't fit inside a fiber
-* **Use the `exclusive` class method to mark a method exclusive**: When you use the [exclusive](Exclusives) class method, Celluloid will run that method inside the parent thread instead of wrapping it in a Fiber. This sidesteps the Fiber stack size issues.
+* **Use the `exclusive` class method to mark a method exclusive**: When you use the [exclusive](Exclusive) class method, Celluloid will run that method inside the parent thread instead of wrapping it in a Fiber. This sidesteps the Fiber stack size issues.
 
 ### MRI: You are experiencing a compile-time misconfiguration
 
