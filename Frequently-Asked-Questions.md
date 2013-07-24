@@ -25,7 +25,7 @@ which will run the toplevel supervisor for your application in the main thread.
 A: ```Celluloid.logger = nil``` (although you should probably at least consider logging to a file)
 
 ### Q: How do I define a finalizer for an actor?
-A: ```finalize :time_to_go``` in your Actor class will make Celluloid call that instance method on your actor during shutdown.
+A: ```finalizer :time_to_go``` in your Actor class will make Celluloid call that instance method on your actor during shutdown.
 
 ### Q: How can I use a custom exception notifier like Airbrake?
 A: ```Celluloid.exception_handler { |ex| MyNotifier.notify(ex) }```
