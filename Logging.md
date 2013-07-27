@@ -21,6 +21,7 @@ Celluloid.logger = nil
 Or log to a file:
 
 ```ruby
+require 'logger'
 Celluloid.logger = ::Logger.new("mylog.log")
 ```
 
