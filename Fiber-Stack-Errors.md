@@ -15,7 +15,7 @@ tl;dr: use MRI 2.0, JRuby, or Rubinius.
 
 Celluloid uses Fibers to implement its [pipelined execution model](Pipelining and execution modes). Unfortunately, in Ruby 1.9.x, each Fiber is only afforded 4kB of stack space, which is extremely small.
 
-This has been remedied in Ruby 2.0 where the Fiber stack size is now 128KB on 64bit, or 64KB on 32bit machines. The stack size is also configurable at VM boot time, using the [RUBY_FIBER_VM_STACK_SIZE and RUBY_FIBER_MACHINE_STACK_SIZE environment variables](http://globaldev.co.uk/2013/03/ruby-2-0-0-in-detail/).
+This has been remedied in Ruby 2.0 where the Fiber stack size is now 128kB on 64-bit platforms (or 64kB on 32-bit platforms). The stack size is also configurable at VM boot time, using the [RUBY_FIBER_VM_STACK_SIZE and RUBY_FIBER_MACHINE_STACK_SIZE environment variables](http://globaldev.co.uk/2013/03/ruby-2-0-0-in-detail/).
 
 On Ruby 1.9, there are a few workarounds:
 
