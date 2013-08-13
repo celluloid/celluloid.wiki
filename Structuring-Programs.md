@@ -2,7 +2,7 @@ From http://www.erlang.org/download/armstrong_thesis_2003.pdf
 
 ### 2.4.1 Programming by observing the real world
 
-We often want to write programs that model the world or interact with the world. Writing such a program in a COPL is easy.
+We often want to write programs that model the world or interact with the world. Writing such a program in a COPL (Concurrency-Oriented Programming Language) is easy.
 
 Firstly, we perform an analysis which is a three-step process:
 
