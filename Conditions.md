@@ -54,6 +54,6 @@ b.test_condition(f)
 # D, [2013-08-28T08:52:08.671000 #11944] DEBUG -- : Discarded message (mailbox is dead): #<Celluloid::TerminationRequest:0x2fcb3c7b>
 # D, [2013-08-28T08:52:08.675000 #11944] DEBUG -- : Discarded message (mailbox is dead): #<Celluloid::ExitEvent:0x194adead>
 ```
-The call to `condition.wait` suspends the task running the `Bar#condition_test` method. When `Foo#execute` completes its work, it calls the lambda (or block or Proc). The call to `condition.signal` takes a single argument to return its results back to any tasks that are suspended in `wait`.
+The call to `condition.wait` suspends the task running the `Bar#test_condition method. When `Foo#execute` completes its work, it calls the lambda (or block or Proc). The call to `condition.signal` takes a single argument to return its results back to any tasks that are suspended in `wait`.
 
 Note that there may be multiple actors or methods waiting on the same Condition. A signal is broadcast to all of them.
