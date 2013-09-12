@@ -1,6 +1,7 @@
 ## Getting Started
 
 * [[Basic Usage]]: learn the basics of Celluloid
+* [[Tutorials]]: list of tutorials touching on Celluloid
 * [[Frequently Asked Questions]]: a hopefully up-to-date list of common questions
 * [[Actor Lifecycle]]: unlike regular objects, actors aren't garbage collected! Learn how to manage them
 * [[Pipelining and Execution Modes]]: Celluloid guarantees only one method runs at a time but can reorder work. Learn how!
@@ -28,7 +29,6 @@
 * [[Blocks]]: notes on how Celluloid handles blocks
 * [[Thread Safety Notes]]: learn about how to tell if a particular gem is thread-safe
 * [[Projects Using Celluloid]]: using Celluloid? Tell people here
-* [[Tutorials]]: list of tutorials touching on Celluloid
 * [[Glossary]]: A guide to Celluloid terminology
 * [[Roadmap]]: Release milestones and upcoming features
 * [[GSoC Ideas]]: Ideas for Google Summer of Code 2013
