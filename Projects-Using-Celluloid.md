@@ -29,3 +29,6 @@ Are you using Celluloid in an open source project? Add it to this list!
 
 ## [Finch](https://github.com/chatgris/finch)
 > Finch is a barebone monitoring dashboard
+
+## [Vetinari](https://github.com/tbuehlmann/vetinari)
+> DSL for writing IRC Bots
