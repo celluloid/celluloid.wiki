@@ -16,7 +16,7 @@ Celluloid provides its own `Celluloid::FSM` module which is loosely modeled afte
 
 ### [statemachine gem](https://github.com/slagyr/statemachine)
 
-The statemachine gem has been around for several years and is quite mature. It's primary difference from the state_machine gem is the ability to swap "context" references so that you can have different behavior for the same events depending upon the current state.
+The statemachine gem has been around for several years and is quite mature. Its primary difference from the state_machine gem is the ability to swap "context" references so that you can have different behavior for the same events depending upon the current state.
 
 There is no out-of-the-box support for Celluloid in the statemachine gem and thankfully none is necessary. The statemachine itself should not be an actor. To prove that, let's run a simple example.
 
