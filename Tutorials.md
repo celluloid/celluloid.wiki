@@ -4,10 +4,6 @@
 
 * http://rubysource.com/an-introduction-to-celluloid-part-i/
 
-**A deck about logging**
-
-* https://speakerdeck.com/therealadam/big-ruby-conf-bonus-tracks
-
 **Introductory blog posts about Celluloid**
 
 _The syntax examples in these posts are out of date in some places, but they are instructive nonetheless._
