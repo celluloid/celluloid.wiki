@@ -1,6 +1,4 @@
-### NOTE: This feature is available in version 0.11.x and above only!
-
-Celluloid provides a generalized pool mechanism to all classes that include `Celluloid` via the `.pool` class method. Let's say we have the following class that includes Celluloid:
+Celluloid provides a generalized pool mechanism to all classes that include `Celluloid` via the `pool` class method. Let's say we have the following class that includes Celluloid:
 
 ```ruby
 class MyWorker
