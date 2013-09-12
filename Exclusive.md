@@ -45,7 +45,7 @@ sleep 3 # Wait until all threads finish.
 
 Running this code gives us:
 
-```plain
+```text
 14:44:53 [worker_1] Issuing blocking call to worker_2.
 14:44:53 [worker_1] Working really hard.
 14:44:53 [worker_2] Waiting for 1 seconds.
@@ -71,7 +71,7 @@ end
 
 And run it again:
 
-```plain
+```text
 14:47:58 [worker_1] Issuing blocking call to worker_2.
 14:47:58 [worker_2] Waiting for 1 seconds.
 14:47:59 [worker_2] Done waiting.
