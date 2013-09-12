@@ -45,3 +45,4 @@ describe Foo do
     end
   end
 end
+```
