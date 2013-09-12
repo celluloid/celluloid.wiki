@@ -1,4 +1,4 @@
-#### Introductory blog posts about Celluloid
+#### Introductory blog posts about Celluloid by creator Tony Arcieri
 
 _The syntax examples in these posts are out of date in some places, but they are instructive nonetheless._
 * [Introducing Celluloid: a concurrent object framework for Ruby](http://www.unlimitednovelty.com/2011/05/introducing-celluloid-concurrent-object.html)
