@@ -22,10 +22,10 @@
 * [[Notifications]]: publish/subscribe notifications between actors
 * [[Conditions]]: ConditionVariable-like event signaling inside of or between actors
 * [[Finalizers]]: Run methods when actors terminate to handle shutdown
+* [[Logging]]: configure Celluloid's logger to log to files or elsewhere
 
 ## Resources
 
-* [[Logging]]: configure Celluloid's logger to log to files or elsewhere
 * [[Blocks]]: notes on how Celluloid handles blocks
 * [[Thread Safety Notes]]: learn about how to tell if a particular gem is thread-safe
 * [[Projects Using Celluloid]]: using Celluloid? Tell people here
