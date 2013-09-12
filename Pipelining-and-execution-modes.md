@@ -4,7 +4,7 @@ Celluloid creates a new "task" for each incoming message which, by default, crea
 
 * Making a synchronous call from one actor to another
 * Waiting for the result of a [future](Futures)
-* Waiting for a [signal](Signaling)
+* Waiting for a [condition](Conditions)
 * Receiving a raw asynchronous message using the [`receive`](Protocol interaction) method
 * Sleeping using `Celluloid#sleep` (the default `sleep` for all Celluloid actors)
 * Any I/O operations when using [Celluloid::IO](https://github.com/celluloid/celluloid-io) or [Celluloid::ZMQ](https://github.com/celluloid/celluloid-zmq)
