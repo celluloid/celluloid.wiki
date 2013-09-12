@@ -24,8 +24,12 @@ which will run the toplevel supervisor for your application in the main thread.
 ### Q: How do I silence the logger?  
 A: ```Celluloid.logger = nil``` (although you should probably at least consider logging to a file)
 
+See also [Logging](https://github.com/celluloid/celluloid/wiki/Logging).
+
 ### Q: How do I define a finalizer for an actor?
 A: ```finalizer :time_to_go``` in your Actor class will make Celluloid call that instance method on your actor during shutdown.
+
+See also [Finalizers](https://github.com/celluloid/celluloid/wiki/Finalizers).
 
 ### Q: How can I use a custom exception notifier like Airbrake?
 A: ```Celluloid.exception_handler { |ex| MyNotifier.notify(ex) }```
