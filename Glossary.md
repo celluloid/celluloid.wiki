@@ -19,7 +19,7 @@ An alternative name for exclusive mode
 
 ### [Exclusive Mode](Exclusive)
 
-An [execution mode](Execution Modes) where **actors** (a.k.a. **cells**) only process one message at a time. The opposite of Erlang Mode is **ATOM Mode** where actors pipeline work and are potentially processing many methods simultaneously, albeit all but one is blocked on an outstanding message (thus there is no parallelism to the message processing)
+An [execution mode](Pipelining and Execution Modes) where **actors** (a.k.a. **cells**) only process one message at a time. The opposite of Erlang Mode is **ATOM Mode** where actors pipeline work and are potentially processing many methods simultaneously, albeit all but one is blocked on an outstanding message (thus there is no parallelism to the message processing)
 
 ### [[Linking]]
 
