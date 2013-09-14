@@ -43,7 +43,6 @@ _See also https://github.com/celluloid/_
 * [A Crash Course on Celluloid](https://speakerdeck.com/tarcieri/celluloid-gogaruco-2012), GoGaRuCo 2012
 * [Actors and Threads: Safer Concurrency for Ruby](http://www.slideshare.net/mperham/actors-and-threads)
 * [Achieving zomgscale! With Celluloid & JRuby](https://speakerdeck.com/benlovell/achieving-zomgscale-with-celluloid-and-jruby)
-* [How to Fail at Background Jobs](http://jacobo.github.io/background_jobs_kaigi/)
 * [Live Long and Prosper with Celluloid & JRuby](https://speakerdeck.com/benlovell/live-long-and-prosper-with-celluloid-and-jruby)
 
 ## Books
