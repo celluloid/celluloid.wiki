@@ -27,6 +27,7 @@ _See also https://github.com/celluloid/_
 ## Videos
 
 * [Concurrent Programming with Celluloid](http://confreaks.com/videos/956-mwrc2012-concurrent-programming-with-celluloid), MountainWest RubyConf 2012
+* [The Celluloid Ecosystem](http://www.youtube.com/watch?v=ZVU7yRoYb3o), RubyConf 2012
 * [Big Ruby w/ flying robots](http://confreaks.com/videos/2296-bigruby2013-keynote)
 * [RailsCast on Celluloid](http://railscasts.com/episodes/367-celluloid)
 * [Developing Applications In The Multicore Era](https://www.youtube.com/watch?v=eHPp-tpCAZ0)
@@ -41,7 +42,6 @@ _See also https://github.com/celluloid/_
 * [Hybrid concurrency patterns: Threads and Events in Harmony with Celluloid](http://www.slideshare.net/KyleDrake/hybrid-concurrency-patterns)
 * [A Crash Course on Celluloid](https://speakerdeck.com/tarcieri/celluloid-gogaruco-2012), GoGaRuCo 2012
 * [Actors and Threads: Safer Concurrency for Ruby](http://www.slideshare.net/mperham/actors-and-threads)
-* [The Celluloid Ecosystem](https://speakerdeck.com/tarcieri/the-celluloid-ecosystem-rubyconf-2012), RubyConf 2012
 * [Achieving zomgscale! With Celluloid & JRuby](https://speakerdeck.com/benlovell/achieving-zomgscale-with-celluloid-and-jruby)
 * [How to Fail at Background Jobs](http://jacobo.github.io/background_jobs_kaigi/)
 * [Live Long and Prosper with Celluloid & JRuby](https://speakerdeck.com/benlovell/live-long-and-prosper-with-celluloid-and-jruby)
