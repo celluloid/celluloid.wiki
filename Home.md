@@ -1,8 +1,8 @@
 ## Getting Started
 
+* [[Frequently Asked Questions]]: Have a question? Start here maybe!
 * [[Basic Usage]]: learn the basics of Celluloid
 * [[Tutorials]]: list of tutorials touching on Celluloid
-* [[Frequently Asked Questions]]: a hopefully up-to-date list of common questions
 * [[Actor Lifecycle]]: unlike regular objects, actors aren't garbage collected! Learn how to manage them
 * [[Pipelining and Execution Modes]]: Celluloid guarantees only one method runs at a time but can reorder work. Learn how!
 * [[Structuring Programs]]: When should you use actors versus regular objects?
