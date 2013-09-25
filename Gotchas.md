@@ -85,7 +85,7 @@ class Foo
   end
 
   def work
-     bar.work # Actor that blocks for 5 seconds.
+    @bar.work # Actor that blocks for 5 seconds.
   end
 end
 
