@@ -49,7 +49,7 @@ supervisor.pool(Person, as: :people, args: [1,2,3], size: 3)
 p Celluloid::Actor.all.size
 
 10.times do
-  p Celluloid::Actor[:people].bar
+  p supervisor[:people].bar
 end
 ```
 
