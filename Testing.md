@@ -2,6 +2,22 @@ Dear @tarcieri, please to be expanding this content.  Hugs, @mperham.
 
 For now, there's [this](https://github.com/celluloid/celluloid/wiki/Gotchas#testing).
 
+## Test Mode
+
+In your `test/helper.rb` or `spec/spec_helper.rb`, you should do this: 
+```ruby
+require 'celluloid/test'
+require 'your-library'
+```
+
+This tells `Celluloid` to leave all the startup and shutdown to you, the developer. 
+
+We recommend restarting the system around each test/example. 
+
+The best way to do this is to use `Celluloid.shutdown; Celluloid.boot` before each spec. 
+
+You can always check the `Celluloid` [`spec_helper.rb`](https://github.com/celluloid/celluloid/blob/master/spec/spec_helper.rb) for an example. 
+
 ## RSpec Notes
 
 I've found that attempting to stub a method on an actor causes my RSpec tests to hang. For example:
