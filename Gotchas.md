@@ -1,6 +1,7 @@
 ## Known Issues
 
-* [Celluloid does not work on JRuby 1.7.3 due to a bug in JRuby](https://github.com/celluloid/celluloid/issues/169) - Consider using 1.7.2, 1.7.4 or TaskThread. 
+* [JRuby 1.7.3 has broken Fibers](https://github.com/celluloid/celluloid/issues/169) - Consider using 1.7.2, 1.7.4 or TaskThread. 
+* [JRuby 1.7.4 has a cross-Fiber resume bug](https://github.com/celluloid/celluloid/issues/332)
 * [Celluloid pools have several bugs](https://github.com/celluloid/celluloid/issues/193)
 
 ## General Considerations
