@@ -3,6 +3,7 @@
 * [MRI 1.9.3-p362 has known segfaults](https://github.com/celluloid/celluloid/issues/144) - Consider 2.x.x or other patchlevels
 * [JRuby 1.7.3 has broken Fibers](https://github.com/celluloid/celluloid/issues/169) - Consider using 1.7.2, 1.7.4 or TaskThread
 * [JRuby 1.7.4 has a cross-Fiber resume bug](https://github.com/celluloid/celluloid/issues/332) - Consider 1.7.5
+* [UNIX signal handling is broken](https://github.com/celluloid/celluloid/pull/121) - [Workaround](https://gist.github.com/halorgium/4980a737728b7ea22ece)
 * [Celluloid pools have several bugs](https://github.com/celluloid/celluloid/issues/193)
 
 ## General Considerations
