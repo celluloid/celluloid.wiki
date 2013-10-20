@@ -6,6 +6,20 @@ Celluloid provides its own `Celluloid::FSM` module which is loosely modeled afte
 
 * [Celluloid::FSM documentation](http://rubydoc.info/gems/celluloid/Celluloid/FSM)
 
+### Example:
+
+```ruby
+class Connection
+  default_state :connected
+
+  state :connected, :to => :disconnected do
+    puts "Connected!"
+  end
+
+  state :disconnected
+end
+```
+
 ## 3rd Party RubyGems
 
 ### [stately gem](https://github.com/rtwomey/stately) 
