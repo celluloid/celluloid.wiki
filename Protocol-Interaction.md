@@ -1,4 +1,4 @@
-*NOTE: This is an advanced feature*
+**NOTE:** This is an advanced feature which is difficult to use correctly. We would recommend avoiding it.
 
 The asynchronous message protocol Celluloid uses can be used directly to add
 new behavior to actors.
