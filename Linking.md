@@ -123,7 +123,7 @@ all unless they are trapping exits.
 
 This allows you to factor your problem into several actors. If an error occurs
 in any of them, it will kill off all actors used in a particular system. In
-general, you'll probably want to have a supervisor start a single actor which
+general, you'll probably want to have [[a supervisor|Supervisors]] start a single actor which
 is in charge of a particular part of your system, and have that actor
 new_link to other actors which are part of the same system. If any error
 occurs in any of these actors, all of them will be killed off and the entire
