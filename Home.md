@@ -6,6 +6,7 @@
 * [[Actor Lifecycle]]: unlike regular objects, actors aren't garbage collected! Learn how to manage them
 * [[Pipelining and Execution Modes]]: Celluloid guarantees only one method runs at a time but can reorder work. Learn how!
 * [[Structuring Programs]]: When should you use actors versus regular objects?
+* [[Debugging]]: How to identify and fix bugs in your actor systems
 * [[Gotchas]]: learn to avoid common mistakes when using Celluloid
 
 ## Features
