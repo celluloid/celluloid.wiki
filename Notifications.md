@@ -12,7 +12,7 @@ The default notifier also links to subscribers so their subscriptions can be pru
 
 Add `require 'celluloid/autostart'` to start default notifier.
 
-### Examples of pub/sub in the Celluloid derivative, [Reel](https://github.com/celluloid/reel):
+### Examples in [Reel](https://github.com/celluloid/reel):
 
 * https://github.com/celluloid/reel/blob/master/examples/websockets.rb
 * https://github.com/celluloid/reel/blob/master/examples/roundtrip.rb
