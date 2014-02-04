@@ -1,6 +1,6 @@
 Building fault-tolerant programs with Celluloid is a bit counterintuitive. This page attempts to explain the prerequisite building blocks you need to understand if you want to truly leverage Celluloid's approach to fault tolerance, then how you wire them together.
 
-For starters, we suggest you acquaint yourself with [[Linking], [[Supervisors]], and [[Supervision Groups]]. These are the foundation of fault tolerant programs. However, these alone are only a part of Celluloid's fault tolerance story. This page will attempt to explain how you use these primitives to build fault tolerant programs, even if you're too lazy to click all those links and read the associated pages.
+For starters, we suggest you acquaint yourself with [[Linking]], [[Supervisors]], and [[Supervision Groups]]. These are the foundation of fault tolerant programs. However, these alone are only a part of Celluloid's fault tolerance story. This page will attempt to explain how you use these primitives to build fault tolerant programs, even if you're too lazy to click all those links and read the associated pages.
 
 ## The DeadActorError Problem
 
@@ -26,6 +26,9 @@ class Scratchy
     @itchy.bite thing
   end
 end
+
+Itchy.new
+Scratchy.new
 ```
 
 However, there's a problem with this approach: the actor referenced as `Actor[:itchy]` can crash. This means when we call `Scratchy#bite`, there's a chance a `DeadActorError` can occur, especially since we've memoized `@itchy` as an instance variable and aren't looking it up using `Actor[:itchy]` every time. Fixing these errors in a deterministic way seems hard! How can we write code that is free of race conditions and can prevent these `DeadActorErrors` from occurring?
