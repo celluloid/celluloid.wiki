@@ -8,6 +8,7 @@
 * [[Structuring Programs]]: When should you use actors versus regular objects?
 * [[Debugging]]: How to identify and fix bugs in your actor systems
 * [[Gotchas]]: learn to avoid common mistakes when using Celluloid
+* [[Fault Tolerance]]: how to build fault-tolerant programs with Celluloid
 
 ## Features
 * [[Futures]]: request a method call (or compute a block) and get the result later
