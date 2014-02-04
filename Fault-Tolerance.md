@@ -7,6 +7,14 @@ For starters, we suggest you acquaint yourself with [[Linking], [[Supervisors]],
 Many Celluloid programs will start off looking something like this:
 
 ```ruby
+class Itchy
+  include Celluloid
+
+  def bite(thing)
+    # ...
+  end
+end
+
 class Scratchy
   include Celluloid
 
