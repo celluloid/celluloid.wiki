@@ -7,6 +7,8 @@ For starters, we suggest you acquaint yourself with [[Linking]], [[Supervisors]]
 Many Celluloid programs will start off looking something like this:
 
 ```ruby
+require 'celluloid/autostart'
+
 class Itchy
   include Celluloid
 
