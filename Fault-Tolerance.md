@@ -75,3 +75,17 @@ We've basically done two things differently from the original example:
 
 1) `Scratchy` is now linked directly to `Itchy`, so that if `Itchy` crashes, `Scratchy` will die to. This should mostly eliminate `DeadActorErrors` that arise because Scratchy has a stale handle to Itchy. Hopefully Scratchy dies before it can even use the stale handle.
 2) `Itchy` and `Scratchy` are now supervised, so when they crash, they get restarted. `Scratchy` is listed first in the `SupervisionGroup`, before `Scratchy` which depends on `Itchy`. This way we ensure that they get started up in the correct dependency ordering. It also means when we them shut down, `Scratchy` will get shut down first.
+
+## Future Work
+
+To better ensure actors in the same `SupervisionGroup` are restarted in the same order, Celluloid should support "restart strategies" ala Erlang and Akka:
+
+http://www.erlang.org/doc/design_principles/sup_princ.html#id71212
+
+Celluloid presently supports only the "one for one" restart strategy, i.e. if a particular actor dies, only that actor is restarted:
+
+![one for one](http://www.erlang.org/doc/design_principles/sup4.gif)
+
+However, to ensure that all services that are affected by a crash boot back up correctly, it could also support a "one for all" strategy where the entire `SupervisionGroup` is rebooted in the event of the crash of any member of the group:
+
+![one for all](http://www.erlang.org/doc/design_principles/sup5.gif)
