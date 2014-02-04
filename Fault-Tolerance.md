@@ -27,8 +27,8 @@ class Scratchy
   end
 end
 
-Itchy.new
-Scratchy.new
+Celluloid::Actor[:itchy]    = Itchy.new
+Celluloid::Actor[:scratchy] = Scratchy.new
 ```
 
 However, there's a problem with this approach: the actor referenced as `Actor[:itchy]` can crash. This means when we call `Scratchy#bite`, there's a chance a `DeadActorError` can occur, especially since we've memoized `@itchy` as an instance variable and aren't looking it up using `Actor[:itchy]` every time. Fixing these errors in a deterministic way seems hard! How can we write code that is free of race conditions and can prevent these `DeadActorErrors` from occurring?
