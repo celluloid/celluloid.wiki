@@ -60,7 +60,7 @@ class Scratchy
 end
 ```
 
-Next, we need to supervise `Itchy` and `Scratchy` using Celluloid [[SupervisionGroups]]:
+Next, we need to supervise `Itchy` and `Scratchy` using Celluloid [[Supervision Groups]]:
 
 ```ruby
 class MyGroup < Celluloid::SupervisionGroup
