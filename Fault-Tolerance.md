@@ -39,7 +39,7 @@ The Celluloid answer: give up on determinism. Let's take a pessimistic view that
 
 ## Tolerating Crashes Gracefully
 
-To handle DeadActorErrors properly we need to build programs that are resilient to them.
+To handle `DeadActorErrors` properly we need to build programs that are resilient to them.
 
 In our previous example we had two actors: `Itchy` and `Scratchy`. The latter, `Scratchy`, depends on the former, `Itchy`.
 
