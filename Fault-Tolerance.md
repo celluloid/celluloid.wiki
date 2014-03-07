@@ -51,7 +51,7 @@ class Scratchy
 
   def initialize
     @itchy = Actor[:itchy]
-    @itchy.link
+    link @itchy
   end
 
   def bite(thing)
