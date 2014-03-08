@@ -50,6 +50,7 @@ p Celluloid::Actor.all.size
 
 10.times do
   # DISCLAIMER: This is new functionality only available on master as of March 8th 2014.
+  # Use: p Celluloid::Actor[:people].bar for version 0.15.2
   p supervisor[:people].bar
 end
 ```
