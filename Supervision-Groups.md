@@ -49,6 +49,7 @@ supervisor.pool(Person, as: :people, args: [1,2,3], size: 3)
 p Celluloid::Actor.all.size
 
 10.times do
+  # DISCLAIMER: This is new functionality only available on master as of March 8th 2014.
   p supervisor[:people].bar
 end
 ```
