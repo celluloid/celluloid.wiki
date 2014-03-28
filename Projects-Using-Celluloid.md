@@ -32,3 +32,7 @@ Are you using Celluloid in an open source project? Add it to this list!
 
 ## [Vetinari](https://github.com/tbuehlmann/vetinari)
 > DSL for writing IRC Bots
+
+## [CarbonMU](https://github.com/tkrajcar/carbonmu)
+> A general-purpose, extendable MUD/MUSH/MU* server
+
