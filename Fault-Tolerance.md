@@ -73,8 +73,8 @@ MyGroup.run
 
 We've basically done two things differently from the original example:
 
-1) `Scratchy` is now linked directly to `Itchy`, so that if `Itchy` crashes, `Scratchy` will die to. This should mostly eliminate `DeadActorErrors` that arise because Scratchy has a stale handle to Itchy. Hopefully Scratchy dies before it can even use the stale handle.
-2) `Itchy` and `Scratchy` are now supervised, so when they crash, they get restarted. `Scratchy` is listed first in the `SupervisionGroup`, before `Scratchy` which depends on `Itchy`. This way we ensure that they get started up in the correct dependency ordering. It also means when we them shut down, `Scratchy` will get shut down first.
+1) `Scratchy` is now linked directly to `Itchy`, so that if `Itchy` crashes, `Scratchy` will die too. This should mostly eliminate `DeadActorErrors` that arise because Scratchy has a stale handle to Itchy. Hopefully Scratchy dies before it can even use the stale handle.
+2) `Itchy` and `Scratchy` are now supervised, so when they crash, they get restarted. `Itchy` is listed first in the `SupervisionGroup`, before `Scratchy` which depends on `Itchy`. This way we ensure that they get started up in the correct dependency ordering. It also means when we them shut down, `Scratchy` will get shut down first.
 
 ## Future Work
 
