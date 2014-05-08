@@ -35,6 +35,7 @@
 * [[Roadmap]]: Release milestones and upcoming features
 * [[GSoC Ideas]]: Ideas for Google Summer of Code 2013
 * [[Elsewhere on the Internet]]: Useful links about Celluloid
+* [[Asking for help]]: Getting advice on how to use Celluloid in your application
 
 ## API Documentation
 
