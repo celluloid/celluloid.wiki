@@ -1,3 +1,5 @@
+*tl;dr: we are busy people and short, to-the-point emails are much more likely to get answered*
+
 Quite often the Celluloid mailing list receives posts that look like the following:
 
 > I'm trying to use Celluloid in my application and I don't know where to start. I'll begin my email by rambling on and on about the minutia of my application. It's got lots and lots of stuff. I'm sure you're quite interested in every single little detail so let me tell you about it. It's got a hobber and a frobber and a bipper and a bopper and I'm trying to use Celluloid to let them communicate.
