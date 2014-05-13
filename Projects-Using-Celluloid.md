@@ -36,3 +36,5 @@ Are you using Celluloid in an open source project? Add it to this list!
 ## [CarbonMU](https://github.com/tkrajcar/carbonmu)
 > A general-purpose, extendable MUD/MUSH/MU* server
 
+## [MrDarcy](https://github.com/jamesotron/MrDarcy)
+> DCI implementation built on top of async promises.
