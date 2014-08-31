@@ -12,7 +12,7 @@ Are you using Celluloid in an open source project? Add it to this list!
 ## [ActiveMessaging](https://github.com/kookster/activemessaging)
 > An attempt to bring the simplicity and elegance of Rails development to the world of messaging
 
-## [Ringleader](https://github.com/aniero/ringleader)
+## [Ringleader](https://github.com/zerowidth/ringleader)
 > A proxy server for on-demand socket applications
 
 ## [Brighter Planet API client](https://github.com/brighterplanet/carbon)
