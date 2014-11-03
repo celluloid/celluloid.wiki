@@ -17,4 +17,4 @@ It is extremely important that the mapping is exactly 1:1. The reason for this i
 In performing our analysis of the problem we must choose an appropriate granularity for our model. For example, if we were writing an instant messaging system, we might choose to use one process per user and not one process for every atom in the user’s body.
 
 ## Additional Do's & Don'ts
-http://blog.chariotsolutions.com/2011/07/learnings-from-actor-development.html
+http://chariotsolutions.com/blog/post/learnings-from-actor-development/
