@@ -10,6 +10,7 @@ Celluloid provides its own `Celluloid::FSM` module which is loosely modeled afte
 
 ```ruby
 class Connection
+  include Celluloid::FSM
   default_state :connected
 
   state :connected, :to => :disconnected do
