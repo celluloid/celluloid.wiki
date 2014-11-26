@@ -37,7 +37,7 @@ the supervise_as method:
 ```
 
 In this case, the supervisor will ensure that an actor of the Sheen class,
-created using the given arguments, is aways available by calling
+created using the given arguments, is always available by calling
 Celluloid::Actor[:charlie]. The first argument to *supervise_as* is the name
 you'd like the newly created actor to be registered under. The remaining
 arguments are passed to initialize just like you called _new_.
