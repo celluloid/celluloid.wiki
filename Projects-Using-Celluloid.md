@@ -38,3 +38,6 @@ Are you using Celluloid in an open source project? Add it to this list!
 
 ## [MrDarcy](https://github.com/jamesotron/MrDarcy)
 > DCI implementation built on top of async promises.
+
+## [RubyDNS](https://github.com/ioquatix/rubydns)
+> RubyDNS is a high-performance DNS server which can be easily integrated into other projects or used as a stand-alone daemon.
