@@ -2,7 +2,7 @@ Notifications let actors subscribe and publish to a topic without having to know
 
 The code is a simplified and tweaked version of ActiveSupport::Notifications.
 
-Actors need to include Celluloid::Notifications to participate. They can `subscribe(topic, method)` and `publish(topic, *payload)`. Notifications are sent to subscribers as async calls.
+Actors need to include Celluloid::Notifications to participate. They can `subscribe(topic_string, method)` and `publish(topic_string, *payload)`. Notifications are sent to subscribers as async calls.
 
 `subscribe` returns a subscriber object that can be used to unsubscribe later. However the caveat to ActiveSupport::Notifications still applies here: the implementation is designed for long-lived subscriptions and might not be efficient for many short-lived subscriptions.
 
