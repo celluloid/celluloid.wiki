@@ -1,4 +1,4 @@
-Notifications let actors subscribe and publish to a topic without having to know the registry name or have a reference to other actors.
+Notifications let actors subscribe and publish to a topic without having to know the registry name or have a reference to other actors. Notifications are delivered to subscribed actors asynchronously.
 
 The code is a simplified and tweaked version of ActiveSupport::Notifications.
 
