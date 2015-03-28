@@ -6,6 +6,8 @@ In an effort to release `1.0` more quickly and maintain it effectively going for
   0. Reproduction not present: requested, and labeled `waiting/feedback`.
   0. Reproduction is present: labeled `reproducible`.
 0. Assigned a milestone, or solved on the spot.
+  0. Resolved in an isolated branch, or in a milestone branch.
+  0. Pull Request reviewed and tested.
 0. Fix merged into a release branch, or directly into master.
 
 ---
