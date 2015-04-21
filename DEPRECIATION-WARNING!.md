@@ -1,3 +1,5 @@
+### Backported Code Mode is the default, for a limited time.
+
 If you're here, you've probably seen this warning in your logs and/or console:
 
 ```
