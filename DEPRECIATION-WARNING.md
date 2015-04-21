@@ -3,12 +3,12 @@
 If you're here, you've probably seen this warning in your logs and/or console:
 
 ```
-WARN -- : +-----------------------------------------------------------------------+
-WARN -- : | Celluloid is running in BACKPORTED mode.                              |
-WARN -- : | Clean any depreciated code before 1.0!                                |
-WARN -- : +-----------------------------------------------------------------------+
-WARN -- : | See: https://github.com/celluloid/celluloid/wiki/DEPRECIATION-WARNING |
-WARN -- : +-----------------------------------------------------------------------+
++-----------------------------------------------------------------------+
+| Celluloid is running in BACKPORTED mode.                              |
+| Clean any depreciated code before 1.0!                                |
++-----------------------------------------------------------------------+
+| See: https://github.com/celluloid/celluloid/wiki/DEPRECIATION-WARNING |
++-----------------------------------------------------------------------+
 
 ```
 
