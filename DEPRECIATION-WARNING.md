@@ -5,7 +5,7 @@ If you're here, you've probably seen this warning in your logs and/or console:
 ```
 +-----------------------------------------------------------------------+
 | Celluloid is running in BACKPORTED mode.                              |
-| Clean any depreciated code before 1.0!                                |
+| Update all depreciated code before 1.0!                               |
 +-----------------------------------------------------------------------+
 | See: https://github.com/celluloid/celluloid/wiki/DEPRECIATION-WARNING |
 +-----------------------------------------------------------------------+
