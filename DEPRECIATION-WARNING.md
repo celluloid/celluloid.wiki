@@ -16,7 +16,7 @@ WARN -- : +--------------------------------------------------+
 
 #### You can make the warning go away.
 
-You are encouraged to set `$CELLULOID_BACKPORTED = false` before you `require 'celluloid'` from now on, to expose as much out-of-date code as you can in your Celluloid implementations, as we approach `1.0` and start depreciating old syntax, conventions, and object behaviors.
+You are encouraged to set `$CELLULOID_BACKPORTED = false` before you `require 'celluloid'` from now on, to expose as much out-of-date code as you can in your Celluloid implementations, as we approach `1.0` and start depreciating old syntax, conventions, and object behaviors. It will officially start at version `0.17.5` but you can start experimenting now.
 
 #### Step into the future of Celluloid.
 
