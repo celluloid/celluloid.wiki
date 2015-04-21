@@ -21,4 +21,6 @@ That sounded cool. *The Future Is Now!* But it might end up being a lot of work 
 
 This brings you added performance, stability, and flexibility -- at the cost of refactoring sections that are depreciated either in syntax, behavior, or conventions.
 
+As always, you are welcome to flag down someone on the `Celluloid` team to answer questions, or assist in refactoring code segments if you've hit a wall.
+
 > This section will have specific guides on how to update your codebase.
