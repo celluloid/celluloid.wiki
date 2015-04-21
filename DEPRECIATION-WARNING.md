@@ -11,7 +11,7 @@ WARN -- : |   Want to read about it? http://git.io/vfteb  |
 WARN -- : +-----------------------------------------------+
 ```
 
-#### To make this go away:
+#### You can make the warning go away.
 
 You are encouraged to set `$CELLULOID_BACKPORTED = false` before you `require 'celluloid'` from now on, to expose as much broken code as possible, as we approach `1.0` and start depreciating old code, conventions, and object behaviors.
 
