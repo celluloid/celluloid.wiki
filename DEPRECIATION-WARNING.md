@@ -17,6 +17,8 @@ You are encouraged to set `$CELLULOID_BACKPORTED = false` before you `require 'c
 
 #### Step into the future of Celluloid.
 
-That sounded cool, but it might end up being a lot of work depending on what you have going on. As of `0.17.0` it is possible to begin experiencing the way `Celluloid` will act and be, when `1.0` rolls around. Start now, in bringing your code current. This brings you added performance, stability, and flexibility -- at the cost of refactoring sections that are depreciated either in syntax, behavior, or convention.
+That sounded cool, but it might end up being a lot of work depending on what you have going on. As of `0.17.0` it is possible to begin experiencing the way `Celluloid` will act and be, when `1.0` rolls around. Start bringing your code current now.
+
+This brings you added performance, stability, and flexibility -- at the cost of refactoring sections that are depreciated either in syntax, behavior, or convention.
 
 > This section will have specific guides on how to update your codebase.
