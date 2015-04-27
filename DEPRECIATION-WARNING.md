@@ -16,7 +16,9 @@ WARN -- : +--------------------------------------------------+
 
 #### You can make the warning go away.
 
-You are encouraged to set use `require 'celluloid/current'` from now on, rather than `require 'celluloid'` or `require 'celluloid/autostart'`. This will expose as much out-of-date code as you can in your `Celluloid` implementations, as we approach `1.0` and start depreciating old syntax, conventions, and object behaviors. The call for refactoring your code will officially start at version `0.17.5` but you can start experimenting now. Watch for updates and changelogs.
+You are encouraged to set use `require 'celluloid/current'` from now on, rather than `require 'celluloid'` or `require 'celluloid/autostart'`. This will expose as much out-of-date code as you can in your `Celluloid` implementations, as we approach `1.0` and start depreciating old syntax, conventions, and object behaviors.
+
+The call for refactoring your code will officially start at version `0.17.5` but you can start experimenting now. Watch for updates and changelogs.
 
 #### Step into the future of Celluloid.
 
