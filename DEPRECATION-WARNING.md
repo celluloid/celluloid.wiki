@@ -9,7 +9,7 @@ WARN -- : |   Time to update deprecated code, before v1.0!   |
 WARN -- : +--------------------------------------------------+
 WARN -- : |  Prepare! As of v0.17.5 you can begin updating.  |
 WARN -- : +--------------------------------------------------+
-WARN -- : |    Want to read about it? http://git.io/vfteb    |
+WARN -- : |    Want to read about it? http://git.io/vJf3J    |
 WARN -- : +--------------------------------------------------+
 
 ```
