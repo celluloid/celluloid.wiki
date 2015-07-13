@@ -16,7 +16,7 @@ Add `require 'celluloid/autostart'` to start default notifier.
 
 **Check out the `pubsub.rb` example:**
 
-* https://github.com/celluloid/celluloid/blob/master/examples/pubsub.rb
+* https://github.com/celluloid/celluloid-essentials/blob/master/examples/pubsub.rb
 
 ### Examples in [Reel](https://github.com/celluloid/reel):
 
