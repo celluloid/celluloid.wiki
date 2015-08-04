@@ -6,6 +6,13 @@ To see those messages, before you run `require 'celluloid/current'` ... do this:
 
 ```
 require `celluloid/debug`
+require 'celluloid/current'
+```
+
+Or, just set this:
+
+```
+$CELLULOID_DEBUG = true
 ```
 
 ---
