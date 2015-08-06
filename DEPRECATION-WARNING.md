@@ -36,4 +36,9 @@ This guide gives you the most frequently needed changes to be up-to-date.
 
 > **This section will be updated with more tips as time goes on.**
 
-> Feel free to [ask questions on our mailing list](https://groups.google.com/forum/#!forum/celluloid-ruby) or visit us on #celluloid on freenode, if you need any help.
+> Feel free to:
+
+> * [Ask questions on our mailing list](https://groups.google.com/forum/#!forum/celluloid-ruby).
+> * Visit us on the #celluloid channel on freenode.
+
+> ...if you need any help.
