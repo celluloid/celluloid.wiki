@@ -18,6 +18,8 @@ As always, you are welcome to flag down someone on the `Celluloid` team to answe
 
 # Most common changes:
 
+The guide below gives you the most frequently needed changes to be up-to-date with `>= 0.17.0`
+
 0. Several widely used classes were moved or renamed:
   * `Supervision::Container` versus `SupervisionGroup`
   * `Celluloid::Logger` moved to `Celluloid::Internals::Logger`
