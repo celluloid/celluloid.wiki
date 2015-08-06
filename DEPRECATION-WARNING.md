@@ -3,8 +3,7 @@
 If you're here, you've probably seen this warning in your logs and/or console:
 
 ```
-I, [...] DEBUG -- : Celluloid 0.17.0 is running in BACKPORTED mode. [ http://git.io/vJf3J ]
-
+Celluloid 0.17.0 is running in BACKPORTED mode. [ http://git.io/vJf3J ]
 ```
 
 #### You can make the warning go away.
