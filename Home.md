@@ -1,3 +1,5 @@
+> Update your code to the current API. [See the refactoring guide.](https://github.com/celluloid/celluloid/wiki/DEPRECATION-WARNING#most-common-changes)
+
 ## Getting Started
 
 * [[Frequently Asked Questions]]: Have a question? Start here maybe!
