@@ -8,7 +8,7 @@ I, [...] DEBUG -- : Celluloid 0.17.0 is running in BACKPORTED mode. [ http://git
 ```
 
 #### You can make the warning go away.
-> Skip to the [refactoring guide](#Most common changes).
+> Skip to the [refactoring guide](#most-common-changes).
 
 You are encouraged to set use `require 'celluloid/current'` right now, rather than `require 'celluloid'` or `require 'celluloid/autostart'`. This will expose as much out-of-date code as you can in your `Celluloid` implementations, as we approach `1.0` and start deprecating old syntax, conventions, and object behaviors. The call for refactoring your code will officially start at version `0.17.5` but you can start experimenting now. Watch for updates and changelogs.
 
