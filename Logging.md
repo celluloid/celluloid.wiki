@@ -28,12 +28,12 @@ Celluloid.logger = ::Logger.new("mylog.log")
 Logging within actors
 ---------------------
 
-Want to log stuff within actors? You can include `Celluloid::Logger` in your Celluloid-based classes:
+Want to log stuff within actors? You can include `Celluloid::Internals::Logger` in your Celluloid-based classes:
 
 ```ruby
 class MyActor
   include Celluloid
-  include Celluloid::Logger
+  include Celluloid::Internals::Logger
 
   def initialize
     # This is the same as calling Celluloid::Logger.info
