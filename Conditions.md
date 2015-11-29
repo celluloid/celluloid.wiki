@@ -1,4 +1,4 @@
-### NOTE: Conditions are a power-user feature that can potentially lead to deadlocks if used improperly. Use at your own risk!
+### NOTE: Conditions are a power-user feature that can potentially lead to deadlocks if used improperly. Use at your own risk! Futures provide a safer API in most cases.
 
 Conditions are a more object-oriented replacement for Celluloid's previous [[Signaling]] feature. They provide an API similar to Ruby's [ConditionVariable](http://ruby-doc.org/stdlib-2.0.0/libdoc/thread/rdoc/ConditionVariable.html) class.
 
