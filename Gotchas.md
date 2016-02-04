@@ -73,6 +73,17 @@ you can't afford. So please ask yourself: why are you using Fibers, and
 why can't it be solved by a block? If you've got a really good reason and
 you're feeling lucky, knock yourself out.
 
+### Do not create actors prior to forking the process
+
+Please fork prior to creating actors. If you don't, Ruby semantics are both
+undefined, broken, and can lead to crashes. Specifically it will lead to
+all actor threads being dead after forking.
+
+Tools such as [Rails Spring](https://github.com/rails/spring) and
+[DelayedJob](https://github.com/collectiveidea/delayed_job) employ this pattern
+to speed-up load time, thus defer creating actors util _after_ preloading has
+finished.
+
 ## Blocks
 
 The semantics of blocks in Celluloid can be confusing. Please see the section on [[blocks]] for more information.
