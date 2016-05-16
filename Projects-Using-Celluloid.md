@@ -41,3 +41,6 @@ Are you using Celluloid in an open source project? Add it to this list!
 
 ## [RubyDNS](https://github.com/ioquatix/rubydns)
 > RubyDNS is a high-performance DNS server which can be easily integrated into other projects or used as a stand-alone daemon.
+
+## [Subledger](http://subledger.com)
+> The double-entry ledgering API
