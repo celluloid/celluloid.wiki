@@ -5,7 +5,7 @@ By default, `Celluloid` no longer shows the `DEBUG` logging level.
 To see those messages, before you run `require 'celluloid/current'` ... do this:
 
 ```
-require `celluloid/debug`
+require 'celluloid/debug'
 require 'celluloid/current'
 ```
 
