@@ -23,13 +23,13 @@ objects, each running in their own thread, called "cells" (or actors):
 
 ```ruby
 >> charlie = Sheen.new "Charlie Sheen"
- => #<Celluloid::Actor(Sheen:0x00000100a312d0) @name="Charlie Sheen">
+ => #<Celluloid::Proxy::Cell(Sheen:0xb89764) @name="Charlie Sheen">
 >> charlie.set_status "winning!"
  => "winning!"
 >> charlie.report
  => "Charlie Sheen is winning!"
 >> charlie.async.set_status "asynchronously winning!"
- => nil
+ => #<Celluloid::Proxy::Async(Sheen)>
 >> charlie.report
  => "Charlie Sheen is asynchronously winning!"
 ```
