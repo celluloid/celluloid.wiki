@@ -38,3 +38,7 @@ Are you using Celluloid in an open source project? Add it to this list!
 
 ## [RubyDNS](https://github.com/ioquatix/rubydns)
 > RubyDNS is a high-performance DNS server which can be easily integrated into other projects or used as a stand-alone daemon.
+
+## [Kontena](https://github.com/kontena/kontena)
+> The developer friendly container and microservices platform. Works on any cloud, easy to setup, simple to use
+
