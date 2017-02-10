@@ -35,7 +35,7 @@
 * [[Projects Using Celluloid]]: using Celluloid? Tell people here
 * [[Glossary]]: A guide to Celluloid terminology
 * [[Roadmap]]: Release milestones and upcoming features
-* [[GSoC Ideas]]: Ideas for Google Summer of Code 2013
+* [GSoC Ideas](https://github.com/celluloid/GSoC/wiki): Ideas for Google Summer of Code for most recent year
 * [[Elsewhere on the Internet]]: Useful links about Celluloid
 * [[Asking for help]]: Getting advice on how to use Celluloid in your application
 
