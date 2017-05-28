@@ -22,7 +22,7 @@ This guide gives you the most frequently needed changes to be up-to-date.
 0. Several widely used classes were moved or renamed:
   * `Supervision::Container` versus `SupervisionGroup`
   * `Celluloid::Logger` moved to `Celluloid::Internals::Logger`
-  * Please see the complete list of moved or renamed classes: [deprecate.rb](https://github.com/celluloid/celluloid/blob/master/lib/celluloid/deprecate.rb)
+  * Please see the complete list of moved or renamed classes: [deprecate.rb](https://github.com/celluloid/celluloid/blob/0-17-stable/lib/celluloid/deprecate.rb)
 
 0. `supervise_as` is removed across the board, and `supervise` takes these parameters in its options hash:
   * `as:` with a symbol of the name of the supervised actor.
