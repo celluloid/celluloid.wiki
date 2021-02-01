@@ -1,5 +1,17 @@
 Celluloid provides a generalized pool mechanism to all classes that include `Celluloid` via the `pool` class method. Let's say we have the following class that includes Celluloid:
 
+## Setup
+
+From version `0.18.x` onward, you have to have an explicit import on the top of your file like:
+
+```ruby
+require "celluloid/pool" 
+```
+
+This is required for pool to work as Celluloid doesn't load it by default.
+
+## Usage
+
 ```ruby
 class MyWorker
   include Celluloid
