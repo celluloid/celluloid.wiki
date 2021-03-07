@@ -5,6 +5,7 @@ Celluloid provides a generalized pool mechanism to all classes that include `Cel
 From version `0.18.x` onward, you have to have an explicit import on the top of your file like:
 
 ```ruby
+require "celluloid/autostart"
 require "celluloid/pool" 
 ```
 
